@@ -7,3 +7,5 @@ The national index is restricted to recorded mainstream state admissions categor
 Container DNS is unavailable. Official CSV import runs via the existing refresh workflow. Check data commit and Pages verify-live separately. A GitHub Actions token push may not trigger Pages; do not claim imported data or live release until verified.
 
 Infrastructure follow-up: Ubuntu 24.04 runner pins keep the existing browser tests supported. Optional census/SEN/absence retrieval failures preserve dated context. After a successful generated-data commit the refresh workflow dispatches gated Pages.
+
+15 December verification: refresh run 49603744148 succeeded (155 primary combined results, 157 cohort rows, 3,298 national 2026 secondary schools, 51/52 tracked schools). The earlier Pages smoke test failed on a 404 for the national data asset before the import completed. v2.28.1 records official URNs, lazy-loads that asset, uses latest KS2 by default and adds data/browser regression checks. Existing event IDs retained. The census endpoint is still blocked (403); earlier dated context remains. School-level 2026 A-level results remain unavailable from the official institution dataset.

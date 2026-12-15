@@ -5,7 +5,8 @@ const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<
 const MAX=5;
 const yearsAvailable=['2025/26','2024/25','2023/24','2022/23'];
 const params=new URLSearchParams(location.search);
-let year=yearsAvailable.includes(params.get('year'))?params.get('year'):'2024/25';
+const requestedYear=yearsAvailable.includes(params.get('year'))?params.get('year'):null;
+let year=requestedYear||'2024/25';
 let schools=[],results={},cohorts={},national={},ready=false;
 const selected=new Set((params.get('compare')||'').split(',').map(x=>x.trim()).filter(Boolean).slice(0,MAX));
 const key=s=>String(s.urn||s.id);
@@ -135,6 +136,7 @@ function handleLoaded(){
  results=data.schoolResults||{};
  cohorts=data.context||{};
  national=data.national||{};
+ if(!requestedYear)year=yearsAvailable.find(y=>Object.values(results).some(s=>Number.isFinite(s.years?.[y]?.combinedExpected)))||'2024/25';
  ready=true;
  [...selected].forEach(id=>{if(!schools.some(s=>key(s)===id&&Object.keys(source(s).years||{}).length))selected.delete(id);});
  $('#primaryYear').value=year;

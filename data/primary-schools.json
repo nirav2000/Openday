@@ -4336,7 +4336,9 @@
       "bookingRequired": null,
       "priority": 3,
       "journey": null,
-      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found."
+      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found.",
+      "urn": "102224",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/102224"
     },
     {
       "id": "krishna-avanti-primary",
@@ -4354,7 +4356,9 @@
       "bookingRequired": null,
       "priority": 3,
       "journey": null,
-      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found."
+      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found.",
+      "urn": "138688",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/138688"
     },
     {
       "id": "marlborough-primary",
@@ -4372,7 +4376,9 @@
       "bookingRequired": null,
       "priority": 3,
       "journey": null,
-      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found."
+      "note": "Current open-event date is being checked daily. If the current year's date is not published, the tracker will show the most recent previous-year date once found.",
+      "urn": "102186",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/102186"
     },
     {
       "id": "st-teresas-primary",
@@ -4390,7 +4396,9 @@
       "bookingRequired": null,
       "priority": 3,
       "journey": null,
-      "note": "The school's official home-page diary lists a School Tour for Prospective Parents on Tuesday 29 September 2026 at 9:30am. Further dates should be checked in the school diary/admissions page."
+      "note": "The school's official home-page diary lists a School Tour for Prospective Parents on Tuesday 29 September 2026 at 9:30am. Further dates should be checked in the school diary/admissions page.",
+      "urn": "102231",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/102231"
     }
   ]
 }

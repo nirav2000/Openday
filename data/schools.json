@@ -2729,7 +2729,9 @@
       "bookingRequired": true,
       "infoUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
       "bookingUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
-      "note": "Official admissions page lists bookable open-event tours on 6, 7 and 8 October at 09:15 and 11:30."
+      "note": "Official admissions page lists bookable open-event tours on 6, 7 and 8 October at 09:15 and 11:30.",
+      "urn": "137914",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/137914"
     },
     {
       "id": "st-joan-open-tour-oct7",
@@ -2746,7 +2748,9 @@
       "bookingRequired": true,
       "infoUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
       "bookingUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
-      "note": "Official admissions page lists morning tours at 09:15 and 11:30; this card anchors the day, with the second time available on the booking page."
+      "note": "Official admissions page lists morning tours at 09:15 and 11:30; this card anchors the day, with the second time available on the booking page.",
+      "urn": "137914",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/137914"
     },
     {
       "id": "canons-open-oct",
@@ -2797,7 +2801,9 @@
       "bookingRequired": true,
       "infoUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
       "bookingUrl": "https://www.joa.herts.sch.uk/2283/admissions-1",
-      "note": "Official admissions page lists morning tours at 09:15 and 11:30; this card anchors the day, with the second time available on the booking page."
+      "note": "Official admissions page lists morning tours at 09:15 and 11:30; this card anchors the day, with the second time available on the booking page.",
+      "urn": "137914",
+      "identitySource": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/137914"
     },
     {
       "id": "kings-langley-open-oct",

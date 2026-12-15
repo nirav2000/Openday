@@ -61,6 +61,7 @@ def main():
     if count<100: raise RuntimeError(f'Unexpected cohort coverage {count}')
     cohorts.setdefault('sources',{})[D]={'title':'DfE KS2 school information','url':SOURCES['cohort'],'sourceYear':D,'release':'Revised'}
     cohorts.setdefault('meta',{}).setdefault('coverage',{})[D]=count
+    cohorts['meta']['updated']=datetime.now(timezone.utc).isoformat()
     # National index with explicit admissions and school type, not inferred from results.
     national={}
     for r in rows('info',('school_urn','school_name','time_period','school_admission_type','sex_policy','establishment_type_group')):
@@ -103,6 +104,8 @@ def main():
     perf['methodology'].update(background='DfE KS4 same-year subgroup outcomes, not causal school-effect estimates.',englishMaths7Plus='Both English and maths at grade 7+, available from 2025/26.',alevelNational='National 2026 APS 36.18 (B−). November institution-level files still cover through 2024/25.')
     perf['nationalBenchmarks']={D:{'attainment8':46.2,'englishMaths5Plus':46.3,'alevelAPS':36.18,'alevelAverageGrade':'B−','alevelSource':SOURCES['alevel']}}
     perf['generatedAt']=datetime.now(timezone.utc).isoformat()
+    missing_pinned=[s['name'] for s in read('schools.json')['schools'] if s.get('urn') and not any(str(p.get('urn'))==str(s['urn']) for p in perf['schools'])]
+    if missing_pinned: raise RuntimeError(f'Unmatched pinned school identities: {missing_pinned}')
     doc={'generatedAt':perf['generatedAt'],'sources':{'performance':SOURCES['ks4'],'information':SOURCES['info']},'coverage2026':n,'scope':'Recognised mainstream state admissions categories with published Attainment 8; not an official league table.','schools':list(national.values())}
     save('primary-performance.json',primary);save('primary-cohort-context.json',cohorts);save('performance.json',perf);save('academic-comparators.json',doc,True)
     print(f'KS2 coverage {coverage}, cohort coverage {count}, KS4 2026 schools {n}, Michaela grade 7+ {m["englishMaths7Plus"]}')

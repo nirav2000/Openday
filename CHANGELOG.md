@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.28.1 — 2026-12-15
+
+- Verified the December data import and corrected missing official URNs for Saint Joan of Arc and four primary catalogue records. Keep all event IDs; deduplicate primary performance rows by URN so aliases do not inflate comparisons.
+- Default to the latest published primary year unless a historical year was explicitly requested; add 2026 national subject benchmarks.
+- Load the 36.7 MB national comparison index only on demand; keep local tracked results available if national loading fails. Identify tracked partially selective schools separately from broad DfE admissions categories.
+- Added academic data contracts and browser coverage for exact-year and pupil-group comparisons.
+
 ## 2.28.0 — 2026-12-15
 
 - Six URN-verified comparator schools; unverified visit dates and journeys remain unknown.
