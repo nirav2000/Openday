@@ -37,13 +37,14 @@ URN_OVERRIDES={
   "Salvatorian College":"138458",
   "Queen Elizabeth's School, Barnet":"136290",
 }
+URN_OVERRIDES.update({e['name']:str(e['urn']) for e in events if e.get('urn')})
 URN_TO_TRACKED={urn:name for name,urn in URN_OVERRIDES.items()}
 
 DATASETS={
   'ks4_performance': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/bf138f04-daa2-4759-b950-937a17a4c675/csv',
   'ks4_subjects': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/5278712e-8e5a-4868-96be-4cd03ef66bdb/csv',
-  'alevel_performance': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/eb2322e3-5976-42f2-ae83-900f26e92bd9/csv',
-  'alevel_subjects': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/9a275c77-4325-4ac8-aa9e-b1a2bd3ab63b/csv',
+  'alevel_performance': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/4df51bd5-cd1c-422c-9e0e-58d772dc97e5/csv',
+  'alevel_subjects': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/ae56d974-89ca-4ff4-bdbf-d3caf425ccab/csv',
   'characteristics': 'https://content.explore-education-statistics.service.gov.uk/api/releases/420ab305-b770-4dfa-89a0-ac899f34ac46/files/3d6359e3-0733-4a4c-a829-66aec003966d',
   'sen': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/c5490fd8-6cf3-469e-9f60-0b4262134cb5/csv',
   'absence': 'https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/889f9166-e3bf-4d3a-afb2-d86e4aecc70a/csv',
@@ -120,7 +121,8 @@ for row in open_csv(DATASETS['ks4_performance']):
           'englishMaths4Plus':n(row.get('engmath_94_percent')),
           'ebaccEntry':n(row.get('ebacc_entering_percent')),
           'ebaccAPS':n(row.get('ebacc_aps_average')),
-          'grade9to7AllGCSE':n(row.get('gcse_91_percent')),
+          'anyGcsePassPercent':n(row.get('gcse_91_percent')),
+          'englishMaths7Plus':n(row.get('engmath_97_percent')),
           'tripleScienceEntry':n(row.get('sci_triple_entering_percent')),
         }
     elif (row.get('breakdown_topic') or '').lower()=='first language':
@@ -205,7 +207,7 @@ for item in results.values():
       'grade97Percent':round(100*grade97/total_awards,1) if total_awards else None,
       'totalGradeAwards':total_awards,
       'hasSuppressedGrades':suppressed_possible,
-      'method':'Derived from DfE 2024/25 subject-level GCSE grade counts. The denominator uses total published exam entries (Combined Science counts as two awards); suppressed top-grade cells are not estimated, so derived percentages can be a small underestimate where suppression occurs.'
+      'method':'Derived from DfE 2025/26 subject-level GCSE grade counts. The denominator uses total published exam entries (Combined Science counts as two awards); suppressed top-grade cells are not estimated, so derived percentages can be a small underestimate where suppression occurs.'
     }
 
 # A-level performance history.
@@ -325,6 +327,10 @@ for school_name,item in results.items():
     for field in ('gcse','alevel','ks4Eal'):
         for year,record in (old.get(field) or {}).items():
             item[field].setdefault(year,record)
+            if field in ('gcse','alevel') and isinstance(record,dict) and str(year).isdigit() and int(year)<202526:
+                for key,value in record.items():
+                    if key!='grade9to7AllGCSE' and item[field][year].get(key) is None:
+                        item[field][year][key]=value
     for year,record in (old.get('context',{}).get('absence') or {}).items():
         item['context']['absence'].setdefault(year,record)
 
@@ -336,6 +342,9 @@ for school_name,year_map in (published_doc.get('schools') or {}).items():
 
 # Add an explicit five-school-year display window with transparent gaps.
 for item in results.values():
+    for result in item['gcse'].values():
+        if 'grade9to7AllGCSE' in result:
+            result.setdefault('anyGcsePassPercent',result.pop('grade9to7AllGCSE'))
     item['gcseFiveYearWindow']=[
       {'year':'2020/21','status':'No comparable GCSE school-performance series; pandemic grading/disruption.'},
       {'year':'2021/22','status':'Legacy school-level series not included in the current DfE institution API; backfill separately if needed.'},
@@ -349,6 +358,7 @@ for item in results.values():
       {'year':'2022/23','data':item['alevel'].get('202223')},
       {'year':'2023/24','data':item['alevel'].get('202324')},
       {'year':'2024/25','data':item['alevel'].get('202425')},
+      {'year':'2025/26','data':item['alevel'].get('202526')},
     ]
 
 out={

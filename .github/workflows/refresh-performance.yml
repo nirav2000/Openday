@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/build-performance-data.py'
+      - 'scripts/refresh-academic-evidence.py'
       - '.github/workflows/refresh-performance.yml'
       - 'data/schools.json'
 permissions:
@@ -21,15 +22,17 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build performance dataset from DfE official CSVs
         run: python3 scripts/build-performance-data.py
+      - name: Refresh KS2, pupil-group outcomes and national comparators
+        run: python3 scripts/refresh-academic-evidence.py
       - name: Commit refreshed dataset when changed
         run: |
-          if [ -z "$(git status --porcelain -- data/performance.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/performance.json data/primary-performance.json data/primary-cohort-context.json data/academic-comparators.json)" ]; then
             echo "No performance data changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/performance.json
+          git add data/performance.json data/primary-performance.json data/primary-cohort-context.json data/academic-comparators.json
           git commit -m "Refresh official school performance data"
           git pull --rebase origin main
           git push origin main

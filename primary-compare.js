@@ -3,7 +3,7 @@
 const $=selector=>document.querySelector(selector);
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MAX=5;
-const yearsAvailable=['2024/25','2023/24','2022/23'];
+const yearsAvailable=['2025/26','2024/25','2023/24','2022/23'];
 const params=new URLSearchParams(location.search);
 let year=yearsAvailable.includes(params.get('year'))?params.get('year'):'2024/25';
 let schools=[],results={},cohorts={},national={},ready=false;

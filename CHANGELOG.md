@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.28.0 — 2026-12-15
+
+- Six URN-verified comparator schools; unverified visit dates and journeys remain unknown.
+- Added grade 7+ in both English and maths, corrected misleading any-GCSE-pass and subject-year labels.
+- Added similar-school finder, matched-year pupil-group and admissions filters.
+- Updated official refresh to import December KS2 results/cohort data and national GCSE comparison index. November A-level national benchmark 36.18; school-level files still end in 2024/25. Historical outcomes retained.
+- Data import and deployment require successful workflow verification.
+
 ## 2.27.2 — 2026-11-10
 
 - Added direct primary school comparison for two to five selected schools with shareable deep links and a nearest-five quick start.

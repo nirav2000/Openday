@@ -21,10 +21,10 @@
   const decisions=Object.fromEntries(Object.entries(state.schoolDecisions||{}).map(([id,value])=>[id,Array.isArray(value)?value:(value?[value]:[])]));
   const shortlisted=new Set(state.shortlistedSchools||[]),rejected=new Set(state.rejectedSchools||[]);
   const layoutKey='openday.performance.columns.v1';
-  const DEFAULT_COLUMNS=['school','assessment','gcseYear','grade9pct','grade9count','grade97pct','grade97count','a8','ebaccEntry','ebaccAPS','engmath5','p8','alevel','fsm','wholeEal','sen','ehcp','absence','persistent'];
+  const DEFAULT_COLUMNS=['school','assessment','gcseYear','grade9pct','grade9count','grade97pct','grade97count','a8','ebaccEntry','ebaccAPS','engmath5','engmath7','p8','alevel','fsm','wholeEal','sen','ehcp','absence','persistent'];
   const COLUMN_LABELS={
     school:'School',assessment:'11+/13+ assessment',gcseYear:'GCSE year',grade9pct:'Grade 9 %',grade9count:'Grade 9 #',grade97pct:'Grades 9–7 %',grade97count:'Grades 9–7 #',
-    a8:'Attainment 8',ebaccEntry:'EBacc entry %',ebaccAPS:'EBacc APS',engmath5:'Eng & maths 5+',p8:'P8 latest',alevel:'A-level',fsm:'FSM',wholeEal:'EAL',sen:'SEN support',ehcp:'EHCP',absence:'Absence',persistent:'PA'
+    a8:'Attainment 8',ebaccEntry:'EBacc entry %',ebaccAPS:'EBacc APS',engmath5:'Eng & maths 5+',engmath7:'Eng & maths 7+',p8:'P8 latest',alevel:'A-level',fsm:'FSM',wholeEal:'EAL',sen:'SEN support',ehcp:'EHCP',absence:'Absence',persistent:'PA'
   };
   const COLUMN_HELP={
     school:'School name and area. Click to sort alphabetically; drag another heading to move that column.',
@@ -38,6 +38,7 @@
     ebaccEntry:'Historical DfE percentage entering all five EBacc pillars. Not an achievement rate. Last published data may be older than other columns.',
     ebaccAPS:'Historical DfE EBacc average points score, maximum 9. English and maths are NOT double weighted in this measure. Not comparable to Attainment 8.',
     engmath5:'Percentage achieving grade 5 or above in both English and mathematics in the DfE performance tables.',
+    engmath7:'Percentage of pupils achieving grade 7 or above in BOTH subjects; available from 2025/26.',
     p8:'Progress 8: progress relative to pupils nationally with similar KS2 starting points. Not published for cohorts without usable KS2 baselines.',
     alevel:'Latest A-level outcome available for the selected year. School-published A*/A percentages are used when they are newer or more complete than DfE data.',
     fsm:'Whole-school percentage known to be eligible for free school meals, from the latest available school census.',
@@ -115,8 +116,9 @@
     const pub=publishedForView(s),payload=pub?.data?.[kind];
     if(payload?.subjectDetails?.length)return{year:pub.year,subjects:payload.subjectDetails,source:'school-published',note:payload.note||'',highlights:payload.subjectHighlights||[]};
     if(pub&&(selectedYear==='latest'||selectedYear===pub.year))return{year:pub.year,subjects:[],source:'school-published',note:payload?.note||'',highlights:payload?.subjectHighlights||[]};
-    const year=selectedYear==='latest'?'2024/25':selectedYear;
-    if(year==='2024/25')return{year,subjects:kind==='gcse'?(s.gcseSubjects||[]):(s.alevelSubjects||[]),source:'DfE',note:'',highlights:[]};
+    const officialYear=kind==='gcse'?(s.gcseGradeProfile?.year||'2024/25'):(s.alevelSubjectsYear||'2024/25');
+    const year=selectedYear==='latest'?officialYear:selectedYear;
+    if(year===officialYear)return{year,subjects:kind==='gcse'?(s.gcseSubjects||[]):(s.alevelSubjects||[]),source:'DfE',note:'',highlights:[]};
     return{year,subjects:[],source:'none',note:'',highlights:[]};
   }
 
@@ -145,6 +147,7 @@
     return{
       a8:independentPublished?null:metricForYear(s.gcse,'attainment8'),
       em:independentPublished?null:metricForYear(s.gcse,'englishMaths5Plus'),
+      em7:s.type==='independent'?null:metricForYear(s.gcse,'englishMaths7Plus'),
       p8:independentPublished?null:metricForYear(s.gcse,'progress8'),
       ebaccEntry:s.type==='independent'?null:metricForYear(Object.fromEntries(Object.entries(s.gcse||{}).filter(([y])=>Number(y)<=202425)),'ebaccEntry'),
       ebaccAPS:s.type==='independent'?null:metricForYear(Object.fromEntries(Object.entries(s.gcse||{}).filter(([y])=>Number(y)<=202425)),'ebaccAPS'),
@@ -199,6 +202,7 @@
     if(key==='ebaccEntry')return m.ebaccEntry?.value??-Infinity;
     if(key==='ebaccAPS')return m.ebaccAPS?.value??-Infinity;
     if(key==='engmath5')return m.em?.value??-Infinity;
+    if(key==='engmath7')return m.em7?.value??-Infinity;
     if(key==='progress8')return m.p8?.value??-Infinity;
     if(key==='alevel')return m.alPub?.row?.astarAPercent??m.al?.value??-Infinity;
     if(key==='fsm')return m.fsm?.value??-Infinity;
@@ -340,6 +344,7 @@
     else if(id==='a8')html=m.a8?fmt(m.a8.value):'—';
     else if(id==='ebaccEntry')html=m.ebaccEntry?pct(m.ebaccEntry.value)+' <span class="muted">('+yearLabel(m.ebaccEntry.year)+')</span>':'—';
     else if(id==='ebaccAPS')html=m.ebaccAPS?fmt(m.ebaccAPS.value)+' <span class="muted">('+yearLabel(m.ebaccAPS.year)+')</span>':'—';
+    else if(id==='engmath7')html=m.em7?pct(m.em7.value):'—';
     else if(id==='engmath5')html=m.em?(s.type==='independent'&&Number(m.em.value)===0?'n/a†':pct(m.em.value)):'—';
     else if(id==='p8')html=m.p8?fmt(m.p8.value)+' <span class="muted">('+yearLabel(m.p8.year)+')</span>':'—';
     else if(id==='alevel')html=m.alPub
@@ -431,6 +436,7 @@
         '<td>'+esc(x.year)+'</td><td>'+(d?fmt(d.pupils):'—')+'</td>'+
         '<td>'+(d?fmt(d.attainment8):'—')+'</td>'+
         '<td>'+(d?(s.type==='independent'&&Number(d.englishMaths5Plus)===0?'n/a†':pct(d.englishMaths5Plus)):'—')+'</td>'+
+        '<td>'+(d&&s.type!=='independent'?pct(d.englishMaths7Plus):'—')+'</td>'+
         '<td>'+(d&&d.progress8!==null&&d.progress8!==undefined?fmt(d.progress8):'—')+'</td>'+
         '<td>'+(d?pct(d.ebaccEntry):'—')+'</td>'+
         '<td>'+(d&&d.ebaccAPS!==null&&d.ebaccAPS!==undefined?fmt(d.ebaccAPS):'—')+'</td>'+ 
@@ -438,7 +444,7 @@
         '</tr>';
     }).join('');
     const independentNote=s.type==='independent'?'<p class="warning"><b>Independent-school caution:</b> DfE performance measures only count qualifications approved for the performance tables. Schools using IGCSEs or other non-counting qualifications can therefore show artificially low or zero KS4 headline measures. Use the subject detail and school-published results alongside these DfE figures.</p>':'';
-    return '<div class="subject-wrap"><table class="year-table"><thead><tr><th>Year</th><th>Pupils</th><th>A8</th><th>Eng/math 5+</th><th>P8</th><th>EBacc entry</th><th>EBacc APS</th><th>KS4 EAL</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    return '<div class="subject-wrap"><table class="year-table"><thead><tr><th>Year</th><th>Pupils</th><th>A8</th><th>Eng/math 5+</th><th>Eng/math 7+</th><th>P8</th><th>EBacc entry</th><th>EBacc APS</th><th>KS4 EAL</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
       independentNote+
       '<p class="warning">2020/21 has no comparable exam series. The current DfE institution API exposes school-level KS4 performance from 2022/23; 2021/22 is left as a transparent gap rather than silently substituting another series.</p>';
   }
@@ -601,7 +607,7 @@
     $('#compareCount').textContent=selectedCompare.size+' selected';
     $('#openCompare').disabled=selectedCompare.size<2;
   }
-  const detailKind=id=>['grade9pct','grade9count','grade97pct','grade97count'].includes(id)?'gcse-subjects':['a8','engmath5','p8'].includes(id)?'gcse-history':id==='alevel'?'alevel':['fsm','wholeEal','sen','ehcp'].includes(id)?'context':['absence','persistent'].includes(id)?'attendance':'';
+  const detailKind=id=>['grade9pct','grade9count','grade97pct','grade97count'].includes(id)?'gcse-subjects':['a8','engmath5','engmath7','p8'].includes(id)?'gcse-history':id==='alevel'?'alevel':['fsm','wholeEal','sen','ehcp'].includes(id)?'context':['absence','persistent'].includes(id)?'attendance':'';
   const subjectRawName=s=>(s.subject==='Other Modern Languages'&&s.subjectGroup?s.subjectGroup:s.subject)+(s.subjectGroup&&s.subjectGroup!==s.subject&&s.subject!=='Other Modern Languages'?' · '+s.subjectGroup:'');
   const subjectFamily=(subject,kind='gcse')=>{
     const source=subjectRawName(subject),k=source.toLowerCase().replace(/&/g,'and').replace(/\s+/g,' '),q=String(subject?.qualification||'').toLowerCase(),group=String(subject?.subjectGroup||'').toLowerCase();
@@ -675,7 +681,7 @@
       }
       return{year:archived.year,subjects:archivedSubjects,source:'school-archive'};
     }
-    const baseYear='2024/25',base=kind==='gcse'?(s.gcseSubjects||[]):(s.alevelSubjects||[]);
+    const baseYear=kind==='gcse'?(s.gcseGradeProfile?.year||'2024/25'):(s.alevelSubjectsYear||'2024/25'),base=kind==='gcse'?(s.gcseSubjects||[]):(s.alevelSubjects||[]);
     const highlights=s.publishedResults?.[baseYear]?.[kind]?.subjectHighlights||[];
     return{year:base.length?baseYear:'',subjects:applyPublishedHighlights(base,highlights,kind),source:highlights.length?'DfE + school':'DfE'};
   }
@@ -773,10 +779,10 @@
       '<div class="compare-scroll"><table class="compare-table compare-detail-table" data-subject-kind="'+kind+'"><thead><tr><th>Subject</th>'+packs.map(x=>'<th draggable="true" data-subject-school="'+esc(x.school.name)+'" title="Drag to rearrange school columns">'+qualificationSchoolHeader(x.school,kind,x.pack.year)+'<small>'+(x.pack.source==='school-published'?'school-published data':x.pack.source==='school-archive'?'archived school-published data':x.pack.source==='school-archive + DfE'?'archived school data + separate DfE qualifications':x.pack.source==='DfE + school'?'DfE + school subject overrides':'DfE subject data')+'</small></th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
   }
   function gcseHistoryDrilldown(chosen,id){
-    const labels={a8:'Attainment 8',engmath5:'English & maths 5+',p8:'Progress 8'},field={a8:'attainment8',engmath5:'englishMaths5Plus',p8:'progress8'}[id];
+    const labels={a8:'Attainment 8',engmath5:'English & maths 5+',engmath7:'English & maths 7+',p8:'Progress 8'},field={a8:'attainment8',engmath5:'englishMaths5Plus',engmath7:'englishMaths7Plus',p8:'progress8'}[id];
     const yearSet=new Set();chosen.forEach(s=>Object.keys(s.gcse||{}).forEach(y=>yearSet.add(yearLabel(y))));
     const ys=[...yearSet].sort((a,b)=>yearNumber(b)-yearNumber(a));
-    return '<div class="compare-drill-head"><div><p class="eyebrow">GCSE HISTORY</p><h3>'+esc(labels[id]||id)+'</h3><p>Year-by-year school-level values for the selected metric; cohort size is shown with each year-specific value.</p></div><button type="button" data-close-drill>Close detail</button></div><div class="compare-scroll"><table class="compare-table compare-detail-table"><thead><tr><th>Year</th>'+chosen.map(s=>'<th>'+esc(s.name)+'<small>GCSE cohort varies by year</small></th>').join('')+'</tr></thead><tbody>'+ys.map(y=>'<tr><th>'+esc(y)+'</th>'+chosen.map(s=>{const d=s.gcse?.[compactYear(y)],v=d?.[field];return'<td>'+(v===null||v===undefined?'—':id==='engmath5'?pct(v):fmt(v))+(d?.pupils?'<small class="cell-cohort">'+fmt(d.pupils)+' pupils</small>':'')+'</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
+    return '<div class="compare-drill-head"><div><p class="eyebrow">GCSE HISTORY</p><h3>'+esc(labels[id]||id)+'</h3><p>Year-by-year school-level values for the selected metric; cohort size is shown with each year-specific value.</p></div><button type="button" data-close-drill>Close detail</button></div><div class="compare-scroll"><table class="compare-table compare-detail-table"><thead><tr><th>Year</th>'+chosen.map(s=>'<th>'+esc(s.name)+'<small>GCSE cohort varies by year</small></th>').join('')+'</tr></thead><tbody>'+ys.map(y=>'<tr><th>'+esc(y)+'</th>'+chosen.map(s=>{const d=s.gcse?.[compactYear(y)],v=d?.[field];return'<td>'+(v===null||v===undefined?'—':['engmath5','engmath7'].includes(id)?pct(v):fmt(v))+(d?.pupils?'<small class="cell-cohort">'+fmt(d.pupils)+' pupils</small>':'')+'</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
   }
   function contextDrilldown(chosen){
     const rows=[['Pupils',s=>s.context?.pupilCharacteristics?.headcount],['FSM eligible',s=>s.context?.pupilCharacteristics?.fsmPercent,true],['EAL',s=>s.context?.pupilCharacteristics?.ealPercent,true],['SEN support',s=>s.context?.sen?.senSupportPercent,true],['EHCP',s=>s.context?.sen?.ehcpPercent,true],['Any SEN',s=>s.context?.sen?.anySenPercent,true]];

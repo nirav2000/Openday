@@ -1,6 +1,6 @@
 {
-  "version": "2.27.2",
-  "released": "2026-11-10",
+  "version": "2.28.0",
+  "released": "2026-12-15",
   "channel": "main",
-  "summary": "Primary KS2 side-by-side comparison, matched-year sorting, contextual figures and official 2026 national update"
+  "summary": "2026 academic evidence pipeline, new comparators and same-year pupil-group comparison"
 }
