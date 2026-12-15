@@ -1,7 +1,10 @@
 {
   "meta": {
-    "updated": "2026-10-20",
-    "note": "Historical KS2 snapshots keyed by URN and academic year; missing values are unknown, not zero. Pinner Wood figures require independent source verification before being treated as official."
+    "updated": "2026-12-15",
+    "note": "Historical KS2 snapshots keyed by URN and academic year; missing values are unknown, not zero. Pinner Wood figures require independent source verification before being treated as official.",
+    "latestYear": "2025/26",
+    "latestCoverage": 155,
+    "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af"
   },
   "schools": {
     "131577": {
@@ -55,6 +58,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 89,
+          "gpsHigher": 56,
+          "gpsScaledScore": 109,
+          "scienceExpected": 83,
+          "mathsExpected": 84,
+          "mathsHigher": 47,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.2,
+          "mathsProgressLower": 0.7,
+          "mathsProgressUpper": 3.6,
+          "readingExpected": 78,
+          "readingHigher": 46,
+          "readingScaledScore": 108,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0.4,
+          "readingProgressUpper": 3.3,
+          "combinedExpected": 74,
+          "combinedHigher": 6,
+          "writingExpected": 80,
+          "writingHigher": 11,
+          "writingProgress": 0,
+          "writingProgressLower": -1.4,
+          "writingProgressUpper": 1.5
         }
       }
     },
@@ -106,6 +140,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 93,
+          "readingHigher": 43,
+          "readingScaledScore": 109,
+          "readingProgress": 2.2,
+          "readingProgressLower": 0.8,
+          "readingProgressUpper": 3.5,
+          "combinedExpected": 88,
+          "combinedHigher": 18,
+          "gpsExpected": 97,
+          "gpsHigher": 62,
+          "gpsScaledScore": 112,
+          "writingExpected": 91,
+          "writingHigher": 22,
+          "writingProgress": 1.5,
+          "writingProgressLower": 0.1,
+          "writingProgressUpper": 2.8,
+          "mathsExpected": 96,
+          "mathsHigher": 51,
+          "mathsScaledScore": 110,
+          "mathsProgress": 3.2,
+          "mathsProgressLower": 1.8,
+          "mathsProgressUpper": 4.5,
+          "scienceExpected": 97
         }
       }
     },
@@ -157,6 +222,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 81,
+          "gpsExpected": 87,
+          "gpsHigher": 50,
+          "gpsScaledScore": 109,
+          "writingExpected": 77,
+          "writingHigher": 18,
+          "writingProgress": 0.1,
+          "writingProgressLower": -1.1,
+          "writingProgressUpper": 1.4,
+          "combinedExpected": 68,
+          "combinedHigher": 10,
+          "readingExpected": 77,
+          "readingHigher": 33,
+          "readingScaledScore": 106,
+          "readingProgress": -0.2,
+          "readingProgressLower": -1.4,
+          "readingProgressUpper": 1.1,
+          "mathsExpected": 83,
+          "mathsHigher": 40,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0.6,
+          "mathsProgressUpper": 3.1
         }
       }
     },
@@ -208,6 +304,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 94,
+          "combinedExpected": 77,
+          "combinedHigher": 8,
+          "writingExpected": 87,
+          "writingHigher": 15,
+          "writingProgress": 2,
+          "writingProgressLower": 0.1,
+          "writingProgressUpper": 3.8,
+          "gpsExpected": 81,
+          "gpsHigher": 27,
+          "gpsScaledScore": 106,
+          "mathsExpected": 85,
+          "mathsHigher": 23,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -0.9,
+          "mathsProgressUpper": 2.8,
+          "readingExpected": 79,
+          "readingHigher": 33,
+          "readingScaledScore": 105,
+          "readingProgress": 0.3,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 2.2
         }
       }
     },
@@ -259,6 +386,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 72,
+          "readingHigher": 24,
+          "readingScaledScore": 105,
+          "readingProgress": -0.4,
+          "readingProgressLower": -2.1,
+          "readingProgressUpper": 1.2,
+          "mathsExpected": 70,
+          "mathsHigher": 29,
+          "mathsScaledScore": 104,
+          "mathsProgress": -1.5,
+          "mathsProgressLower": -3.1,
+          "mathsProgressUpper": 0.1,
+          "combinedExpected": 61,
+          "combinedHigher": 8,
+          "writingExpected": 75,
+          "writingHigher": 16,
+          "writingProgress": -0.5,
+          "writingProgressLower": -2.1,
+          "writingProgressUpper": 1.1,
+          "gpsExpected": 78,
+          "gpsHigher": 33,
+          "gpsScaledScore": 105,
+          "scienceExpected": 87
         }
       }
     },
@@ -310,6 +468,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 84,
+          "writingHigher": 16,
+          "writingProgress": 3.3,
+          "writingProgressLower": 2.1,
+          "writingProgressUpper": 4.5,
+          "readingExpected": 77,
+          "readingHigher": 42,
+          "readingScaledScore": 106,
+          "readingProgress": 3.3,
+          "readingProgressLower": 2.1,
+          "readingProgressUpper": 4.6,
+          "gpsExpected": 85,
+          "gpsHigher": 54,
+          "gpsScaledScore": 109,
+          "scienceExpected": 88,
+          "mathsExpected": 80,
+          "mathsHigher": 27,
+          "mathsScaledScore": 105,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": 0.6,
+          "mathsProgressUpper": 3,
+          "combinedExpected": 72,
+          "combinedHigher": 11
         }
       }
     },
@@ -361,6 +550,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 77,
+          "gpsHigher": 44,
+          "gpsScaledScore": 108,
+          "readingExpected": 70,
+          "readingHigher": 33,
+          "readingScaledScore": 105,
+          "readingProgress": 3.1,
+          "readingProgressLower": 1.6,
+          "readingProgressUpper": 4.5,
+          "combinedExpected": 60,
+          "combinedHigher": 16,
+          "scienceExpected": 82,
+          "writingExpected": 73,
+          "writingHigher": 18,
+          "writingProgress": 2.9,
+          "writingProgressLower": 1.5,
+          "writingProgressUpper": 4.3,
+          "mathsExpected": 80,
+          "mathsHigher": 42,
+          "mathsScaledScore": 107,
+          "mathsProgress": 5.4,
+          "mathsProgressLower": 4,
+          "mathsProgressUpper": 6.8
         }
       }
     },
@@ -412,6 +632,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 83,
+          "mathsHigher": 18,
+          "mathsScaledScore": 103,
+          "mathsProgress": -1.1,
+          "mathsProgressLower": -3.1,
+          "mathsProgressUpper": 1,
+          "gpsExpected": 80,
+          "gpsHigher": 43,
+          "gpsScaledScore": 107,
+          "combinedExpected": 75,
+          "combinedHigher": 13,
+          "readingExpected": 78,
+          "readingHigher": 30,
+          "readingScaledScore": 106,
+          "readingProgress": 0.2,
+          "readingProgressLower": -1.9,
+          "readingProgressUpper": 2.3,
+          "scienceExpected": 80,
+          "writingExpected": 80,
+          "writingHigher": 33,
+          "writingProgress": 3.4,
+          "writingProgressLower": 1.4,
+          "writingProgressUpper": 5.5
         }
       }
     },
@@ -463,6 +714,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 90,
+          "readingExpected": 90,
+          "readingHigher": 43,
+          "readingScaledScore": 108,
+          "readingProgress": 0.6,
+          "readingProgressLower": -0.9,
+          "readingProgressUpper": 2,
+          "gpsExpected": 87,
+          "gpsHigher": 39,
+          "gpsScaledScore": 107,
+          "writingExpected": 82,
+          "writingHigher": 21,
+          "writingProgress": 0.1,
+          "writingProgressLower": -1.4,
+          "writingProgressUpper": 1.6,
+          "combinedExpected": 70,
+          "combinedHigher": 14,
+          "mathsExpected": 82,
+          "mathsHigher": 33,
+          "mathsScaledScore": 107,
+          "mathsProgress": -0.1,
+          "mathsProgressLower": -1.6,
+          "mathsProgressUpper": 1.3
         }
       }
     },
@@ -514,6 +796,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 83,
+          "writingHigher": 33,
+          "writingProgress": 2.9,
+          "writingProgressLower": 1.1,
+          "writingProgressUpper": 4.7,
+          "combinedExpected": 81,
+          "combinedHigher": 25,
+          "scienceExpected": 94,
+          "gpsExpected": 96,
+          "gpsHigher": 65,
+          "gpsScaledScore": 111,
+          "mathsExpected": 92,
+          "mathsHigher": 54,
+          "mathsScaledScore": 110,
+          "mathsProgress": 5.2,
+          "mathsProgressLower": 3.4,
+          "mathsProgressUpper": 7,
+          "readingExpected": 92,
+          "readingHigher": 54,
+          "readingScaledScore": 110,
+          "readingProgress": 5.5,
+          "readingProgressLower": 3.7,
+          "readingProgressUpper": 7.3
         }
       }
     },
@@ -565,6 +878,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 83,
+          "gpsHigher": 28,
+          "gpsScaledScore": 106,
+          "scienceExpected": 90,
+          "writingExpected": 83,
+          "writingHigher": 24,
+          "writingProgress": 0.8,
+          "writingProgressLower": -0.9,
+          "writingProgressUpper": 2.6,
+          "combinedExpected": 72,
+          "combinedHigher": 21,
+          "readingExpected": 79,
+          "readingHigher": 41,
+          "readingScaledScore": 107,
+          "readingProgress": -0.4,
+          "readingProgressLower": -2.1,
+          "readingProgressUpper": 1.4,
+          "mathsExpected": 88,
+          "mathsHigher": 40,
+          "mathsScaledScore": 108,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -2.1,
+          "mathsProgressUpper": 1.3
         }
       }
     },
@@ -616,6 +960,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 78,
+          "mathsHigher": 15,
+          "mathsScaledScore": 104,
+          "mathsProgress": 0,
+          "mathsProgressLower": -1.8,
+          "mathsProgressUpper": 1.8,
+          "scienceExpected": 82,
+          "readingExpected": 73,
+          "readingHigher": 31,
+          "readingScaledScore": 105,
+          "readingProgress": 0.3,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 2.2,
+          "gpsExpected": 80,
+          "gpsHigher": 31,
+          "gpsScaledScore": 106,
+          "combinedExpected": 67,
+          "combinedHigher": 7,
+          "writingExpected": 84,
+          "writingHigher": 16,
+          "writingProgress": 2.6,
+          "writingProgressLower": 0.7,
+          "writingProgressUpper": 4.4
         }
       }
     },
@@ -667,6 +1042,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 71,
+          "readingExpected": 76,
+          "readingHigher": 35,
+          "readingScaledScore": 107,
+          "readingProgress": 2.2,
+          "readingProgressLower": 0.4,
+          "readingProgressUpper": 4.1,
+          "writingExpected": 62,
+          "writingHigher": 22,
+          "writingProgress": 1.2,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 2.9,
+          "mathsExpected": 67,
+          "mathsHigher": 31,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.8,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 2.6,
+          "combinedExpected": 56,
+          "combinedHigher": 15,
+          "gpsExpected": 73,
+          "gpsHigher": 42,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -718,6 +1124,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 82,
+          "mathsHigher": 43,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.9,
+          "mathsProgressLower": 1.2,
+          "mathsProgressUpper": 4.6,
+          "readingExpected": 74,
+          "readingHigher": 28,
+          "readingScaledScore": 105,
+          "readingProgress": 0.4,
+          "readingProgressLower": -1.4,
+          "readingProgressUpper": 2.1,
+          "scienceExpected": 79,
+          "combinedExpected": 69,
+          "combinedHigher": 10,
+          "gpsExpected": 79,
+          "gpsHigher": 61,
+          "gpsScaledScore": 111,
+          "writingExpected": 70,
+          "writingHigher": 10,
+          "writingProgress": 0.7,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 2.5
         }
       }
     },
@@ -769,6 +1206,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 60,
+          "combinedHigher": 5,
+          "writingExpected": 67,
+          "writingHigher": 12,
+          "writingProgress": 0.8,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 2.5,
+          "scienceExpected": 80,
+          "gpsExpected": 72,
+          "gpsHigher": 35,
+          "gpsScaledScore": 106,
+          "mathsExpected": 72,
+          "mathsHigher": 30,
+          "mathsScaledScore": 105,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -0.4,
+          "mathsProgressUpper": 3,
+          "readingExpected": 73,
+          "readingHigher": 23,
+          "readingScaledScore": 105,
+          "readingProgress": 0.3,
+          "readingProgressLower": -1.4,
+          "readingProgressUpper": 2.1
         }
       }
     },
@@ -820,6 +1288,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 70,
+          "combinedHigher": 12,
+          "mathsExpected": 91,
+          "mathsHigher": 30,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.7,
+          "mathsProgressLower": -0.5,
+          "mathsProgressUpper": 4,
+          "readingExpected": 76,
+          "readingHigher": 33,
+          "readingScaledScore": 106,
+          "readingProgress": 0.4,
+          "readingProgressLower": -1.9,
+          "readingProgressUpper": 2.8,
+          "scienceExpected": 85,
+          "gpsExpected": 85,
+          "gpsHigher": 30,
+          "gpsScaledScore": 107,
+          "writingExpected": 82,
+          "writingHigher": 15,
+          "writingProgress": 1.9,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 4.1
         }
       }
     },
@@ -871,6 +1370,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 57,
+          "combinedHigher": 7,
+          "gpsExpected": 60,
+          "gpsHigher": 20,
+          "gpsScaledScore": 103,
+          "writingExpected": 63,
+          "writingHigher": 7,
+          "writingProgress": 3.3,
+          "writingProgressLower": 0.7,
+          "writingProgressUpper": 5.9,
+          "scienceExpected": 63,
+          "readingExpected": 77,
+          "readingHigher": 20,
+          "readingScaledScore": 105,
+          "readingProgress": 4.1,
+          "readingProgressLower": 1.5,
+          "readingProgressUpper": 6.7,
+          "mathsExpected": 77,
+          "mathsHigher": 27,
+          "mathsScaledScore": 105,
+          "mathsProgress": 5,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 7.6
         }
       }
     },
@@ -922,6 +1452,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 87,
+          "writingHigher": 15,
+          "writingProgress": 4.4,
+          "writingProgressLower": 2.4,
+          "writingProgressUpper": 6.5,
+          "gpsExpected": 77,
+          "gpsHigher": 34,
+          "gpsScaledScore": 107,
+          "combinedExpected": 77,
+          "combinedHigher": 11,
+          "scienceExpected": 91,
+          "readingExpected": 83,
+          "readingHigher": 43,
+          "readingScaledScore": 108,
+          "readingProgress": 4.5,
+          "readingProgressLower": 2.5,
+          "readingProgressUpper": 6.6,
+          "mathsExpected": 85,
+          "mathsHigher": 34,
+          "mathsScaledScore": 106,
+          "mathsProgress": 3.8,
+          "mathsProgressLower": 1.7,
+          "mathsProgressUpper": 5.8
         }
       }
     },
@@ -973,6 +1534,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 88,
+          "mathsHigher": 34,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.3,
+          "mathsProgressLower": 0.8,
+          "mathsProgressUpper": 3.7,
+          "scienceExpected": 83,
+          "gpsExpected": 79,
+          "gpsHigher": 27,
+          "gpsScaledScore": 105,
+          "combinedExpected": 72,
+          "combinedHigher": 13,
+          "readingExpected": 79,
+          "readingHigher": 32,
+          "readingScaledScore": 106,
+          "readingProgress": -0.1,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 1.4,
+          "writingExpected": 78,
+          "writingHigher": 23,
+          "writingProgress": 1.2,
+          "writingProgressLower": -0.2,
+          "writingProgressUpper": 2.7
         }
       }
     },
@@ -1024,6 +1616,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 86,
+          "writingHigher": 24,
+          "writingProgress": 1.7,
+          "writingProgressLower": 0.3,
+          "writingProgressUpper": 3.1,
+          "readingExpected": 87,
+          "readingHigher": 53,
+          "readingScaledScore": 109,
+          "readingProgress": 2.4,
+          "readingProgressLower": 1,
+          "readingProgressUpper": 3.8,
+          "mathsExpected": 92,
+          "mathsHigher": 58,
+          "mathsScaledScore": 111,
+          "mathsProgress": 4.9,
+          "mathsProgressLower": 3.5,
+          "mathsProgressUpper": 6.3,
+          "scienceExpected": 87,
+          "gpsExpected": 88,
+          "gpsHigher": 74,
+          "gpsScaledScore": 112,
+          "combinedExpected": 85,
+          "combinedHigher": 23
         }
       }
     },
@@ -1075,6 +1698,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 83,
+          "mathsExpected": 77,
+          "mathsHigher": 36,
+          "mathsScaledScore": 106,
+          "mathsProgress": 4.1,
+          "mathsProgressLower": 2.4,
+          "mathsProgressUpper": 5.9,
+          "combinedExpected": 72,
+          "combinedHigher": 4,
+          "writingExpected": 77,
+          "writingHigher": 6,
+          "writingProgress": 1.7,
+          "writingProgressLower": 0,
+          "writingProgressUpper": 3.5,
+          "readingExpected": 75,
+          "readingHigher": 28,
+          "readingScaledScore": 104,
+          "readingProgress": 1,
+          "readingProgressLower": -0.8,
+          "readingProgressUpper": 2.8,
+          "gpsExpected": 83,
+          "gpsHigher": 43,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -1126,6 +1780,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 96,
+          "combinedExpected": 62,
+          "combinedHigher": 16,
+          "gpsExpected": 87,
+          "gpsHigher": 45,
+          "gpsScaledScore": 109,
+          "mathsExpected": 82,
+          "mathsHigher": 36,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 1.1,
+          "mathsProgressUpper": 4.6,
+          "writingExpected": 71,
+          "writingHigher": 25,
+          "writingProgress": 2.3,
+          "writingProgressLower": 0.5,
+          "writingProgressUpper": 4,
+          "readingExpected": 78,
+          "readingHigher": 44,
+          "readingScaledScore": 108,
+          "readingProgress": 3.6,
+          "readingProgressLower": 1.8,
+          "readingProgressUpper": 5.4
         }
       }
     },
@@ -1177,6 +1862,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 79,
+          "writingExpected": 74,
+          "writingHigher": 12,
+          "writingProgress": 1.7,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 4,
+          "mathsExpected": 59,
+          "mathsHigher": 21,
+          "mathsScaledScore": 103,
+          "mathsProgress": -1,
+          "mathsProgressLower": -3.4,
+          "mathsProgressUpper": 1.3,
+          "combinedExpected": 53,
+          "combinedHigher": 6,
+          "readingExpected": 62,
+          "readingHigher": 12,
+          "readingScaledScore": 102,
+          "readingProgress": -1.4,
+          "readingProgressLower": -3.8,
+          "readingProgressUpper": 1,
+          "gpsExpected": 65,
+          "gpsHigher": 18,
+          "gpsScaledScore": 104
         }
       }
     },
@@ -1228,6 +1944,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 85,
+          "gpsHigher": 48,
+          "gpsScaledScore": 109,
+          "mathsExpected": 71,
+          "mathsHigher": 21,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.5,
+          "mathsProgressLower": -1.3,
+          "mathsProgressUpper": 2.4,
+          "writingExpected": 79,
+          "writingHigher": 17,
+          "writingProgress": 2,
+          "writingProgressLower": 0.1,
+          "writingProgressUpper": 3.9,
+          "scienceExpected": 77,
+          "readingExpected": 75,
+          "readingHigher": 27,
+          "readingScaledScore": 105,
+          "readingProgress": 0.6,
+          "readingProgressLower": -1.3,
+          "readingProgressUpper": 2.5,
+          "combinedExpected": 60,
+          "combinedHigher": 13
         }
       }
     },
@@ -1279,6 +2026,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 85,
+          "combinedHigher": 17,
+          "mathsExpected": 95,
+          "mathsHigher": 29,
+          "mathsScaledScore": 107,
+          "mathsProgress": 3.2,
+          "mathsProgressLower": 1,
+          "mathsProgressUpper": 5.4,
+          "scienceExpected": 95,
+          "writingExpected": 88,
+          "writingHigher": 32,
+          "writingProgress": 4.9,
+          "writingProgressLower": 2.7,
+          "writingProgressUpper": 7.1,
+          "gpsExpected": 93,
+          "gpsHigher": 56,
+          "gpsScaledScore": 111,
+          "readingExpected": 95,
+          "readingHigher": 41,
+          "readingScaledScore": 108,
+          "readingProgress": 4,
+          "readingProgressLower": 1.7,
+          "readingProgressUpper": 6.2
         }
       }
     },
@@ -1330,6 +2108,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 80,
+          "combinedHigher": 10,
+          "writingExpected": 90,
+          "writingHigher": 12,
+          "writingProgress": 2.7,
+          "writingProgressLower": 0.8,
+          "writingProgressUpper": 4.5,
+          "scienceExpected": 96,
+          "gpsExpected": 94,
+          "gpsHigher": 41,
+          "gpsScaledScore": 109,
+          "readingExpected": 92,
+          "readingHigher": 39,
+          "readingScaledScore": 108,
+          "readingProgress": 3.4,
+          "readingProgressLower": 1.6,
+          "readingProgressUpper": 5.3,
+          "mathsExpected": 90,
+          "mathsHigher": 41,
+          "mathsScaledScore": 108,
+          "mathsProgress": 4.3,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 6.2
         }
       }
     },
@@ -1381,6 +2190,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 88,
+          "mathsHigher": 37,
+          "mathsScaledScore": 109,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -0.5,
+          "mathsProgressUpper": 3,
+          "combinedExpected": 70,
+          "combinedHigher": 14,
+          "writingExpected": 82,
+          "writingHigher": 28,
+          "writingProgress": 1.3,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 3,
+          "gpsExpected": 86,
+          "gpsHigher": 33,
+          "gpsScaledScore": 109,
+          "scienceExpected": 89,
+          "readingExpected": 74,
+          "readingHigher": 33,
+          "readingScaledScore": 107,
+          "readingProgress": -1.5,
+          "readingProgressLower": -3.3,
+          "readingProgressUpper": 0.2
         }
       }
     },
@@ -1432,6 +2272,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 82,
+          "combinedHigher": 27,
+          "gpsExpected": 88,
+          "gpsHigher": 54,
+          "gpsScaledScore": 110,
+          "readingExpected": 88,
+          "readingHigher": 52,
+          "readingScaledScore": 109,
+          "readingProgress": 0.4,
+          "readingProgressLower": -0.8,
+          "readingProgressUpper": 1.5,
+          "writingExpected": 89,
+          "writingHigher": 35,
+          "writingProgress": 1,
+          "writingProgressLower": -0.1,
+          "writingProgressUpper": 2.2,
+          "mathsExpected": 87,
+          "mathsHigher": 49,
+          "mathsScaledScore": 109,
+          "mathsProgress": -0.3,
+          "mathsProgressLower": -1.4,
+          "mathsProgressUpper": 0.8,
+          "scienceExpected": 98
         }
       }
     },
@@ -1483,6 +2354,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 80,
+          "writingHigher": 14,
+          "writingProgress": 0.2,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 1.4,
+          "readingExpected": 85,
+          "readingHigher": 43,
+          "readingScaledScore": 108,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0.5,
+          "readingProgressUpper": 3,
+          "scienceExpected": 85,
+          "gpsExpected": 86,
+          "gpsHigher": 50,
+          "gpsScaledScore": 110,
+          "combinedExpected": 75,
+          "combinedHigher": 10,
+          "mathsExpected": 86,
+          "mathsHigher": 42,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.9,
+          "mathsProgressLower": 1.7,
+          "mathsProgressUpper": 4.1
         }
       }
     },
@@ -1534,6 +2436,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 84,
+          "gpsHigher": 49,
+          "gpsScaledScore": 109,
+          "scienceExpected": 92,
+          "writingExpected": 79,
+          "writingHigher": 13,
+          "writingProgress": -0.7,
+          "writingProgressLower": -2.2,
+          "writingProgressUpper": 0.8,
+          "mathsExpected": 86,
+          "mathsHigher": 29,
+          "mathsScaledScore": 107,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -1.9,
+          "mathsProgressUpper": 1.1,
+          "readingExpected": 79,
+          "readingHigher": 36,
+          "readingScaledScore": 107,
+          "readingProgress": -1.2,
+          "readingProgressLower": -2.7,
+          "readingProgressUpper": 0.3,
+          "combinedExpected": 73,
+          "combinedHigher": 8
         }
       }
     },
@@ -1585,6 +2518,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 58,
+          "combinedHigher": 8,
+          "scienceExpected": 86,
+          "gpsExpected": 69,
+          "gpsHigher": 31,
+          "gpsScaledScore": 107,
+          "mathsExpected": 72,
+          "mathsHigher": 17,
+          "mathsScaledScore": 104,
+          "mathsProgress": -1.5,
+          "mathsProgressLower": -3.1,
+          "mathsProgressUpper": 0.2,
+          "writingExpected": 73,
+          "writingHigher": 8,
+          "writingProgress": -0.1,
+          "writingProgressLower": -1.8,
+          "writingProgressUpper": 1.5,
+          "readingExpected": 63,
+          "readingHigher": 17,
+          "readingScaledScore": 104,
+          "readingProgress": -2.3,
+          "readingProgressLower": -4,
+          "readingProgressUpper": -0.6
         }
       }
     },
@@ -1636,6 +2600,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 83,
+          "readingHigher": 30,
+          "readingScaledScore": 106,
+          "readingProgress": -0.3,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 1.1,
+          "gpsExpected": 87,
+          "gpsHigher": 46,
+          "gpsScaledScore": 108,
+          "combinedExpected": 71,
+          "combinedHigher": 17,
+          "scienceExpected": 88,
+          "mathsExpected": 82,
+          "mathsHigher": 32,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.1,
+          "mathsProgressLower": -1.2,
+          "mathsProgressUpper": 1.5,
+          "writingExpected": 81,
+          "writingHigher": 22,
+          "writingProgress": 0.7,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 2.1
         }
       }
     },
@@ -1687,6 +2682,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 71,
+          "writingHigher": 15,
+          "writingProgress": 0.8,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 2.5,
+          "readingExpected": 78,
+          "readingHigher": 24,
+          "readingScaledScore": 105,
+          "readingProgress": 1.2,
+          "readingProgressLower": -0.6,
+          "readingProgressUpper": 2.9,
+          "scienceExpected": 88,
+          "mathsExpected": 80,
+          "mathsHigher": 32,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0.2,
+          "mathsProgressUpper": 3.6,
+          "combinedExpected": 63,
+          "combinedHigher": 10,
+          "gpsExpected": 85,
+          "gpsHigher": 39,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -1738,6 +2764,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 92,
+          "mathsHigher": 40,
+          "mathsScaledScore": 109,
+          "mathsProgress": 2.7,
+          "mathsProgressLower": 1.1,
+          "mathsProgressUpper": 4.3,
+          "combinedExpected": 87,
+          "combinedHigher": 17,
+          "gpsExpected": 88,
+          "gpsHigher": 52,
+          "gpsScaledScore": 110,
+          "readingExpected": 87,
+          "readingHigher": 27,
+          "readingScaledScore": 107,
+          "readingProgress": -0.1,
+          "readingProgressLower": -1.7,
+          "readingProgressUpper": 1.6,
+          "scienceExpected": 93,
+          "writingExpected": 90,
+          "writingHigher": 38,
+          "writingProgress": 4.3,
+          "writingProgressLower": 2.7,
+          "writingProgressUpper": 5.9
         }
       }
     },
@@ -1789,6 +2846,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 83,
+          "combinedHigher": 37,
+          "mathsExpected": 88,
+          "mathsHigher": 52,
+          "mathsScaledScore": 109,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -0.5,
+          "mathsProgressUpper": 2.2,
+          "scienceExpected": 92,
+          "readingExpected": 90,
+          "readingHigher": 56,
+          "readingScaledScore": 110,
+          "readingProgress": 1.3,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 2.7,
+          "writingExpected": 90,
+          "writingHigher": 46,
+          "writingProgress": 2.6,
+          "writingProgressLower": 1.2,
+          "writingProgressUpper": 3.9,
+          "gpsExpected": 81,
+          "gpsHigher": 42,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -1840,6 +2928,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 84,
+          "readingExpected": 86,
+          "readingHigher": 52,
+          "readingScaledScore": 108,
+          "readingProgress": 2,
+          "readingProgressLower": 0.3,
+          "readingProgressUpper": 3.8,
+          "mathsExpected": 86,
+          "mathsHigher": 38,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.5,
+          "mathsProgressLower": -1.2,
+          "mathsProgressUpper": 2.2,
+          "gpsExpected": 81,
+          "gpsHigher": 43,
+          "gpsScaledScore": 107,
+          "combinedExpected": 83,
+          "combinedHigher": 29,
+          "writingExpected": 86,
+          "writingHigher": 40,
+          "writingProgress": 3.7,
+          "writingProgressLower": 2,
+          "writingProgressUpper": 5.4
         }
       }
     },
@@ -1891,6 +3010,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 95,
+          "writingExpected": 72,
+          "writingHigher": 16,
+          "writingProgress": 2.3,
+          "writingProgressLower": 0.5,
+          "writingProgressUpper": 4,
+          "readingExpected": 74,
+          "readingHigher": 26,
+          "readingScaledScore": 105,
+          "readingProgress": 1,
+          "readingProgressLower": -0.8,
+          "readingProgressUpper": 2.7,
+          "mathsExpected": 78,
+          "mathsHigher": 31,
+          "mathsScaledScore": 105,
+          "mathsProgress": 2,
+          "mathsProgressLower": 0.3,
+          "mathsProgressUpper": 3.7,
+          "gpsExpected": 86,
+          "gpsHigher": 36,
+          "gpsScaledScore": 106,
+          "combinedExpected": 64,
+          "combinedHigher": 10
         }
       }
     },
@@ -1942,6 +3092,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 78,
+          "combinedHigher": 15,
+          "gpsExpected": 78,
+          "gpsHigher": 36,
+          "gpsScaledScore": 109,
+          "scienceExpected": 87,
+          "mathsExpected": 85,
+          "mathsHigher": 29,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.7,
+          "mathsProgressLower": 0.7,
+          "mathsProgressUpper": 4.7,
+          "writingExpected": 82,
+          "writingHigher": 27,
+          "writingProgress": 4.6,
+          "writingProgressLower": 2.7,
+          "writingProgressUpper": 6.6,
+          "readingExpected": 85,
+          "readingHigher": 25,
+          "readingScaledScore": 107,
+          "readingProgress": 1.9,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 4
         }
       }
     },
@@ -1993,6 +3174,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 69,
+          "readingHigher": 15,
+          "readingScaledScore": 104,
+          "readingProgress": 0.6,
+          "readingProgressLower": -2.1,
+          "readingProgressUpper": 3.3,
+          "gpsExpected": 88,
+          "gpsHigher": 35,
+          "gpsScaledScore": 106,
+          "mathsExpected": 62,
+          "mathsHigher": 15,
+          "mathsScaledScore": 104,
+          "mathsProgress": 1.2,
+          "mathsProgressLower": -1.4,
+          "mathsProgressUpper": 3.8,
+          "scienceExpected": 92,
+          "combinedExpected": 46,
+          "combinedHigher": 8,
+          "writingExpected": 81,
+          "writingHigher": 23,
+          "writingProgress": 5.3,
+          "writingProgressLower": 2.8,
+          "writingProgressUpper": 7.9
         }
       }
     },
@@ -2044,6 +3256,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 80,
+          "combinedHigher": 4,
+          "gpsExpected": 92,
+          "gpsHigher": 24,
+          "gpsScaledScore": 106,
+          "mathsExpected": 92,
+          "mathsHigher": 40,
+          "mathsScaledScore": 108,
+          "mathsProgress": 0.6,
+          "mathsProgressLower": -2,
+          "mathsProgressUpper": 3.3,
+          "scienceExpected": 88,
+          "readingExpected": 88,
+          "readingHigher": 12,
+          "readingScaledScore": 106,
+          "readingProgress": -1.7,
+          "readingProgressLower": -4.4,
+          "readingProgressUpper": 1.1,
+          "writingExpected": 84,
+          "writingHigher": 24,
+          "writingProgress": 0.4,
+          "writingProgressLower": -2.3,
+          "writingProgressUpper": 3.1
         }
       }
     },
@@ -2095,6 +3338,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 76,
+          "mathsHigher": 25,
+          "mathsScaledScore": 103,
+          "mathsProgress": 0.7,
+          "mathsProgressLower": -0.7,
+          "mathsProgressUpper": 2.2,
+          "scienceExpected": 88,
+          "writingExpected": 76,
+          "writingHigher": 8,
+          "writingProgress": 1.3,
+          "writingProgressLower": -0.2,
+          "writingProgressUpper": 2.7,
+          "gpsExpected": 82,
+          "gpsHigher": 43,
+          "gpsScaledScore": 107,
+          "combinedExpected": 65,
+          "combinedHigher": 7,
+          "readingExpected": 72,
+          "readingHigher": 23,
+          "readingScaledScore": 103,
+          "readingProgress": -0.4,
+          "readingProgressLower": -1.8,
+          "readingProgressUpper": 1.1
         }
       }
     },
@@ -2146,6 +3420,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 91,
+          "gpsHigher": 56,
+          "gpsScaledScore": 109,
+          "writingExpected": 91,
+          "writingHigher": 27,
+          "writingProgress": 3.3,
+          "writingProgressLower": 1.3,
+          "writingProgressUpper": 5.3,
+          "mathsExpected": 84,
+          "mathsHigher": 42,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 0.8,
+          "mathsProgressUpper": 4.8,
+          "readingExpected": 80,
+          "readingHigher": 42,
+          "readingScaledScore": 107,
+          "readingProgress": 1.6,
+          "readingProgressLower": -0.5,
+          "readingProgressUpper": 3.6,
+          "combinedExpected": 76,
+          "combinedHigher": 20,
+          "scienceExpected": 91
         }
       }
     },
@@ -2197,6 +3502,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 88,
+          "writingHigher": 30,
+          "writingProgress": 1,
+          "writingProgressLower": -0.5,
+          "writingProgressUpper": 2.5,
+          "scienceExpected": 96,
+          "readingExpected": 91,
+          "readingHigher": 63,
+          "readingScaledScore": 111,
+          "readingProgress": 2.6,
+          "readingProgressLower": 1,
+          "readingProgressUpper": 4.1,
+          "mathsExpected": 90,
+          "mathsHigher": 47,
+          "mathsScaledScore": 109,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0.4,
+          "mathsProgressUpper": 3.4,
+          "combinedExpected": 85,
+          "combinedHigher": 25,
+          "gpsExpected": 90,
+          "gpsHigher": 63,
+          "gpsScaledScore": 111
         }
       }
     },
@@ -2248,6 +3584,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 93,
+          "readingExpected": 95,
+          "readingHigher": 49,
+          "readingScaledScore": 110,
+          "readingProgress": 2.8,
+          "readingProgressLower": 0.6,
+          "readingProgressUpper": 5,
+          "gpsExpected": 98,
+          "gpsHigher": 74,
+          "gpsScaledScore": 113,
+          "writingExpected": 98,
+          "writingHigher": 30,
+          "writingProgress": 3.2,
+          "writingProgressLower": 1,
+          "writingProgressUpper": 5.3,
+          "combinedExpected": 93,
+          "combinedHigher": 19,
+          "mathsExpected": 98,
+          "mathsHigher": 47,
+          "mathsScaledScore": 109,
+          "mathsProgress": 2,
+          "mathsProgressLower": -0.1,
+          "mathsProgressUpper": 4.2
         }
       }
     },
@@ -2299,6 +3666,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 86,
+          "readingExpected": 90,
+          "readingHigher": 37,
+          "readingScaledScore": 108,
+          "readingProgress": 2.8,
+          "readingProgressLower": 0.8,
+          "readingProgressUpper": 4.8,
+          "gpsExpected": 92,
+          "gpsHigher": 33,
+          "gpsScaledScore": 108,
+          "combinedExpected": 78,
+          "combinedHigher": 6,
+          "mathsExpected": 90,
+          "mathsHigher": 27,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 3.9,
+          "writingExpected": 84,
+          "writingHigher": 6,
+          "writingProgress": 1.4,
+          "writingProgressLower": -0.5,
+          "writingProgressUpper": 3.4
         }
       }
     },
@@ -2350,6 +3748,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 82,
+          "writingHigher": 33,
+          "writingProgress": 3.2,
+          "writingProgressLower": 1.5,
+          "writingProgressUpper": 4.8,
+          "readingExpected": 85,
+          "readingHigher": 32,
+          "readingScaledScore": 107,
+          "readingProgress": 1.4,
+          "readingProgressLower": -0.3,
+          "readingProgressUpper": 3.1,
+          "scienceExpected": 88,
+          "gpsExpected": 88,
+          "gpsHigher": 45,
+          "gpsScaledScore": 109,
+          "mathsExpected": 82,
+          "mathsHigher": 37,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.7,
+          "mathsProgressLower": 0.1,
+          "mathsProgressUpper": 3.4,
+          "combinedExpected": 78,
+          "combinedHigher": 17
         }
       }
     },
@@ -2401,6 +3830,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 82,
+          "gpsHigher": 43,
+          "gpsScaledScore": 108,
+          "scienceExpected": 91,
+          "readingExpected": 86,
+          "readingHigher": 27,
+          "readingScaledScore": 107,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0,
+          "readingProgressUpper": 3.7,
+          "mathsExpected": 77,
+          "mathsHigher": 32,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 3.7,
+          "writingExpected": 68,
+          "writingHigher": 7,
+          "writingProgress": -0.6,
+          "writingProgressLower": -2.4,
+          "writingProgressUpper": 1.2,
+          "combinedExpected": 59,
+          "combinedHigher": 7
         }
       }
     },
@@ -2452,6 +3912,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 97,
+          "mathsHigher": 31,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -1.1,
+          "mathsProgressUpper": 3.6,
+          "readingExpected": 86,
+          "readingHigher": 31,
+          "readingScaledScore": 106,
+          "readingProgress": 0.1,
+          "readingProgressLower": -2.3,
+          "readingProgressUpper": 2.5,
+          "writingExpected": 90,
+          "writingHigher": 10,
+          "writingProgress": 0.8,
+          "writingProgressLower": -1.5,
+          "writingProgressUpper": 3.2,
+          "combinedExpected": 83,
+          "combinedHigher": 7,
+          "scienceExpected": 86,
+          "gpsExpected": 90,
+          "gpsHigher": 45,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -2503,6 +3994,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 93,
+          "mathsHigher": 50,
+          "mathsScaledScore": 110,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 0.8,
+          "mathsProgressUpper": 4.7,
+          "combinedExpected": 85,
+          "combinedHigher": 25,
+          "scienceExpected": 92,
+          "gpsExpected": 83,
+          "gpsHigher": 41,
+          "gpsScaledScore": 108,
+          "readingExpected": 91,
+          "readingHigher": 50,
+          "readingScaledScore": 109,
+          "readingProgress": 1.9,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 3.8,
+          "writingExpected": 92,
+          "writingHigher": 30,
+          "writingProgress": 2.9,
+          "writingProgressLower": 0.9,
+          "writingProgressUpper": 4.8
         }
       }
     },
@@ -2554,6 +4076,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 72,
+          "combinedHigher": 12,
+          "readingExpected": 79,
+          "readingHigher": 27,
+          "readingScaledScore": 106,
+          "readingProgress": 0,
+          "readingProgressLower": -1.5,
+          "readingProgressUpper": 1.5,
+          "mathsExpected": 82,
+          "mathsHigher": 29,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.7,
+          "mathsProgressLower": -0.8,
+          "mathsProgressUpper": 2.1,
+          "writingExpected": 83,
+          "writingHigher": 16,
+          "writingProgress": 1,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 2.5,
+          "gpsExpected": 80,
+          "gpsHigher": 48,
+          "gpsScaledScore": 108,
+          "scienceExpected": 90
         }
       }
     },
@@ -2605,6 +4158,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 87,
+          "gpsHigher": 53,
+          "gpsScaledScore": 109,
+          "combinedExpected": 71,
+          "combinedHigher": 13,
+          "writingExpected": 81,
+          "writingHigher": 13,
+          "writingProgress": 1.6,
+          "writingProgressLower": 0.1,
+          "writingProgressUpper": 3.1,
+          "readingExpected": 83,
+          "readingHigher": 35,
+          "readingScaledScore": 106,
+          "readingProgress": 1.3,
+          "readingProgressLower": -0.2,
+          "readingProgressUpper": 2.9,
+          "mathsExpected": 82,
+          "mathsHigher": 30,
+          "mathsScaledScore": 105,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -0.2,
+          "mathsProgressUpper": 2.8,
+          "scienceExpected": 91
         }
       }
     },
@@ -2656,6 +4240,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 83,
+          "mathsHigher": 26,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.1,
+          "mathsProgressLower": -0.7,
+          "mathsProgressUpper": 2.8,
+          "gpsExpected": 81,
+          "gpsHigher": 29,
+          "gpsScaledScore": 106,
+          "readingExpected": 83,
+          "readingHigher": 33,
+          "readingScaledScore": 107,
+          "readingProgress": 0.9,
+          "readingProgressLower": -0.8,
+          "readingProgressUpper": 2.7,
+          "scienceExpected": 86,
+          "combinedExpected": 71,
+          "combinedHigher": 16,
+          "writingExpected": 78,
+          "writingHigher": 28,
+          "writingProgress": 3,
+          "writingProgressLower": 1.2,
+          "writingProgressUpper": 4.7
         }
       }
     },
@@ -2707,6 +4322,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 95,
+          "mathsHigher": 62,
+          "mathsScaledScore": 111,
+          "mathsProgress": 4.2,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 5.8,
+          "combinedExpected": 86,
+          "combinedHigher": 29,
+          "gpsExpected": 95,
+          "gpsHigher": 72,
+          "gpsScaledScore": 113,
+          "readingExpected": 90,
+          "readingHigher": 66,
+          "readingScaledScore": 111,
+          "readingProgress": 3.5,
+          "readingProgressLower": 1.8,
+          "readingProgressUpper": 5.3,
+          "writingExpected": 90,
+          "writingHigher": 36,
+          "writingProgress": 2.4,
+          "writingProgressLower": 0.7,
+          "writingProgressUpper": 4.1,
+          "scienceExpected": 95
         }
       }
     },
@@ -2758,6 +4404,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 80,
+          "writingHigher": 13,
+          "writingProgress": 1.4,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 3.2,
+          "mathsExpected": 82,
+          "mathsHigher": 47,
+          "mathsScaledScore": 107,
+          "mathsProgress": 3.4,
+          "mathsProgressLower": 1.6,
+          "mathsProgressUpper": 5.2,
+          "gpsExpected": 83,
+          "gpsHigher": 43,
+          "gpsScaledScore": 109,
+          "readingExpected": 77,
+          "readingHigher": 37,
+          "readingScaledScore": 106,
+          "readingProgress": 0.7,
+          "readingProgressLower": -1.1,
+          "readingProgressUpper": 2.5,
+          "combinedExpected": 73,
+          "combinedHigher": 12,
+          "scienceExpected": 87
         }
       }
     },
@@ -2809,6 +4486,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 83,
+          "readingHigher": 37,
+          "readingScaledScore": 107,
+          "readingProgress": -0.7,
+          "readingProgressLower": -2.2,
+          "readingProgressUpper": 0.7,
+          "mathsExpected": 80,
+          "mathsHigher": 39,
+          "mathsScaledScore": 107,
+          "mathsProgress": 0.4,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 1.8,
+          "scienceExpected": 86,
+          "writingExpected": 78,
+          "writingHigher": 16,
+          "writingProgress": -0.7,
+          "writingProgressLower": -2.2,
+          "writingProgressUpper": 0.7,
+          "combinedExpected": 74,
+          "combinedHigher": 16,
+          "gpsExpected": 86,
+          "gpsHigher": 49,
+          "gpsScaledScore": 109
         }
       }
     },
@@ -2860,6 +4568,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 82,
+          "readingHigher": 43,
+          "readingScaledScore": 108,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0.4,
+          "readingProgressUpper": 3.2,
+          "combinedExpected": 73,
+          "combinedHigher": 0,
+          "scienceExpected": 95,
+          "writingExpected": 76,
+          "writingHigher": 0,
+          "writingProgress": -1.6,
+          "writingProgressLower": -3,
+          "writingProgressUpper": -0.3,
+          "gpsExpected": 88,
+          "gpsHigher": 50,
+          "gpsScaledScore": 109,
+          "mathsExpected": 92,
+          "mathsHigher": 59,
+          "mathsScaledScore": 109,
+          "mathsProgress": 4.3,
+          "mathsProgressLower": 2.9,
+          "mathsProgressUpper": 5.7
         }
       }
     },
@@ -2911,6 +4650,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 72,
+          "combinedHigher": 15,
+          "readingExpected": 78,
+          "readingHigher": 33,
+          "readingScaledScore": 106,
+          "readingProgress": 4.2,
+          "readingProgressLower": 2.1,
+          "readingProgressUpper": 6.2,
+          "writingExpected": 80,
+          "writingHigher": 24,
+          "writingProgress": 5.4,
+          "writingProgressLower": 3.5,
+          "writingProgressUpper": 7.4,
+          "mathsExpected": 80,
+          "mathsHigher": 37,
+          "mathsScaledScore": 106,
+          "mathsProgress": 5.4,
+          "mathsProgressLower": 3.4,
+          "mathsProgressUpper": 7.3,
+          "scienceExpected": 80,
+          "gpsExpected": 83,
+          "gpsHigher": 46,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -2962,6 +4732,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 68,
+          "readingHigher": 21,
+          "readingScaledScore": 103,
+          "readingProgress": -0.8,
+          "readingProgressLower": -2.3,
+          "readingProgressUpper": 0.8,
+          "gpsExpected": 69,
+          "gpsHigher": 23,
+          "gpsScaledScore": 105,
+          "mathsExpected": 73,
+          "mathsHigher": 20,
+          "mathsScaledScore": 104,
+          "mathsProgress": 0.5,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 2,
+          "combinedExpected": 60,
+          "combinedHigher": 9,
+          "scienceExpected": 78,
+          "writingExpected": 75,
+          "writingHigher": 19,
+          "writingProgress": 1.6,
+          "writingProgressLower": 0.2,
+          "writingProgressUpper": 3.1
         }
       }
     },
@@ -3013,6 +4814,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 68,
+          "combinedHigher": 3,
+          "scienceExpected": 77,
+          "readingExpected": 70,
+          "readingHigher": 18,
+          "readingScaledScore": 103,
+          "readingProgress": -0.7,
+          "readingProgressLower": -2.4,
+          "readingProgressUpper": 0.9,
+          "writingExpected": 80,
+          "writingHigher": 3,
+          "writingProgress": 1.4,
+          "writingProgressLower": -0.2,
+          "writingProgressUpper": 3.1,
+          "gpsExpected": 77,
+          "gpsHigher": 47,
+          "gpsScaledScore": 106,
+          "mathsExpected": 80,
+          "mathsHigher": 33,
+          "mathsScaledScore": 105,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -0.3,
+          "mathsProgressUpper": 3
         }
       }
     },
@@ -3064,6 +4896,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 85,
+          "gpsExpected": 82,
+          "gpsHigher": 49,
+          "gpsScaledScore": 109,
+          "mathsExpected": 88,
+          "mathsHigher": 42,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.9,
+          "mathsProgressLower": 1.5,
+          "mathsProgressUpper": 4.3,
+          "writingExpected": 80,
+          "writingHigher": 15,
+          "writingProgress": 1.4,
+          "writingProgressLower": 0,
+          "writingProgressUpper": 2.7,
+          "combinedExpected": 70,
+          "combinedHigher": 12,
+          "readingExpected": 76,
+          "readingHigher": 37,
+          "readingScaledScore": 107,
+          "readingProgress": 0.7,
+          "readingProgressLower": -0.7,
+          "readingProgressUpper": 2.1
         }
       }
     },
@@ -3115,6 +4978,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 77,
+          "readingHigher": 25,
+          "readingScaledScore": 105,
+          "readingProgress": -0.2,
+          "readingProgressLower": -2.2,
+          "readingProgressUpper": 1.7,
+          "mathsExpected": 83,
+          "mathsHigher": 34,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 3.7,
+          "gpsExpected": 87,
+          "gpsHigher": 30,
+          "gpsScaledScore": 106,
+          "scienceExpected": 85,
+          "combinedExpected": 60,
+          "combinedHigher": 2,
+          "writingExpected": 70,
+          "writingHigher": 6,
+          "writingProgress": -0.9,
+          "writingProgressLower": -2.8,
+          "writingProgressUpper": 1
         }
       }
     },
@@ -3166,6 +5060,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 85,
+          "combinedHigher": 16,
+          "writingExpected": 89,
+          "writingHigher": 18,
+          "writingProgress": -0.1,
+          "writingProgressLower": -1.3,
+          "writingProgressUpper": 1.2,
+          "gpsExpected": 93,
+          "gpsHigher": 55,
+          "gpsScaledScore": 110,
+          "scienceExpected": 96,
+          "readingExpected": 91,
+          "readingHigher": 51,
+          "readingScaledScore": 110,
+          "readingProgress": 1.1,
+          "readingProgressLower": -0.2,
+          "readingProgressUpper": 2.3,
+          "mathsExpected": 90,
+          "mathsHigher": 52,
+          "mathsScaledScore": 110,
+          "mathsProgress": 2.3,
+          "mathsProgressLower": 1.1,
+          "mathsProgressUpper": 3.5
         }
       }
     },
@@ -3217,6 +5142,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 93,
+          "gpsExpected": 79,
+          "gpsHigher": 48,
+          "gpsScaledScore": 108,
+          "combinedExpected": 66,
+          "combinedHigher": 9,
+          "writingExpected": 72,
+          "writingHigher": 13,
+          "writingProgress": 0.6,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 1.8,
+          "mathsExpected": 84,
+          "mathsHigher": 44,
+          "mathsScaledScore": 108,
+          "mathsProgress": 3,
+          "mathsProgressLower": 1.8,
+          "mathsProgressUpper": 4.2,
+          "readingExpected": 83,
+          "readingHigher": 47,
+          "readingScaledScore": 108,
+          "readingProgress": 2.7,
+          "readingProgressLower": 1.4,
+          "readingProgressUpper": 3.9
         }
       }
     },
@@ -3268,6 +5224,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 78,
+          "combinedHigher": 14,
+          "scienceExpected": 87,
+          "gpsExpected": 86,
+          "gpsHigher": 51,
+          "gpsScaledScore": 109,
+          "writingExpected": 84,
+          "writingHigher": 14,
+          "writingProgress": 1.8,
+          "writingProgressLower": 0.6,
+          "writingProgressUpper": 3.1,
+          "mathsExpected": 86,
+          "mathsHigher": 47,
+          "mathsScaledScore": 108,
+          "mathsProgress": 3.8,
+          "mathsProgressLower": 2.6,
+          "mathsProgressUpper": 5,
+          "readingExpected": 83,
+          "readingHigher": 39,
+          "readingScaledScore": 107,
+          "readingProgress": 1.7,
+          "readingProgressLower": 0.4,
+          "readingProgressUpper": 2.9
         }
       }
     },
@@ -3319,6 +5306,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 80,
+          "combinedHigher": 12,
+          "writingExpected": 81,
+          "writingHigher": 12,
+          "writingProgress": 3.5,
+          "writingProgressLower": 2.1,
+          "writingProgressUpper": 4.8,
+          "readingExpected": 89,
+          "readingHigher": 36,
+          "readingScaledScore": 107,
+          "readingProgress": 4.3,
+          "readingProgressLower": 2.9,
+          "readingProgressUpper": 5.7,
+          "mathsExpected": 83,
+          "mathsHigher": 29,
+          "mathsScaledScore": 105,
+          "mathsProgress": 3,
+          "mathsProgressLower": 1.6,
+          "mathsProgressUpper": 4.3,
+          "scienceExpected": 82,
+          "gpsExpected": 89,
+          "gpsHigher": 46,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -3370,6 +5388,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 90,
+          "gpsHigher": 46,
+          "gpsScaledScore": 109,
+          "mathsExpected": 93,
+          "mathsHigher": 44,
+          "mathsScaledScore": 109,
+          "mathsProgress": 3.7,
+          "mathsProgressLower": 2.1,
+          "mathsProgressUpper": 5.4,
+          "combinedExpected": 92,
+          "combinedHigher": 14,
+          "writingExpected": 93,
+          "writingHigher": 15,
+          "writingProgress": 2.4,
+          "writingProgressLower": 0.8,
+          "writingProgressUpper": 4.1,
+          "scienceExpected": 93,
+          "readingExpected": 95,
+          "readingHigher": 63,
+          "readingScaledScore": 110,
+          "readingProgress": 4.7,
+          "readingProgressLower": 3,
+          "readingProgressUpper": 6.3
         }
       }
     },
@@ -3421,6 +5470,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 98,
+          "mathsHigher": 60,
+          "mathsScaledScore": 112,
+          "mathsProgress": 6,
+          "mathsProgressLower": 4.6,
+          "mathsProgressUpper": 7.3,
+          "gpsExpected": 95,
+          "gpsHigher": 70,
+          "gpsScaledScore": 113,
+          "scienceExpected": 95,
+          "combinedExpected": 89,
+          "combinedHigher": 13,
+          "readingExpected": 91,
+          "readingHigher": 61,
+          "readingScaledScore": 110,
+          "readingProgress": 3.8,
+          "readingProgressLower": 2.5,
+          "readingProgressUpper": 5.2,
+          "writingExpected": 91,
+          "writingHigher": 13,
+          "writingProgress": 1,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 2.3
         }
       }
     },
@@ -3472,6 +5552,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 74,
+          "gpsHigher": 28,
+          "gpsScaledScore": 104,
+          "mathsExpected": 78,
+          "mathsHigher": 30,
+          "mathsScaledScore": 105,
+          "mathsProgress": 5.2,
+          "mathsProgressLower": 3.2,
+          "mathsProgressUpper": 7.3,
+          "writingExpected": 72,
+          "writingHigher": 7,
+          "writingProgress": 3.3,
+          "writingProgressLower": 1.3,
+          "writingProgressUpper": 5.4,
+          "combinedExpected": 67,
+          "combinedHigher": 2,
+          "readingExpected": 72,
+          "readingHigher": 22,
+          "readingScaledScore": 102,
+          "readingProgress": 2.3,
+          "readingProgressLower": 0.3,
+          "readingProgressUpper": 4.4,
+          "scienceExpected": 80
         }
       }
     },
@@ -3523,6 +5634,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 78,
+          "writingHigher": 16,
+          "writingProgress": -0.6,
+          "writingProgressLower": -2,
+          "writingProgressUpper": 0.9,
+          "mathsExpected": 92,
+          "mathsHigher": 66,
+          "mathsScaledScore": 111,
+          "mathsProgress": 4.2,
+          "mathsProgressLower": 2.7,
+          "mathsProgressUpper": 5.6,
+          "scienceExpected": 90,
+          "combinedExpected": 78,
+          "combinedHigher": 16,
+          "readingExpected": 92,
+          "readingHigher": 58,
+          "readingScaledScore": 111,
+          "readingProgress": 2.6,
+          "readingProgressLower": 1.1,
+          "readingProgressUpper": 4.1,
+          "gpsExpected": 90,
+          "gpsHigher": 72,
+          "gpsScaledScore": 112
         }
       }
     },
@@ -3574,6 +5716,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 79,
+          "readingHigher": 33,
+          "readingScaledScore": 106,
+          "readingProgress": 1.7,
+          "readingProgressLower": 0,
+          "readingProgressUpper": 3.5,
+          "writingExpected": 76,
+          "writingHigher": 4,
+          "writingProgress": 1.3,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 3,
+          "gpsExpected": 86,
+          "gpsHigher": 39,
+          "gpsScaledScore": 108,
+          "scienceExpected": 88,
+          "mathsExpected": 78,
+          "mathsHigher": 24,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.4,
+          "mathsProgressLower": -1.3,
+          "mathsProgressUpper": 2.1,
+          "combinedExpected": 68,
+          "combinedHigher": 4
         }
       }
     },
@@ -3625,6 +5798,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 90,
+          "combinedExpected": 67,
+          "combinedHigher": 3,
+          "gpsExpected": 85,
+          "gpsHigher": 36,
+          "gpsScaledScore": 107,
+          "readingExpected": 80,
+          "readingHigher": 34,
+          "readingScaledScore": 107,
+          "readingProgress": 0.5,
+          "readingProgressLower": -0.9,
+          "readingProgressUpper": 1.9,
+          "mathsExpected": 74,
+          "mathsHigher": 31,
+          "mathsScaledScore": 105,
+          "mathsProgress": -0.7,
+          "mathsProgressLower": -2.1,
+          "mathsProgressUpper": 0.7,
+          "writingExpected": 85,
+          "writingHigher": 7,
+          "writingProgress": 0.1,
+          "writingProgressLower": -1.3,
+          "writingProgressUpper": 1.5
         }
       }
     },
@@ -3676,6 +5880,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 94,
+          "gpsHigher": 69,
+          "gpsScaledScore": 113,
+          "writingExpected": 87,
+          "writingHigher": 17,
+          "writingProgress": -0.9,
+          "writingProgressLower": -2.6,
+          "writingProgressUpper": 0.9,
+          "combinedExpected": 87,
+          "combinedHigher": 17,
+          "readingExpected": 96,
+          "readingHigher": 69,
+          "readingScaledScore": 113,
+          "readingProgress": 3.4,
+          "readingProgressLower": 1.5,
+          "readingProgressUpper": 5.2,
+          "scienceExpected": 98,
+          "mathsExpected": 96,
+          "mathsHigher": 63,
+          "mathsScaledScore": 112,
+          "mathsProgress": 2.5,
+          "mathsProgressLower": 0.7,
+          "mathsProgressUpper": 4.2
         }
       }
     },
@@ -3727,6 +5962,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 80,
+          "readingHigher": 48,
+          "readingScaledScore": 108,
+          "readingProgress": 0.2,
+          "readingProgressLower": -1.4,
+          "readingProgressUpper": 1.9,
+          "gpsExpected": 78,
+          "gpsHigher": 37,
+          "gpsScaledScore": 107,
+          "combinedExpected": 77,
+          "combinedHigher": 7,
+          "scienceExpected": 80,
+          "writingExpected": 80,
+          "writingHigher": 7,
+          "writingProgress": -0.9,
+          "writingProgressLower": -2.5,
+          "writingProgressUpper": 0.7,
+          "mathsExpected": 88,
+          "mathsHigher": 42,
+          "mathsScaledScore": 108,
+          "mathsProgress": 1.6,
+          "mathsProgressLower": -0.1,
+          "mathsProgressUpper": 3.2
         }
       }
     },
@@ -3778,6 +6044,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 88,
+          "writingHigher": 12,
+          "writingProgress": 4.3,
+          "writingProgressLower": 1.7,
+          "writingProgressUpper": 7,
+          "gpsExpected": 73,
+          "gpsHigher": 31,
+          "gpsScaledScore": 105,
+          "readingExpected": 85,
+          "readingHigher": 27,
+          "readingScaledScore": 106,
+          "readingProgress": 3.8,
+          "readingProgressLower": 1.1,
+          "readingProgressUpper": 6.5,
+          "scienceExpected": 88,
+          "mathsExpected": 88,
+          "mathsHigher": 50,
+          "mathsScaledScore": 109,
+          "mathsProgress": 7.8,
+          "mathsProgressLower": 5.2,
+          "mathsProgressUpper": 10.4,
+          "combinedExpected": 85,
+          "combinedHigher": 8
         }
       }
     },
@@ -3829,6 +6126,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 87,
+          "writingHigher": 20,
+          "writingProgress": 0.7,
+          "writingProgressLower": -0.7,
+          "writingProgressUpper": 2.1,
+          "gpsExpected": 94,
+          "gpsHigher": 52,
+          "gpsScaledScore": 111,
+          "mathsExpected": 95,
+          "mathsHigher": 42,
+          "mathsScaledScore": 108,
+          "mathsProgress": 1.4,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 2.8,
+          "scienceExpected": 93,
+          "readingExpected": 94,
+          "readingHigher": 57,
+          "readingScaledScore": 110,
+          "readingProgress": 2.3,
+          "readingProgressLower": 0.9,
+          "readingProgressUpper": 3.7,
+          "combinedExpected": 86,
+          "combinedHigher": 16
         }
       }
     },
@@ -3880,6 +6208,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 72,
+          "mathsHigher": 17,
+          "mathsScaledScore": 104,
+          "mathsProgress": 0.4,
+          "mathsProgressLower": -1.2,
+          "mathsProgressUpper": 2,
+          "combinedExpected": 61,
+          "combinedHigher": 0,
+          "scienceExpected": 88,
+          "readingExpected": 65,
+          "readingHigher": 28,
+          "readingScaledScore": 104,
+          "readingProgress": 0,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 1.7,
+          "gpsExpected": 75,
+          "gpsHigher": 25,
+          "gpsScaledScore": 105,
+          "writingExpected": 74,
+          "writingHigher": 0,
+          "writingProgress": -0.1,
+          "writingProgressLower": -1.7,
+          "writingProgressUpper": 1.5
         }
       }
     },
@@ -3931,6 +6290,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 94,
+          "gpsExpected": 93,
+          "gpsHigher": 44,
+          "gpsScaledScore": 109,
+          "combinedExpected": 80,
+          "combinedHigher": 18,
+          "mathsExpected": 84,
+          "mathsHigher": 30,
+          "mathsScaledScore": 107,
+          "mathsProgress": 0.8,
+          "mathsProgressLower": -0.6,
+          "mathsProgressUpper": 2.2,
+          "readingExpected": 92,
+          "readingHigher": 44,
+          "readingScaledScore": 109,
+          "readingProgress": 1.9,
+          "readingProgressLower": 0.5,
+          "readingProgressUpper": 3.3,
+          "writingExpected": 87,
+          "writingHigher": 19,
+          "writingProgress": 1.2,
+          "writingProgressLower": -0.2,
+          "writingProgressUpper": 2.5
         }
       }
     },
@@ -3982,6 +6372,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 76,
+          "mathsHigher": 30,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.3,
+          "mathsProgressLower": -1.1,
+          "mathsProgressUpper": 1.7,
+          "scienceExpected": 93,
+          "combinedExpected": 60,
+          "combinedHigher": 1,
+          "gpsExpected": 76,
+          "gpsHigher": 31,
+          "gpsScaledScore": 106,
+          "readingExpected": 79,
+          "readingHigher": 25,
+          "readingScaledScore": 105,
+          "readingProgress": -0.8,
+          "readingProgressLower": -2.2,
+          "readingProgressUpper": 0.6,
+          "writingExpected": 70,
+          "writingHigher": 1,
+          "writingProgress": -1.8,
+          "writingProgressLower": -3.2,
+          "writingProgressUpper": -0.4
         }
       }
     },
@@ -4033,6 +6454,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 78,
+          "writingHigher": 0,
+          "writingProgress": -0.2,
+          "writingProgressLower": -1.9,
+          "writingProgressUpper": 1.6,
+          "scienceExpected": 86,
+          "mathsExpected": 88,
+          "mathsHigher": 36,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.6,
+          "mathsProgressLower": -0.2,
+          "mathsProgressUpper": 3.3,
+          "combinedExpected": 71,
+          "combinedHigher": 0,
+          "readingExpected": 78,
+          "readingHigher": 40,
+          "readingScaledScore": 106,
+          "readingProgress": 1.1,
+          "readingProgressLower": -0.7,
+          "readingProgressUpper": 2.9,
+          "gpsExpected": 84,
+          "gpsHigher": 52,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -4084,6 +6536,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 92,
+          "readingExpected": 90,
+          "readingHigher": 43,
+          "readingScaledScore": 109,
+          "readingProgress": 2.6,
+          "readingProgressLower": 0.7,
+          "readingProgressUpper": 4.5,
+          "mathsExpected": 90,
+          "mathsHigher": 55,
+          "mathsScaledScore": 110,
+          "mathsProgress": 4,
+          "mathsProgressLower": 2.1,
+          "mathsProgressUpper": 5.8,
+          "writingExpected": 80,
+          "writingHigher": 29,
+          "writingProgress": 2.5,
+          "writingProgressLower": 0.7,
+          "writingProgressUpper": 4.4,
+          "gpsExpected": 90,
+          "gpsHigher": 63,
+          "gpsScaledScore": 112,
+          "combinedExpected": 78,
+          "combinedHigher": 24
         }
       }
     },
@@ -4135,6 +6618,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 83,
+          "writingHigher": 16,
+          "writingProgress": 0.1,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 1.5,
+          "scienceExpected": 93,
+          "gpsExpected": 82,
+          "gpsHigher": 47,
+          "gpsScaledScore": 108,
+          "readingExpected": 87,
+          "readingHigher": 27,
+          "readingScaledScore": 107,
+          "readingProgress": -0.5,
+          "readingProgressLower": -1.8,
+          "readingProgressUpper": 0.9,
+          "combinedExpected": 81,
+          "combinedHigher": 8,
+          "mathsExpected": 87,
+          "mathsHigher": 30,
+          "mathsScaledScore": 106,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -1.8,
+          "mathsProgressUpper": 0.9
         }
       }
     },
@@ -4186,6 +6700,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 56,
+          "combinedHigher": 4,
+          "readingExpected": 71,
+          "readingHigher": 22,
+          "readingScaledScore": 104,
+          "readingProgress": -1.9,
+          "readingProgressLower": -3.9,
+          "readingProgressUpper": 0,
+          "mathsExpected": 71,
+          "mathsHigher": 20,
+          "mathsScaledScore": 104,
+          "mathsProgress": -1,
+          "mathsProgressLower": -3,
+          "mathsProgressUpper": 1,
+          "scienceExpected": 84,
+          "writingExpected": 82,
+          "writingHigher": 13,
+          "writingProgress": 0.5,
+          "writingProgressLower": -1.4,
+          "writingProgressUpper": 2.4,
+          "gpsExpected": 76,
+          "gpsHigher": 33,
+          "gpsScaledScore": 105
         }
       }
     },
@@ -4237,6 +6782,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 88,
+          "gpsExpected": 80,
+          "gpsHigher": 32,
+          "gpsScaledScore": 106,
+          "mathsExpected": 71,
+          "mathsHigher": 27,
+          "mathsScaledScore": 105,
+          "mathsProgress": 1.1,
+          "mathsProgressLower": -0.3,
+          "mathsProgressUpper": 2.5,
+          "combinedExpected": 63,
+          "combinedHigher": 8,
+          "readingExpected": 84,
+          "readingHigher": 33,
+          "readingScaledScore": 107,
+          "readingProgress": 2.4,
+          "readingProgressLower": 1,
+          "readingProgressUpper": 3.8,
+          "writingExpected": 85,
+          "writingHigher": 8,
+          "writingProgress": 2.4,
+          "writingProgressLower": 1,
+          "writingProgressUpper": 3.8
         }
       }
     },
@@ -4288,6 +6864,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 88,
+          "readingHigher": 52,
+          "readingScaledScore": 109,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0.1,
+          "readingProgressUpper": 3.5,
+          "scienceExpected": 87,
+          "writingExpected": 82,
+          "writingHigher": 23,
+          "writingProgress": 1,
+          "writingProgressLower": -0.7,
+          "writingProgressUpper": 2.7,
+          "gpsExpected": 87,
+          "gpsHigher": 48,
+          "gpsScaledScore": 109,
+          "combinedExpected": 80,
+          "combinedHigher": 18,
+          "mathsExpected": 88,
+          "mathsHigher": 52,
+          "mathsScaledScore": 109,
+          "mathsProgress": 2.6,
+          "mathsProgressLower": 0.9,
+          "mathsProgressUpper": 4.3
         }
       }
     },
@@ -4339,6 +6946,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 84,
+          "mathsHigher": 31,
+          "mathsScaledScore": 106,
+          "mathsProgress": -0.3,
+          "mathsProgressLower": -2.1,
+          "mathsProgressUpper": 1.4,
+          "writingExpected": 69,
+          "writingHigher": 5,
+          "writingProgress": -3.2,
+          "writingProgressLower": -5,
+          "writingProgressUpper": -1.4,
+          "scienceExpected": 87,
+          "combinedExpected": 65,
+          "combinedHigher": 5,
+          "readingExpected": 84,
+          "readingHigher": 40,
+          "readingScaledScore": 107,
+          "readingProgress": -0.1,
+          "readingProgressLower": -1.9,
+          "readingProgressUpper": 1.8,
+          "gpsExpected": 89,
+          "gpsHigher": 40,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -4390,6 +7028,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 52,
+          "combinedHigher": 9,
+          "writingExpected": 70,
+          "writingHigher": 9,
+          "writingProgress": -0.4,
+          "writingProgressLower": -2.4,
+          "writingProgressUpper": 1.6,
+          "mathsExpected": 54,
+          "mathsHigher": 24,
+          "mathsScaledScore": 102,
+          "mathsProgress": -2.8,
+          "mathsProgressLower": -4.7,
+          "mathsProgressUpper": -0.8,
+          "gpsExpected": 72,
+          "gpsHigher": 22,
+          "gpsScaledScore": 104,
+          "scienceExpected": 96,
+          "readingExpected": 70,
+          "readingHigher": 28,
+          "readingScaledScore": 104,
+          "readingProgress": -1.5,
+          "readingProgressLower": -3.5,
+          "readingProgressUpper": 0.5
         }
       }
     },
@@ -4441,6 +7110,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 75,
+          "gpsHigher": 21,
+          "gpsScaledScore": 104,
+          "scienceExpected": 86,
+          "readingExpected": 82,
+          "readingHigher": 43,
+          "readingScaledScore": 107,
+          "readingProgress": 0.4,
+          "readingProgressLower": -2.1,
+          "readingProgressUpper": 3,
+          "writingExpected": 75,
+          "writingHigher": 0,
+          "writingProgress": -1.3,
+          "writingProgressLower": -3.7,
+          "writingProgressUpper": 1.2,
+          "mathsExpected": 82,
+          "mathsHigher": 43,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.6,
+          "mathsProgressLower": -1.9,
+          "mathsProgressUpper": 3.1,
+          "combinedExpected": 71,
+          "combinedHigher": 0
         }
       }
     },
@@ -4492,6 +7192,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 75,
+          "writingExpected": 77,
+          "writingHigher": 14,
+          "writingProgress": 0.3,
+          "writingProgressLower": -1.4,
+          "writingProgressUpper": 2,
+          "mathsExpected": 79,
+          "mathsHigher": 30,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0.2,
+          "mathsProgressUpper": 3.6,
+          "readingExpected": 81,
+          "readingHigher": 37,
+          "readingScaledScore": 106,
+          "readingProgress": 1.6,
+          "readingProgressLower": -0.2,
+          "readingProgressUpper": 3.3,
+          "combinedExpected": 68,
+          "combinedHigher": 14,
+          "gpsExpected": 75,
+          "gpsHigher": 40,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -4543,6 +7274,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 90,
+          "combinedHigher": 17,
+          "readingExpected": 97,
+          "readingHigher": 57,
+          "readingScaledScore": 110,
+          "readingProgress": 2,
+          "readingProgressLower": -0.4,
+          "readingProgressUpper": 4.4,
+          "scienceExpected": 93,
+          "mathsExpected": 97,
+          "mathsHigher": 43,
+          "mathsScaledScore": 109,
+          "mathsProgress": 1,
+          "mathsProgressLower": -1.3,
+          "mathsProgressUpper": 3.4,
+          "gpsExpected": 93,
+          "gpsHigher": 50,
+          "gpsScaledScore": 110,
+          "writingExpected": 90,
+          "writingHigher": 17,
+          "writingProgress": -0.3,
+          "writingProgressLower": -2.7,
+          "writingProgressUpper": 2
         }
       }
     },
@@ -4594,6 +7356,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 87,
+          "gpsHigher": 42,
+          "gpsScaledScore": 108,
+          "scienceExpected": 78,
+          "mathsExpected": 73,
+          "mathsHigher": 20,
+          "mathsScaledScore": 104,
+          "mathsProgress": 2.3,
+          "mathsProgressLower": 0.9,
+          "mathsProgressUpper": 3.8,
+          "readingExpected": 75,
+          "readingHigher": 26,
+          "readingScaledScore": 105,
+          "readingProgress": 2.9,
+          "readingProgressLower": 1.4,
+          "readingProgressUpper": 4.4,
+          "combinedExpected": 47,
+          "combinedHigher": 5,
+          "writingExpected": 56,
+          "writingHigher": 7,
+          "writingProgress": 0.3,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 1.7
         }
       }
     },
@@ -4645,6 +7438,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 78,
+          "writingHigher": 0,
+          "writingProgress": -2,
+          "writingProgressLower": -3.7,
+          "writingProgressUpper": -0.3,
+          "gpsExpected": 90,
+          "gpsHigher": 41,
+          "gpsScaledScore": 108,
+          "mathsExpected": 91,
+          "mathsHigher": 34,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.6,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 3.3,
+          "combinedExpected": 74,
+          "combinedHigher": 0,
+          "scienceExpected": 84,
+          "readingExpected": 91,
+          "readingHigher": 41,
+          "readingScaledScore": 108,
+          "readingProgress": 1.7,
+          "readingProgressLower": 0,
+          "readingProgressUpper": 3.4
         }
       }
     },
@@ -4696,6 +7520,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 73,
+          "writingHigher": 8,
+          "writingProgress": -0.3,
+          "writingProgressLower": -2.8,
+          "writingProgressUpper": 2.2,
+          "readingExpected": 81,
+          "readingHigher": 42,
+          "readingScaledScore": 109,
+          "readingProgress": 2.1,
+          "readingProgressLower": -0.5,
+          "readingProgressUpper": 4.6,
+          "mathsExpected": 77,
+          "mathsHigher": 50,
+          "mathsScaledScore": 109,
+          "mathsProgress": 3.4,
+          "mathsProgressLower": 0.9,
+          "mathsProgressUpper": 5.9,
+          "combinedExpected": 62,
+          "combinedHigher": 8,
+          "gpsExpected": 81,
+          "gpsHigher": 42,
+          "gpsScaledScore": 108,
+          "scienceExpected": 92
         }
       }
     },
@@ -4747,6 +7602,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 86,
+          "combinedHigher": 14,
+          "writingExpected": 86,
+          "writingHigher": 14,
+          "writingProgress": 0.1,
+          "writingProgressLower": -2.4,
+          "writingProgressUpper": 2.6,
+          "gpsExpected": 97,
+          "gpsHigher": 66,
+          "gpsScaledScore": 112,
+          "readingExpected": 93,
+          "readingHigher": 62,
+          "readingScaledScore": 111,
+          "readingProgress": 3.7,
+          "readingProgressLower": 1.2,
+          "readingProgressUpper": 6.2,
+          "scienceExpected": 93,
+          "mathsExpected": 93,
+          "mathsHigher": 69,
+          "mathsScaledScore": 112,
+          "mathsProgress": 4.9,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 7.4
         }
       }
     },
@@ -4798,6 +7684,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 81,
+          "gpsHigher": 44,
+          "gpsScaledScore": 107,
+          "mathsExpected": 77,
+          "mathsHigher": 33,
+          "mathsScaledScore": 105,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -1.8,
+          "mathsProgressUpper": 1,
+          "readingExpected": 80,
+          "readingHigher": 40,
+          "readingScaledScore": 106,
+          "readingProgress": -0.4,
+          "readingProgressLower": -1.9,
+          "readingProgressUpper": 1,
+          "scienceExpected": 99,
+          "writingExpected": 75,
+          "writingHigher": 14,
+          "writingProgress": -0.8,
+          "writingProgressLower": -2.2,
+          "writingProgressUpper": 0.6,
+          "combinedExpected": 68,
+          "combinedHigher": 10
         }
       }
     },
@@ -4849,6 +7766,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 59,
+          "writingHigher": 0,
+          "writingProgress": -3.1,
+          "writingProgressLower": -6,
+          "writingProgressUpper": -0.2,
+          "scienceExpected": 78,
+          "gpsExpected": 78,
+          "gpsHigher": 30,
+          "gpsScaledScore": 106,
+          "combinedExpected": 52,
+          "combinedHigher": 0,
+          "readingExpected": 67,
+          "readingHigher": 26,
+          "readingScaledScore": 104,
+          "readingProgress": -1.8,
+          "readingProgressLower": -4.7,
+          "readingProgressUpper": 1.2,
+          "mathsExpected": 78,
+          "mathsHigher": 19,
+          "mathsScaledScore": 106,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -3.3,
+          "mathsProgressUpper": 2.5
         }
       }
     },
@@ -4900,6 +7848,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 79,
+          "readingHigher": 32,
+          "readingScaledScore": 106,
+          "readingProgress": 0.9,
+          "readingProgressLower": -0.5,
+          "readingProgressUpper": 2.3,
+          "combinedExpected": 71,
+          "combinedHigher": 12,
+          "scienceExpected": 88,
+          "mathsExpected": 87,
+          "mathsHigher": 39,
+          "mathsScaledScore": 108,
+          "mathsProgress": 3.6,
+          "mathsProgressLower": 2.2,
+          "mathsProgressUpper": 5,
+          "writingExpected": 79,
+          "writingHigher": 13,
+          "writingProgress": 1.8,
+          "writingProgressLower": 0.4,
+          "writingProgressUpper": 3.2,
+          "gpsExpected": 86,
+          "gpsHigher": 56,
+          "gpsScaledScore": 110
         }
       }
     },
@@ -4951,6 +7930,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 88,
+          "writingHigher": 36,
+          "writingProgress": 0.2,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 1.6,
+          "readingExpected": 94,
+          "readingHigher": 48,
+          "readingScaledScore": 110,
+          "readingProgress": -1,
+          "readingProgressLower": -2.4,
+          "readingProgressUpper": 0.4,
+          "scienceExpected": 91,
+          "gpsExpected": 97,
+          "gpsHigher": 66,
+          "gpsScaledScore": 113,
+          "mathsExpected": 94,
+          "mathsHigher": 65,
+          "mathsScaledScore": 111,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -0.5,
+          "mathsProgressUpper": 2.3,
+          "combinedExpected": 88,
+          "combinedHigher": 27
         }
       }
     },
@@ -5002,6 +8012,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 73,
+          "readingHigher": 34,
+          "readingScaledScore": 106,
+          "readingProgress": 1.2,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 2.5,
+          "scienceExpected": 84,
+          "mathsExpected": 85,
+          "mathsHigher": 37,
+          "mathsScaledScore": 107,
+          "mathsProgress": 3.7,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 5,
+          "combinedExpected": 63,
+          "combinedHigher": 12,
+          "gpsExpected": 81,
+          "gpsHigher": 43,
+          "gpsScaledScore": 109,
+          "writingExpected": 73,
+          "writingHigher": 14,
+          "writingProgress": 1.7,
+          "writingProgressLower": 0.4,
+          "writingProgressUpper": 2.9
         }
       }
     },
@@ -5053,6 +8094,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 79,
+          "writingHigher": 12,
+          "writingProgress": 1.5,
+          "writingProgressLower": -0.1,
+          "writingProgressUpper": 3,
+          "gpsExpected": 87,
+          "gpsHigher": 32,
+          "gpsScaledScore": 107,
+          "combinedExpected": 71,
+          "combinedHigher": 9,
+          "mathsExpected": 85,
+          "mathsHigher": 33,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.7,
+          "mathsProgressLower": 1.1,
+          "mathsProgressUpper": 4.2,
+          "readingExpected": 87,
+          "readingHigher": 39,
+          "readingScaledScore": 107,
+          "readingProgress": 2.6,
+          "readingProgressLower": 1,
+          "readingProgressUpper": 4.2,
+          "scienceExpected": 99
         }
       }
     },
@@ -5104,6 +8176,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 72,
+          "combinedHigher": 12,
+          "scienceExpected": 88,
+          "mathsExpected": 81,
+          "mathsHigher": 30,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.5,
+          "mathsProgressLower": 0.2,
+          "mathsProgressUpper": 2.8,
+          "writingExpected": 82,
+          "writingHigher": 13,
+          "writingProgress": 0.8,
+          "writingProgressLower": -0.5,
+          "writingProgressUpper": 2.2,
+          "readingExpected": 82,
+          "readingHigher": 40,
+          "readingScaledScore": 108,
+          "readingProgress": 1.1,
+          "readingProgressLower": -0.3,
+          "readingProgressUpper": 2.4,
+          "gpsExpected": 89,
+          "gpsHigher": 47,
+          "gpsScaledScore": 110
         }
       }
     },
@@ -5155,6 +8258,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 48,
+          "mathsHigher": 6,
+          "mathsScaledScore": 99,
+          "mathsProgress": -4.6,
+          "mathsProgressLower": -6.2,
+          "mathsProgressUpper": -3.1,
+          "readingExpected": 60,
+          "readingHigher": 21,
+          "readingScaledScore": 102,
+          "readingProgress": -2.7,
+          "readingProgressLower": -4.3,
+          "readingProgressUpper": -1.1,
+          "combinedExpected": 42,
+          "combinedHigher": 1,
+          "scienceExpected": 79,
+          "gpsExpected": 57,
+          "gpsHigher": 21,
+          "gpsScaledScore": 102,
+          "writingExpected": 66,
+          "writingHigher": 1,
+          "writingProgress": -1.6,
+          "writingProgressLower": -3.1,
+          "writingProgressUpper": 0
         }
       }
     },
@@ -5206,6 +8340,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 80,
+          "mathsHigher": 30,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2,
+          "mathsProgressLower": -0.3,
+          "mathsProgressUpper": 4.3,
+          "gpsExpected": 80,
+          "gpsHigher": 30,
+          "gpsScaledScore": 106,
+          "combinedExpected": 67,
+          "combinedHigher": 10,
+          "readingExpected": 73,
+          "readingHigher": 37,
+          "readingScaledScore": 106,
+          "readingProgress": 1,
+          "readingProgressLower": -1.4,
+          "readingProgressUpper": 3.3,
+          "writingExpected": 77,
+          "writingHigher": 13,
+          "writingProgress": 1.3,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 3.6,
+          "scienceExpected": 83
         }
       }
     },
@@ -5257,6 +8422,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 57,
+          "combinedHigher": 9,
+          "gpsExpected": 77,
+          "gpsHigher": 44,
+          "gpsScaledScore": 108,
+          "mathsExpected": 72,
+          "mathsHigher": 28,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.8,
+          "mathsProgressLower": -0.6,
+          "mathsProgressUpper": 2.3,
+          "writingExpected": 67,
+          "writingHigher": 15,
+          "writingProgress": 0.3,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 1.7,
+          "scienceExpected": 81,
+          "readingExpected": 64,
+          "readingHigher": 29,
+          "readingScaledScore": 105,
+          "readingProgress": -0.7,
+          "readingProgressLower": -2.1,
+          "readingProgressUpper": 0.8
         }
       }
     },
@@ -5308,6 +8504,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 89,
+          "combinedExpected": 76,
+          "combinedHigher": 19,
+          "mathsExpected": 86,
+          "mathsHigher": 49,
+          "mathsScaledScore": 109,
+          "mathsProgress": -0.1,
+          "mathsProgressLower": -2.3,
+          "mathsProgressUpper": 2.2,
+          "writingExpected": 78,
+          "writingHigher": 24,
+          "writingProgress": 0.5,
+          "writingProgressLower": -1.8,
+          "writingProgressUpper": 2.7,
+          "readingExpected": 86,
+          "readingHigher": 38,
+          "readingScaledScore": 108,
+          "readingProgress": -0.7,
+          "readingProgressLower": -3,
+          "readingProgressUpper": 1.6,
+          "gpsExpected": 84,
+          "gpsHigher": 49,
+          "gpsScaledScore": 110
         }
       }
     },
@@ -5359,6 +8586,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 68,
+          "mathsHigher": 18,
+          "mathsScaledScore": 102,
+          "mathsProgress": -1.1,
+          "mathsProgressLower": -2.9,
+          "mathsProgressUpper": 0.6,
+          "gpsExpected": 71,
+          "gpsHigher": 21,
+          "gpsScaledScore": 103,
+          "readingExpected": 71,
+          "readingHigher": 14,
+          "readingScaledScore": 103,
+          "readingProgress": -0.6,
+          "readingProgressLower": -2.3,
+          "readingProgressUpper": 1.2,
+          "writingExpected": 71,
+          "writingHigher": 13,
+          "writingProgress": 1.5,
+          "writingProgressLower": -0.3,
+          "writingProgressUpper": 3.2,
+          "combinedExpected": 57,
+          "combinedHigher": 9,
+          "scienceExpected": 86
         }
       }
     },
@@ -5410,6 +8668,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 90,
+          "writingExpected": 90,
+          "writingHigher": 20,
+          "writingProgress": 3,
+          "writingProgressLower": 0.9,
+          "writingProgressUpper": 5.1,
+          "mathsExpected": 93,
+          "mathsHigher": 34,
+          "mathsScaledScore": 107,
+          "mathsProgress": 2.5,
+          "mathsProgressLower": 0.4,
+          "mathsProgressUpper": 4.6,
+          "combinedExpected": 85,
+          "combinedHigher": 12,
+          "gpsExpected": 95,
+          "gpsHigher": 61,
+          "gpsScaledScore": 112,
+          "readingExpected": 90,
+          "readingHigher": 46,
+          "readingScaledScore": 107,
+          "readingProgress": 2,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 4.2
         }
       }
     },
@@ -5461,6 +8750,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 90,
+          "mathsHigher": 26,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 2.8,
+          "gpsExpected": 80,
+          "gpsHigher": 34,
+          "gpsScaledScore": 107,
+          "combinedExpected": 68,
+          "combinedHigher": 12,
+          "writingExpected": 80,
+          "writingHigher": 22,
+          "writingProgress": 1.9,
+          "writingProgressLower": 0,
+          "writingProgressUpper": 3.8,
+          "scienceExpected": 82,
+          "readingExpected": 74,
+          "readingHigher": 18,
+          "readingScaledScore": 104,
+          "readingProgress": -1.6,
+          "readingProgressLower": -3.5,
+          "readingProgressUpper": 0.3
         }
       }
     },
@@ -5512,6 +8832,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 80,
+          "writingHigher": 21,
+          "writingProgress": -0.2,
+          "writingProgressLower": -1.9,
+          "writingProgressUpper": 1.6,
+          "mathsExpected": 88,
+          "mathsHigher": 30,
+          "mathsScaledScore": 106,
+          "mathsProgress": -1.3,
+          "mathsProgressLower": -3,
+          "mathsProgressUpper": 0.5,
+          "gpsExpected": 86,
+          "gpsHigher": 38,
+          "gpsScaledScore": 107,
+          "scienceExpected": 93,
+          "readingExpected": 86,
+          "readingHigher": 29,
+          "readingScaledScore": 106,
+          "readingProgress": -2,
+          "readingProgressLower": -3.7,
+          "readingProgressUpper": -0.2,
+          "combinedExpected": 75,
+          "combinedHigher": 16
         }
       }
     },
@@ -5563,6 +8914,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 95,
+          "mathsHigher": 52,
+          "mathsScaledScore": 110,
+          "mathsProgress": 3.8,
+          "mathsProgressLower": 2.2,
+          "mathsProgressUpper": 5.4,
+          "scienceExpected": 88,
+          "gpsExpected": 98,
+          "gpsHigher": 68,
+          "gpsScaledScore": 112,
+          "readingExpected": 98,
+          "readingHigher": 47,
+          "readingScaledScore": 110,
+          "readingProgress": 2.9,
+          "readingProgressLower": 1.2,
+          "readingProgressUpper": 4.5,
+          "combinedExpected": 83,
+          "combinedHigher": 3,
+          "writingExpected": 85,
+          "writingHigher": 3,
+          "writingProgress": -0.4,
+          "writingProgressLower": -2,
+          "writingProgressUpper": 1.3
         }
       }
     },
@@ -5614,6 +8996,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 88,
+          "writingExpected": 86,
+          "writingHigher": 37,
+          "writingProgress": 2.8,
+          "writingProgressLower": 1.6,
+          "writingProgressUpper": 4.1,
+          "combinedExpected": 81,
+          "combinedHigher": 27,
+          "readingExpected": 91,
+          "readingHigher": 51,
+          "readingScaledScore": 110,
+          "readingProgress": 2.9,
+          "readingProgressLower": 1.7,
+          "readingProgressUpper": 4.1,
+          "mathsExpected": 92,
+          "mathsHigher": 53,
+          "mathsScaledScore": 109,
+          "mathsProgress": 3.1,
+          "mathsProgressLower": 1.9,
+          "mathsProgressUpper": 4.3,
+          "gpsExpected": 91,
+          "gpsHigher": 53,
+          "gpsScaledScore": 110
         }
       }
     },
@@ -5665,6 +9078,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 76,
+          "mathsHigher": 46,
+          "mathsScaledScore": 108,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": -0.1,
+          "mathsProgressUpper": 3.6,
+          "scienceExpected": 85,
+          "readingExpected": 72,
+          "readingHigher": 39,
+          "readingScaledScore": 107,
+          "readingProgress": 0.2,
+          "readingProgressLower": -1.6,
+          "readingProgressUpper": 2.1,
+          "combinedExpected": 68,
+          "combinedHigher": 13,
+          "writingExpected": 72,
+          "writingHigher": 13,
+          "writingProgress": -0.2,
+          "writingProgressLower": -2,
+          "writingProgressUpper": 1.7,
+          "gpsExpected": 80,
+          "gpsHigher": 43,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -5716,6 +9160,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 88,
+          "combinedExpected": 70,
+          "combinedHigher": 14,
+          "mathsExpected": 89,
+          "mathsHigher": 38,
+          "mathsScaledScore": 109,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 1.3,
+          "mathsProgressUpper": 4.3,
+          "writingExpected": 72,
+          "writingHigher": 20,
+          "writingProgress": 0.9,
+          "writingProgressLower": -0.5,
+          "writingProgressUpper": 2.4,
+          "gpsExpected": 86,
+          "gpsHigher": 66,
+          "gpsScaledScore": 113,
+          "readingExpected": 82,
+          "readingHigher": 41,
+          "readingScaledScore": 108,
+          "readingProgress": 1.5,
+          "readingProgressLower": 0,
+          "readingProgressUpper": 3.1
         }
       }
     },
@@ -5767,6 +9242,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 94,
+          "gpsExpected": 84,
+          "gpsHigher": 50,
+          "gpsScaledScore": 110,
+          "combinedExpected": 77,
+          "combinedHigher": 11,
+          "writingExpected": 86,
+          "writingHigher": 16,
+          "writingProgress": 2.7,
+          "writingProgressLower": 1.4,
+          "writingProgressUpper": 3.9,
+          "readingExpected": 84,
+          "readingHigher": 44,
+          "readingScaledScore": 108,
+          "readingProgress": 1.8,
+          "readingProgressLower": 0.6,
+          "readingProgressUpper": 3.1,
+          "mathsExpected": 90,
+          "mathsHigher": 37,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.6,
+          "mathsProgressLower": 1.4,
+          "mathsProgressUpper": 3.9
         }
       }
     },
@@ -5818,6 +9324,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 81,
+          "gpsHigher": 60,
+          "gpsScaledScore": 110,
+          "scienceExpected": 87,
+          "writingExpected": 78,
+          "writingHigher": 17,
+          "writingProgress": 0,
+          "writingProgressLower": -1.3,
+          "writingProgressUpper": 1.4,
+          "combinedExpected": 71,
+          "combinedHigher": 14,
+          "mathsExpected": 85,
+          "mathsHigher": 47,
+          "mathsScaledScore": 108,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": 0.5,
+          "mathsProgressUpper": 3.1,
+          "readingExpected": 81,
+          "readingHigher": 34,
+          "readingScaledScore": 106,
+          "readingProgress": -0.5,
+          "readingProgressLower": -1.9,
+          "readingProgressUpper": 0.8
         }
       }
     },
@@ -5869,6 +9406,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 84,
+          "writingHigher": 26,
+          "writingProgress": 1.3,
+          "writingProgressLower": 0,
+          "writingProgressUpper": 2.5,
+          "gpsExpected": 77,
+          "gpsHigher": 36,
+          "gpsScaledScore": 106,
+          "readingExpected": 74,
+          "readingHigher": 28,
+          "readingScaledScore": 105,
+          "readingProgress": -2.3,
+          "readingProgressLower": -3.6,
+          "readingProgressUpper": -1.1,
+          "combinedExpected": 69,
+          "combinedHigher": 16,
+          "mathsExpected": 85,
+          "mathsHigher": 35,
+          "mathsScaledScore": 107,
+          "mathsProgress": 0.3,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 1.5,
+          "scienceExpected": 91
         }
       }
     },
@@ -5920,6 +9488,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 67,
+          "writingHigher": 1,
+          "writingProgress": -1.3,
+          "writingProgressLower": -2.8,
+          "writingProgressUpper": 0.3,
+          "combinedExpected": 61,
+          "combinedHigher": 1,
+          "readingExpected": 79,
+          "readingHigher": 19,
+          "readingScaledScore": 104,
+          "readingProgress": -2.7,
+          "readingProgressLower": -4.3,
+          "readingProgressUpper": -1.1,
+          "gpsExpected": 71,
+          "gpsHigher": 30,
+          "gpsScaledScore": 104,
+          "mathsExpected": 79,
+          "mathsHigher": 21,
+          "mathsScaledScore": 104,
+          "mathsProgress": -1.4,
+          "mathsProgressLower": -3,
+          "mathsProgressUpper": 0.1,
+          "scienceExpected": 81
         }
       }
     },
@@ -5971,6 +9570,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 80,
+          "gpsHigher": 40,
+          "gpsScaledScore": 106,
+          "mathsExpected": 80,
+          "mathsHigher": 24,
+          "mathsScaledScore": 103,
+          "mathsProgress": -0.4,
+          "mathsProgressLower": -2.4,
+          "mathsProgressUpper": 1.7,
+          "readingExpected": 71,
+          "readingHigher": 33,
+          "readingScaledScore": 105,
+          "readingProgress": 0.4,
+          "readingProgressLower": -1.7,
+          "readingProgressUpper": 2.5,
+          "writingExpected": 71,
+          "writingHigher": 16,
+          "writingProgress": 1.2,
+          "writingProgressLower": -0.9,
+          "writingProgressUpper": 3.3,
+          "combinedExpected": 62,
+          "combinedHigher": 11,
+          "scienceExpected": 76
         }
       }
     },
@@ -6022,6 +9652,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 68,
+          "mathsHigher": 32,
+          "mathsScaledScore": 104,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 0.5,
+          "mathsProgressUpper": 5,
+          "readingExpected": 65,
+          "readingHigher": 24,
+          "readingScaledScore": 103,
+          "readingProgress": 1.1,
+          "readingProgressLower": -1.3,
+          "readingProgressUpper": 3.4,
+          "writingExpected": 71,
+          "writingHigher": 3,
+          "writingProgress": 0,
+          "writingProgressLower": -2.2,
+          "writingProgressUpper": 2.3,
+          "gpsExpected": 68,
+          "gpsHigher": 26,
+          "gpsScaledScore": 104,
+          "combinedExpected": 50,
+          "combinedHigher": 3,
+          "scienceExpected": 85
         }
       }
     },
@@ -6073,6 +9734,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 62,
+          "readingHigher": 33,
+          "readingScaledScore": 104,
+          "readingProgress": 0.2,
+          "readingProgressLower": -1.7,
+          "readingProgressUpper": 2,
+          "gpsExpected": 71,
+          "gpsHigher": 29,
+          "gpsScaledScore": 105,
+          "mathsExpected": 64,
+          "mathsHigher": 21,
+          "mathsScaledScore": 103,
+          "mathsProgress": -1.6,
+          "mathsProgressLower": -3.4,
+          "mathsProgressUpper": 0.3,
+          "writingExpected": 64,
+          "writingHigher": 0,
+          "writingProgress": -2.3,
+          "writingProgressLower": -4.1,
+          "writingProgressUpper": -0.5,
+          "combinedExpected": 45,
+          "combinedHigher": 0,
+          "scienceExpected": 78
         }
       }
     },
@@ -6124,6 +9816,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 78,
+          "mathsExpected": 74,
+          "mathsHigher": 28,
+          "mathsScaledScore": 105,
+          "mathsProgress": 0.3,
+          "mathsProgressLower": -1.4,
+          "mathsProgressUpper": 2,
+          "combinedExpected": 55,
+          "combinedHigher": 0,
+          "readingExpected": 67,
+          "readingHigher": 22,
+          "readingScaledScore": 103,
+          "readingProgress": -1.9,
+          "readingProgressLower": -3.7,
+          "readingProgressUpper": -0.2,
+          "writingExpected": 67,
+          "writingHigher": 2,
+          "writingProgress": -1.5,
+          "writingProgressLower": -3.2,
+          "writingProgressUpper": 0.2,
+          "gpsExpected": 74,
+          "gpsHigher": 26,
+          "gpsScaledScore": 105
         }
       }
     },
@@ -6175,6 +9898,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 84,
+          "readingHigher": 34,
+          "readingScaledScore": 107,
+          "readingProgress": 2.5,
+          "readingProgressLower": 0.6,
+          "readingProgressUpper": 4.4,
+          "combinedExpected": 71,
+          "combinedHigher": 14,
+          "scienceExpected": 83,
+          "mathsExpected": 88,
+          "mathsHigher": 28,
+          "mathsScaledScore": 107,
+          "mathsProgress": 3.2,
+          "mathsProgressLower": 1.4,
+          "mathsProgressUpper": 5.1,
+          "gpsExpected": 90,
+          "gpsHigher": 53,
+          "gpsScaledScore": 109,
+          "writingExpected": 81,
+          "writingHigher": 21,
+          "writingProgress": 3.7,
+          "writingProgressLower": 1.8,
+          "writingProgressUpper": 5.5
         }
       }
     },
@@ -6226,6 +9980,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 91,
+          "mathsHigher": 46,
+          "mathsScaledScore": 109,
+          "mathsProgress": 4.2,
+          "mathsProgressLower": 2.5,
+          "mathsProgressUpper": 6,
+          "gpsExpected": 96,
+          "gpsHigher": 54,
+          "gpsScaledScore": 111,
+          "combinedExpected": 81,
+          "combinedHigher": 11,
+          "writingExpected": 85,
+          "writingHigher": 19,
+          "writingProgress": 2.4,
+          "writingProgressLower": 0.7,
+          "writingProgressUpper": 4.2,
+          "readingExpected": 87,
+          "readingHigher": 28,
+          "readingScaledScore": 107,
+          "readingProgress": 1.6,
+          "readingProgressLower": -0.2,
+          "readingProgressUpper": 3.4,
+          "scienceExpected": 85
         }
       }
     },
@@ -6277,6 +10062,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 76,
+          "writingHigher": 17,
+          "writingProgress": 3,
+          "writingProgressLower": 1.3,
+          "writingProgressUpper": 4.8,
+          "readingExpected": 69,
+          "readingHigher": 16,
+          "readingScaledScore": 103,
+          "readingProgress": -0.7,
+          "readingProgressLower": -2.4,
+          "readingProgressUpper": 1.1,
+          "combinedExpected": 66,
+          "combinedHigher": 5,
+          "gpsExpected": 72,
+          "gpsHigher": 22,
+          "gpsScaledScore": 104,
+          "mathsExpected": 79,
+          "mathsHigher": 21,
+          "mathsScaledScore": 104,
+          "mathsProgress": 0.8,
+          "mathsProgressLower": -0.9,
+          "mathsProgressUpper": 2.6,
+          "scienceExpected": 83
         }
       }
     },
@@ -6328,6 +10144,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 95,
+          "gpsHigher": 87,
+          "gpsScaledScore": 115,
+          "combinedExpected": 92,
+          "combinedHigher": 40,
+          "readingExpected": 95,
+          "readingHigher": 74,
+          "readingScaledScore": 112,
+          "readingProgress": 3,
+          "readingProgressLower": 1.8,
+          "readingProgressUpper": 4.3,
+          "scienceExpected": 94,
+          "writingExpected": 92,
+          "writingHigher": 42,
+          "writingProgress": 2.2,
+          "writingProgressLower": 1,
+          "writingProgressUpper": 3.4,
+          "mathsExpected": 96,
+          "mathsHigher": 77,
+          "mathsScaledScore": 113,
+          "mathsProgress": 4.5,
+          "mathsProgressLower": 3.3,
+          "mathsProgressUpper": 5.7
         }
       }
     },
@@ -6379,6 +10226,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 91,
+          "mathsHigher": 37,
+          "mathsScaledScore": 109,
+          "mathsProgress": 1.3,
+          "mathsProgressLower": -0.1,
+          "mathsProgressUpper": 2.7,
+          "combinedExpected": 84,
+          "combinedHigher": 16,
+          "readingExpected": 89,
+          "readingHigher": 45,
+          "readingScaledScore": 109,
+          "readingProgress": 0.9,
+          "readingProgressLower": -0.6,
+          "readingProgressUpper": 2.3,
+          "writingExpected": 85,
+          "writingHigher": 23,
+          "writingProgress": 0.5,
+          "writingProgressLower": -0.9,
+          "writingProgressUpper": 1.9,
+          "gpsExpected": 90,
+          "gpsHigher": 62,
+          "gpsScaledScore": 112,
+          "scienceExpected": 91
         }
       }
     },
@@ -6430,6 +10308,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 88,
+          "gpsHigher": 55,
+          "gpsScaledScore": 109,
+          "combinedExpected": 76,
+          "combinedHigher": 12,
+          "scienceExpected": 92,
+          "readingExpected": 92,
+          "readingHigher": 35,
+          "readingScaledScore": 108,
+          "readingProgress": 1.5,
+          "readingProgressLower": -0.4,
+          "readingProgressUpper": 3.4,
+          "writingExpected": 82,
+          "writingHigher": 12,
+          "writingProgress": 0.4,
+          "writingProgressLower": -1.5,
+          "writingProgressUpper": 2.2,
+          "mathsExpected": 92,
+          "mathsHigher": 55,
+          "mathsScaledScore": 110,
+          "mathsProgress": 4.1,
+          "mathsProgressLower": 2.3,
+          "mathsProgressUpper": 6
         }
       }
     },
@@ -6532,6 +10441,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 81,
+          "writingHigher": 6,
+          "writingProgress": -1.1,
+          "writingProgressLower": -2.5,
+          "writingProgressUpper": 0.4,
+          "readingExpected": 90,
+          "readingHigher": 43,
+          "readingScaledScore": 109,
+          "readingProgress": 2.3,
+          "readingProgressLower": 0.8,
+          "readingProgressUpper": 3.7,
+          "scienceExpected": 85,
+          "combinedExpected": 78,
+          "combinedHigher": 5,
+          "mathsExpected": 86,
+          "mathsHigher": 52,
+          "mathsScaledScore": 109,
+          "mathsProgress": 2.6,
+          "mathsProgressLower": 1.2,
+          "mathsProgressUpper": 4,
+          "gpsExpected": 93,
+          "gpsHigher": 55,
+          "gpsScaledScore": 110
         }
       }
     },
@@ -6583,6 +10523,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 93,
+          "gpsHigher": 67,
+          "gpsScaledScore": 112,
+          "combinedExpected": 80,
+          "combinedHigher": 15,
+          "writingExpected": 84,
+          "writingHigher": 21,
+          "writingProgress": 0.4,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 1.8,
+          "scienceExpected": 93,
+          "readingExpected": 87,
+          "readingHigher": 44,
+          "readingScaledScore": 108,
+          "readingProgress": 0.2,
+          "readingProgressLower": -1.3,
+          "readingProgressUpper": 1.6,
+          "mathsExpected": 92,
+          "mathsHigher": 44,
+          "mathsScaledScore": 109,
+          "mathsProgress": 1.9,
+          "mathsProgressLower": 0.4,
+          "mathsProgressUpper": 3.3
         }
       }
     },
@@ -6634,6 +10605,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 67,
+          "combinedHigher": 3,
+          "mathsExpected": 79,
+          "mathsHigher": 36,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.1,
+          "mathsProgressLower": -1.2,
+          "mathsProgressUpper": 3.4,
+          "scienceExpected": 88,
+          "readingExpected": 82,
+          "readingHigher": 24,
+          "readingScaledScore": 107,
+          "readingProgress": -0.2,
+          "readingProgressLower": -2.5,
+          "readingProgressUpper": 2.2,
+          "writingExpected": 76,
+          "writingHigher": 3,
+          "writingProgress": -1.3,
+          "writingProgressLower": -3.6,
+          "writingProgressUpper": 1,
+          "gpsExpected": 76,
+          "gpsHigher": 27,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -6685,6 +10687,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 74,
+          "gpsHigher": 38,
+          "gpsScaledScore": 105,
+          "mathsExpected": 71,
+          "mathsHigher": 38,
+          "mathsScaledScore": 107,
+          "mathsProgress": -0.9,
+          "mathsProgressLower": -2.6,
+          "mathsProgressUpper": 0.9,
+          "combinedExpected": 57,
+          "combinedHigher": 3,
+          "scienceExpected": 79,
+          "writingExpected": 66,
+          "writingHigher": 3,
+          "writingProgress": -3.4,
+          "writingProgressLower": -5.1,
+          "writingProgressUpper": -1.7,
+          "readingExpected": 69,
+          "readingHigher": 31,
+          "readingScaledScore": 105,
+          "readingProgress": -2.7,
+          "readingProgressLower": -4.5,
+          "readingProgressUpper": -1
         }
       }
     },
@@ -6736,6 +10769,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 84,
+          "mathsExpected": 68,
+          "mathsHigher": 14,
+          "mathsScaledScore": 103,
+          "mathsProgress": -3.8,
+          "mathsProgressLower": -5.4,
+          "mathsProgressUpper": -2.3,
+          "readingExpected": 73,
+          "readingHigher": 11,
+          "readingScaledScore": 104,
+          "readingProgress": -3.9,
+          "readingProgressLower": -5.5,
+          "readingProgressUpper": -2.3,
+          "writingExpected": 75,
+          "writingHigher": 4,
+          "writingProgress": -1.7,
+          "writingProgressLower": -3.3,
+          "writingProgressUpper": -0.2,
+          "gpsExpected": 75,
+          "gpsHigher": 20,
+          "gpsScaledScore": 105,
+          "combinedExpected": 56,
+          "combinedHigher": 3
         }
       }
     },
@@ -6787,6 +10851,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 82,
+          "mathsHigher": 36,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.4,
+          "mathsProgressLower": -1.4,
+          "mathsProgressUpper": 6.2,
+          "writingExpected": 100,
+          "writingHigher": 9,
+          "writingProgress": 1.8,
+          "writingProgressLower": -2,
+          "writingProgressUpper": 5.6,
+          "readingExpected": 82,
+          "readingHigher": 45,
+          "readingScaledScore": 107,
+          "readingProgress": 0.3,
+          "readingProgressLower": -3.5,
+          "readingProgressUpper": 4.2,
+          "combinedExpected": 73,
+          "combinedHigher": 9,
+          "gpsExpected": 91,
+          "gpsHigher": 45,
+          "gpsScaledScore": 109,
+          "scienceExpected": 82
         }
       }
     },
@@ -6838,6 +10933,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 77,
+          "writingHigher": 9,
+          "writingProgress": -0.1,
+          "writingProgressLower": -1.5,
+          "writingProgressUpper": 1.2,
+          "readingExpected": 76,
+          "readingHigher": 26,
+          "readingScaledScore": 106,
+          "readingProgress": -1.1,
+          "readingProgressLower": -2.5,
+          "readingProgressUpper": 0.3,
+          "mathsExpected": 75,
+          "mathsHigher": 29,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.1,
+          "mathsProgressLower": -1.3,
+          "mathsProgressUpper": 1.5,
+          "combinedExpected": 64,
+          "combinedHigher": 7,
+          "scienceExpected": 82,
+          "gpsExpected": 82,
+          "gpsHigher": 31,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -6889,6 +11015,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 84,
+          "gpsHigher": 46,
+          "gpsScaledScore": 109,
+          "writingExpected": 84,
+          "writingHigher": 7,
+          "writingProgress": 0.4,
+          "writingProgressLower": -1,
+          "writingProgressUpper": 1.8,
+          "mathsExpected": 86,
+          "mathsHigher": 31,
+          "mathsScaledScore": 107,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -0.5,
+          "mathsProgressUpper": 2.3,
+          "combinedExpected": 74,
+          "combinedHigher": 7,
+          "scienceExpected": 89,
+          "readingExpected": 82,
+          "readingHigher": 41,
+          "readingScaledScore": 107,
+          "readingProgress": 1.2,
+          "readingProgressLower": -0.2,
+          "readingProgressUpper": 2.6
         }
       }
     },
@@ -6940,6 +11097,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 71,
+          "combinedExpected": 46,
+          "combinedHigher": 0,
+          "mathsExpected": 65,
+          "mathsHigher": 16,
+          "mathsScaledScore": 102,
+          "mathsProgress": -2.2,
+          "mathsProgressLower": -3.7,
+          "mathsProgressUpper": -0.7,
+          "readingExpected": 61,
+          "readingHigher": 17,
+          "readingScaledScore": 103,
+          "readingProgress": -1.8,
+          "readingProgressLower": -3.4,
+          "readingProgressUpper": -0.3,
+          "gpsExpected": 65,
+          "gpsHigher": 28,
+          "gpsScaledScore": 104,
+          "writingExpected": 49,
+          "writingHigher": 0,
+          "writingProgress": -2.4,
+          "writingProgressLower": -4,
+          "writingProgressUpper": -0.9
         }
       }
     },
@@ -6991,6 +11179,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 92,
+          "mathsHigher": 55,
+          "mathsScaledScore": 110,
+          "mathsProgress": 2.5,
+          "mathsProgressLower": 0.6,
+          "mathsProgressUpper": 4.3,
+          "gpsExpected": 90,
+          "gpsHigher": 51,
+          "gpsScaledScore": 110,
+          "writingExpected": 90,
+          "writingHigher": 18,
+          "writingProgress": 0.3,
+          "writingProgressLower": -1.5,
+          "writingProgressUpper": 2.1,
+          "readingExpected": 88,
+          "readingHigher": 41,
+          "readingScaledScore": 108,
+          "readingProgress": -0.6,
+          "readingProgressLower": -2.5,
+          "readingProgressUpper": 1.3,
+          "scienceExpected": 90,
+          "combinedExpected": 84,
+          "combinedHigher": 18
         }
       }
     },
@@ -7042,6 +11261,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 71,
+          "mathsHigher": 27,
+          "mathsScaledScore": 104,
+          "mathsProgress": -2.4,
+          "mathsProgressLower": -4.2,
+          "mathsProgressUpper": -0.6,
+          "readingExpected": 73,
+          "readingHigher": 37,
+          "readingScaledScore": 105,
+          "readingProgress": -0.7,
+          "readingProgressLower": -2.6,
+          "readingProgressUpper": 1.1,
+          "combinedExpected": 61,
+          "combinedHigher": 8,
+          "writingExpected": 82,
+          "writingHigher": 16,
+          "writingProgress": -0.7,
+          "writingProgressLower": -2.5,
+          "writingProgressUpper": 1.1,
+          "gpsExpected": 80,
+          "gpsHigher": 45,
+          "gpsScaledScore": 108,
+          "scienceExpected": 82
         }
       }
     },
@@ -7093,6 +11343,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 88,
+          "mathsHigher": 20,
+          "mathsScaledScore": 106,
+          "mathsProgress": 0.7,
+          "mathsProgressLower": -1,
+          "mathsProgressUpper": 2.4,
+          "writingExpected": 90,
+          "writingHigher": 25,
+          "writingProgress": 3.2,
+          "writingProgressLower": 1.5,
+          "writingProgressUpper": 4.9,
+          "gpsExpected": 83,
+          "gpsHigher": 24,
+          "gpsScaledScore": 106,
+          "combinedExpected": 80,
+          "combinedHigher": 10,
+          "scienceExpected": 95,
+          "readingExpected": 90,
+          "readingHigher": 34,
+          "readingScaledScore": 107,
+          "readingProgress": 0.7,
+          "readingProgressLower": -1,
+          "readingProgressUpper": 2.5
         }
       }
     },
@@ -7144,6 +11425,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 64,
+          "combinedHigher": 17,
+          "scienceExpected": 96,
+          "gpsExpected": 79,
+          "gpsHigher": 53,
+          "gpsScaledScore": 109,
+          "readingExpected": 75,
+          "readingHigher": 36,
+          "readingScaledScore": 106,
+          "readingProgress": 0.9,
+          "readingProgressLower": -1,
+          "readingProgressUpper": 2.8,
+          "mathsExpected": 87,
+          "mathsHigher": 36,
+          "mathsScaledScore": 108,
+          "mathsProgress": 3.4,
+          "mathsProgressLower": 1.5,
+          "mathsProgressUpper": 5.3,
+          "writingExpected": 75,
+          "writingHigher": 19,
+          "writingProgress": 1.7,
+          "writingProgressLower": -0.2,
+          "writingProgressUpper": 3.6
         }
       }
     },
@@ -7195,6 +11507,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 85,
+          "mathsHigher": 36,
+          "mathsScaledScore": 106,
+          "mathsProgress": 1.1,
+          "mathsProgressLower": -0.7,
+          "mathsProgressUpper": 2.9,
+          "writingExpected": 82,
+          "writingHigher": 15,
+          "writingProgress": 1.4,
+          "writingProgressLower": -0.4,
+          "writingProgressUpper": 3.2,
+          "combinedExpected": 76,
+          "combinedHigher": 11,
+          "scienceExpected": 93,
+          "gpsExpected": 80,
+          "gpsHigher": 42,
+          "gpsScaledScore": 106,
+          "readingExpected": 80,
+          "readingHigher": 49,
+          "readingScaledScore": 107,
+          "readingProgress": 1,
+          "readingProgressLower": -0.8,
+          "readingProgressUpper": 2.9
         }
       }
     },
@@ -7246,6 +11589,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 68,
+          "mathsExpected": 56,
+          "mathsHigher": 16,
+          "mathsScaledScore": 102,
+          "mathsProgress": -1.9,
+          "mathsProgressLower": -4.6,
+          "mathsProgressUpper": 0.8,
+          "gpsExpected": 76,
+          "gpsHigher": 32,
+          "gpsScaledScore": 105,
+          "readingExpected": 76,
+          "readingHigher": 24,
+          "readingScaledScore": 104,
+          "readingProgress": 0.5,
+          "readingProgressLower": -2.2,
+          "readingProgressUpper": 3.2,
+          "writingExpected": 56,
+          "writingHigher": 0,
+          "writingProgress": -1.3,
+          "writingProgressLower": -4,
+          "writingProgressUpper": 1.4,
+          "combinedExpected": 48,
+          "combinedHigher": 0
         }
       }
     },
@@ -7348,6 +11722,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 71,
+          "combinedHigher": 14,
+          "writingExpected": 78,
+          "writingHigher": 21,
+          "writingProgress": -1,
+          "writingProgressLower": -2.7,
+          "writingProgressUpper": 0.6,
+          "gpsExpected": 88,
+          "gpsHigher": 48,
+          "gpsScaledScore": 108,
+          "scienceExpected": 81,
+          "readingExpected": 76,
+          "readingHigher": 33,
+          "readingScaledScore": 106,
+          "readingProgress": -1.7,
+          "readingProgressLower": -3.4,
+          "readingProgressUpper": 0.1,
+          "mathsExpected": 83,
+          "mathsHigher": 40,
+          "mathsScaledScore": 107,
+          "mathsProgress": 0.2,
+          "mathsProgressLower": -1.5,
+          "mathsProgressUpper": 1.9
         }
       }
     },
@@ -7399,6 +11804,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "combinedExpected": 70,
+          "combinedHigher": 5,
+          "gpsExpected": 71,
+          "gpsHigher": 25,
+          "gpsScaledScore": 104,
+          "scienceExpected": 95,
+          "writingExpected": 82,
+          "writingHigher": 13,
+          "writingProgress": 2.5,
+          "writingProgressLower": 0.1,
+          "writingProgressUpper": 4.8,
+          "mathsExpected": 79,
+          "mathsHigher": 16,
+          "mathsScaledScore": 104,
+          "mathsProgress": 0,
+          "mathsProgressLower": -2.3,
+          "mathsProgressUpper": 2.3,
+          "readingExpected": 77,
+          "readingHigher": 21,
+          "readingScaledScore": 104,
+          "readingProgress": -0.8,
+          "readingProgressLower": -3.2,
+          "readingProgressUpper": 1.6
         }
       }
     },
@@ -7450,6 +11886,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 97,
+          "readingHigher": 62,
+          "readingScaledScore": 111,
+          "readingProgress": 0.3,
+          "readingProgressLower": -1.1,
+          "readingProgressUpper": 1.6,
+          "combinedExpected": 92,
+          "combinedHigher": 26,
+          "mathsExpected": 93,
+          "mathsHigher": 60,
+          "mathsScaledScore": 110,
+          "mathsProgress": 0.3,
+          "mathsProgressLower": -1.1,
+          "mathsProgressUpper": 1.6,
+          "writingExpected": 97,
+          "writingHigher": 40,
+          "writingProgress": 0.8,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 2.1,
+          "gpsExpected": 98,
+          "gpsHigher": 70,
+          "gpsScaledScore": 114,
+          "scienceExpected": 99
         }
       }
     },
@@ -7501,6 +11968,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 77,
+          "readingExpected": 66,
+          "readingHigher": 25,
+          "readingScaledScore": 105,
+          "readingProgress": -1.9,
+          "readingProgressLower": -4.1,
+          "readingProgressUpper": 0.3,
+          "combinedExpected": 52,
+          "combinedHigher": 9,
+          "writingExpected": 66,
+          "writingHigher": 9,
+          "writingProgress": 0.5,
+          "writingProgressLower": -1.7,
+          "writingProgressUpper": 2.6,
+          "mathsExpected": 61,
+          "mathsHigher": 25,
+          "mathsScaledScore": 104,
+          "mathsProgress": -1.7,
+          "mathsProgressLower": -3.9,
+          "mathsProgressUpper": 0.4,
+          "gpsExpected": 66,
+          "gpsHigher": 30,
+          "gpsScaledScore": 107
         }
       }
     },
@@ -7552,6 +12050,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 77,
+          "readingHigher": 39,
+          "readingScaledScore": 107,
+          "readingProgress": -0.2,
+          "readingProgressLower": -1.8,
+          "readingProgressUpper": 1.4,
+          "gpsExpected": 80,
+          "gpsHigher": 45,
+          "gpsScaledScore": 108,
+          "mathsExpected": 87,
+          "mathsHigher": 44,
+          "mathsScaledScore": 108,
+          "mathsProgress": 0.9,
+          "mathsProgressLower": -0.6,
+          "mathsProgressUpper": 2.5,
+          "scienceExpected": 92,
+          "writingExpected": 75,
+          "writingHigher": 24,
+          "writingProgress": 0,
+          "writingProgressLower": -1.6,
+          "writingProgressUpper": 1.5,
+          "combinedExpected": 67,
+          "combinedHigher": 21
         }
       }
     },
@@ -7603,6 +12132,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 93,
+          "writingExpected": 92,
+          "writingHigher": 20,
+          "writingProgress": 1.1,
+          "writingProgressLower": -0.5,
+          "writingProgressUpper": 2.8,
+          "readingExpected": 92,
+          "readingHigher": 52,
+          "readingScaledScore": 109,
+          "readingProgress": 2.2,
+          "readingProgressLower": 0.5,
+          "readingProgressUpper": 3.8,
+          "mathsExpected": 93,
+          "mathsHigher": 67,
+          "mathsScaledScore": 111,
+          "mathsProgress": 4,
+          "mathsProgressLower": 2.4,
+          "mathsProgressUpper": 5.7,
+          "gpsExpected": 95,
+          "gpsHigher": 58,
+          "gpsScaledScore": 110,
+          "combinedExpected": 85,
+          "combinedHigher": 18
         }
       }
     },
@@ -7654,6 +12214,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 65,
+          "mathsHigher": 14,
+          "mathsScaledScore": 103,
+          "mathsProgress": 0.1,
+          "mathsProgressLower": -1.6,
+          "mathsProgressUpper": 1.9,
+          "scienceExpected": 86,
+          "readingExpected": 75,
+          "readingHigher": 19,
+          "readingScaledScore": 105,
+          "readingProgress": 1.1,
+          "readingProgressLower": -0.7,
+          "readingProgressUpper": 2.9,
+          "writingExpected": 88,
+          "writingHigher": 23,
+          "writingProgress": 5.3,
+          "writingProgressLower": 3.5,
+          "writingProgressUpper": 7.1,
+          "gpsExpected": 77,
+          "gpsHigher": 28,
+          "gpsScaledScore": 107,
+          "combinedExpected": 58,
+          "combinedHigher": 9
         }
       }
     },
@@ -7705,6 +12296,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 86,
+          "writingHigher": 11,
+          "writingProgress": 0.5,
+          "writingProgressLower": -1.3,
+          "writingProgressUpper": 2.3,
+          "mathsExpected": 91,
+          "mathsHigher": 33,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.2,
+          "mathsProgressLower": 0.4,
+          "mathsProgressUpper": 4,
+          "readingExpected": 88,
+          "readingHigher": 33,
+          "readingScaledScore": 107,
+          "readingProgress": 0.5,
+          "readingProgressLower": -1.3,
+          "readingProgressUpper": 2.3,
+          "scienceExpected": 91,
+          "combinedExpected": 77,
+          "combinedHigher": 11,
+          "gpsExpected": 86,
+          "gpsHigher": 44,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -7756,6 +12378,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 90,
+          "writingHigher": 27,
+          "writingProgress": 2,
+          "writingProgressLower": 0.6,
+          "writingProgressUpper": 3.3,
+          "combinedExpected": 89,
+          "combinedHigher": 24,
+          "scienceExpected": 94,
+          "mathsExpected": 92,
+          "mathsHigher": 61,
+          "mathsScaledScore": 111,
+          "mathsProgress": 4,
+          "mathsProgressLower": 2.6,
+          "mathsProgressUpper": 5.3,
+          "readingExpected": 93,
+          "readingHigher": 62,
+          "readingScaledScore": 111,
+          "readingProgress": 3.8,
+          "readingProgressLower": 2.4,
+          "readingProgressUpper": 5.2,
+          "gpsExpected": 94,
+          "gpsHigher": 71,
+          "gpsScaledScore": 112
         }
       }
     },
@@ -7807,6 +12460,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 86,
+          "readingHigher": 51,
+          "readingScaledScore": 109,
+          "readingProgress": 3.1,
+          "readingProgressLower": 1.3,
+          "readingProgressUpper": 4.8,
+          "writingExpected": 88,
+          "writingHigher": 37,
+          "writingProgress": 3.3,
+          "writingProgressLower": 1.6,
+          "writingProgressUpper": 5,
+          "gpsExpected": 93,
+          "gpsHigher": 59,
+          "gpsScaledScore": 111,
+          "combinedExpected": 80,
+          "combinedHigher": 17,
+          "scienceExpected": 97,
+          "mathsExpected": 92,
+          "mathsHigher": 32,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.8,
+          "mathsProgressLower": 0.1,
+          "mathsProgressUpper": 3.5
         }
       }
     },
@@ -7858,6 +12542,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "writingExpected": 91,
+          "writingHigher": 25,
+          "writingProgress": 3.7,
+          "writingProgressLower": 2.4,
+          "writingProgressUpper": 4.9,
+          "mathsExpected": 88,
+          "mathsHigher": 56,
+          "mathsScaledScore": 110,
+          "mathsProgress": 5.3,
+          "mathsProgressLower": 4.1,
+          "mathsProgressUpper": 6.6,
+          "gpsExpected": 90,
+          "gpsHigher": 56,
+          "gpsScaledScore": 110,
+          "readingExpected": 85,
+          "readingHigher": 50,
+          "readingScaledScore": 109,
+          "readingProgress": 3.1,
+          "readingProgressLower": 1.8,
+          "readingProgressUpper": 4.3,
+          "scienceExpected": 91,
+          "combinedExpected": 82,
+          "combinedHigher": 21
         }
       }
     },
@@ -7909,6 +12624,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "readingExpected": 85,
+          "readingHigher": 29,
+          "readingScaledScore": 106,
+          "readingProgress": 1.1,
+          "readingProgressLower": -0.7,
+          "readingProgressUpper": 2.9,
+          "scienceExpected": 93,
+          "gpsExpected": 73,
+          "gpsHigher": 32,
+          "gpsScaledScore": 105,
+          "combinedExpected": 64,
+          "combinedHigher": 3,
+          "mathsExpected": 85,
+          "mathsHigher": 39,
+          "mathsScaledScore": 108,
+          "mathsProgress": 2.9,
+          "mathsProgressLower": 1.1,
+          "mathsProgressUpper": 4.7,
+          "writingExpected": 71,
+          "writingHigher": 3,
+          "writingProgress": 0.6,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 2.4
         }
       }
     },
@@ -7960,6 +12706,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 87,
+          "mathsExpected": 85,
+          "mathsHigher": 28,
+          "mathsScaledScore": 105,
+          "mathsProgress": -1,
+          "mathsProgressLower": -2.6,
+          "mathsProgressUpper": 0.5,
+          "readingExpected": 85,
+          "readingHigher": 35,
+          "readingScaledScore": 107,
+          "readingProgress": 0.4,
+          "readingProgressLower": -1.2,
+          "readingProgressUpper": 2,
+          "combinedExpected": 73,
+          "combinedHigher": 13,
+          "writingExpected": 77,
+          "writingHigher": 27,
+          "writingProgress": 0.8,
+          "writingProgressLower": -0.8,
+          "writingProgressUpper": 2.4,
+          "gpsExpected": 85,
+          "gpsHigher": 45,
+          "gpsScaledScore": 108
         }
       }
     },
@@ -8011,6 +12788,37 @@
             "mathsExpected": "z",
             "mathsHigher": "z"
           }
+        },
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "scienceExpected": 85,
+          "combinedExpected": 71,
+          "combinedHigher": 14,
+          "writingExpected": 80,
+          "writingHigher": 14,
+          "writingProgress": 0.5,
+          "writingProgressLower": -1.2,
+          "writingProgressUpper": 2.2,
+          "readingExpected": 80,
+          "readingHigher": 36,
+          "readingScaledScore": 106,
+          "readingProgress": 0.8,
+          "readingProgressLower": -0.9,
+          "readingProgressUpper": 2.5,
+          "mathsExpected": 81,
+          "mathsHigher": 41,
+          "mathsScaledScore": 107,
+          "mathsProgress": 1.7,
+          "mathsProgressLower": 0,
+          "mathsProgressUpper": 3.4,
+          "gpsExpected": 75,
+          "gpsHigher": 42,
+          "gpsScaledScore": 106
         }
       }
     }

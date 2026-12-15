@@ -4,7 +4,8 @@
     "updated": "2026-10-20T07:00:19.291642+00:00",
     "coverage": {
       "2024/25": 157,
-      "2023/24": 158
+      "2023/24": 158,
+      "2025/26": 157
     },
     "trackedSchools": 175,
     "note": "Pupil composition and Year 6 eligibility are from the DfE school-information collection for that exam year. Disadvantage, EAL and SEN are characteristics, not judgements or adjusted performance. Missing/suppressed values remain unavailable."
@@ -51,6 +52,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 90,
+          "wholeSchoolPupils": 673,
+          "year6OnRoll": 91,
+          "eligibleBoys": 43,
+          "eligibleGirls": 47,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 13,
+          "ealCount": 81,
+          "ealPercent": 90,
+          "senSupportCount": 4,
+          "senSupportPercent": 4,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -94,6 +113,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 114,
+          "wholeSchoolPupils": 868,
+          "year6OnRoll": 121,
+          "eligibleBoys": 68,
+          "eligibleGirls": 46,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 10,
+          "ealCount": 107,
+          "ealPercent": 94,
+          "senSupportCount": 10,
+          "senSupportPercent": 9,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -139,6 +176,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 52,
+          "wholeSchoolPupils": 454,
+          "year6OnRoll": 59,
+          "eligibleBoys": 25,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 15,
+          "disadvantagedPercent": 29,
+          "ealCount": 44,
+          "ealPercent": 85,
+          "senSupportCount": 13,
+          "senSupportPercent": 25,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -182,6 +237,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 76,
+          "wholeSchoolPupils": 616,
+          "year6OnRoll": 88,
+          "eligibleBoys": 41,
+          "eligibleGirls": 35,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 24,
+          "ealCount": 60,
+          "ealPercent": 79,
+          "senSupportCount": 15,
+          "senSupportPercent": 20,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -227,6 +300,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 631,
+          "year6OnRoll": 89,
+          "eligibleBoys": 47,
+          "eligibleGirls": 42,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 13,
+          "ealCount": 61,
+          "ealPercent": 69,
+          "senSupportCount": 2,
+          "senSupportPercent": 2,
+          "ehcpCount": 4,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -270,6 +361,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 120,
+          "wholeSchoolPupils": 914,
+          "year6OnRoll": 122,
+          "eligibleBoys": 61,
+          "eligibleGirls": 59,
+          "disadvantagedCount": 27,
+          "disadvantagedPercent": 23,
+          "ealCount": 90,
+          "ealPercent": 75,
+          "senSupportCount": 14,
+          "senSupportPercent": 12,
+          "ehcpCount": 4,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -315,6 +424,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 102,
+          "wholeSchoolPupils": 758,
+          "year6OnRoll": 118,
+          "eligibleBoys": 50,
+          "eligibleGirls": 52,
+          "disadvantagedCount": 32,
+          "disadvantagedPercent": 31,
+          "ealCount": 92,
+          "ealPercent": 90,
+          "senSupportCount": 7,
+          "senSupportPercent": 7,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -358,6 +485,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 116,
+          "wholeSchoolPupils": 920,
+          "year6OnRoll": 120,
+          "eligibleBoys": 60,
+          "eligibleGirls": 56,
+          "disadvantagedCount": 41,
+          "disadvantagedPercent": 35,
+          "ealCount": 93,
+          "ealPercent": 80,
+          "senSupportCount": 16,
+          "senSupportPercent": 14,
+          "ehcpCount": 5,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -403,6 +548,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 111,
+          "wholeSchoolPupils": 824,
+          "year6OnRoll": 118,
+          "eligibleBoys": 53,
+          "eligibleGirls": 58,
+          "disadvantagedCount": 46,
+          "disadvantagedPercent": 41,
+          "ealCount": 99,
+          "ealPercent": 89,
+          "senSupportCount": 13,
+          "senSupportPercent": 12,
+          "ehcpCount": 10,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -446,6 +609,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 1902,
+          "year6OnRoll": 62,
+          "eligibleBoys": 27,
+          "eligibleGirls": 31,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 22,
+          "ealCount": 42,
+          "ealPercent": 72,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -491,6 +672,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 11,
+          "wholeSchoolPupils": 170,
+          "year6OnRoll": 12,
+          "eligibleBoys": 6,
+          "eligibleGirls": 5,
+          "disadvantagedCount": 5,
+          "disadvantagedPercent": 45,
+          "ealCount": 3,
+          "ealPercent": 27,
+          "senSupportCount": 1,
+          "senSupportPercent": 9,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -534,6 +733,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 25,
+          "wholeSchoolPupils": 192,
+          "year6OnRoll": 23,
+          "eligibleBoys": 11,
+          "eligibleGirls": 14,
+          "disadvantagedCount": 15,
+          "disadvantagedPercent": 60,
+          "ealCount": 16,
+          "ealPercent": 64,
+          "senSupportCount": 4,
+          "senSupportPercent": 16,
+          "ehcpCount": 2,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -579,6 +796,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 57,
+          "wholeSchoolPupils": 418,
+          "year6OnRoll": 57,
+          "eligibleBoys": 23,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 29,
+          "disadvantagedPercent": 51,
+          "ealCount": 36,
+          "ealPercent": 63,
+          "senSupportCount": 16,
+          "senSupportPercent": 28,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -622,6 +857,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 40,
+          "wholeSchoolPupils": 308,
+          "year6OnRoll": 46,
+          "eligibleBoys": 17,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 50,
+          "ealCount": 30,
+          "ealPercent": 75,
+          "senSupportCount": 5,
+          "senSupportPercent": 13,
+          "ehcpCount": 2,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -667,6 +920,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 84,
+          "wholeSchoolPupils": 660,
+          "year6OnRoll": 87,
+          "eligibleBoys": 45,
+          "eligibleGirls": 39,
+          "disadvantagedCount": 30,
+          "disadvantagedPercent": 36,
+          "ealCount": 51,
+          "ealPercent": 61,
+          "senSupportCount": 17,
+          "senSupportPercent": 20,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -710,6 +981,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 52,
+          "wholeSchoolPupils": 474,
+          "year6OnRoll": 59,
+          "eligibleBoys": 29,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 33,
+          "disadvantagedPercent": 63,
+          "ealCount": 37,
+          "ealPercent": 71,
+          "senSupportCount": 8,
+          "senSupportPercent": 15,
+          "ehcpCount": 3,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -755,6 +1044,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 441,
+          "year6OnRoll": 58,
+          "eligibleBoys": 32,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 36,
+          "ealCount": 20,
+          "ealPercent": 34,
+          "senSupportCount": 3,
+          "senSupportPercent": 5,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -798,6 +1105,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 440,
+          "year6OnRoll": 59,
+          "eligibleBoys": 23,
+          "eligibleGirls": 32,
+          "disadvantagedCount": 29,
+          "disadvantagedPercent": 53,
+          "ealCount": 38,
+          "ealPercent": 69,
+          "senSupportCount": 14,
+          "senSupportPercent": 25,
+          "ehcpCount": 2,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -843,6 +1168,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 421,
+          "year6OnRoll": 57,
+          "eligibleBoys": 33,
+          "eligibleGirls": 22,
+          "disadvantagedCount": 26,
+          "disadvantagedPercent": 47,
+          "ealCount": 29,
+          "ealPercent": 53,
+          "senSupportCount": 10,
+          "senSupportPercent": 18,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -886,6 +1229,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 61,
+          "wholeSchoolPupils": 437,
+          "year6OnRoll": 62,
+          "eligibleBoys": 29,
+          "eligibleGirls": 32,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 34,
+          "ealCount": 56,
+          "ealPercent": 92,
+          "senSupportCount": 8,
+          "senSupportPercent": 13,
+          "ehcpCount": 6,
+          "ehcpPercent": 10,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -931,6 +1292,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 432,
+          "year6OnRoll": 59,
+          "eligibleBoys": 39,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 28,
+          "disadvantagedPercent": 47,
+          "ealCount": 38,
+          "ealPercent": 63,
+          "senSupportCount": 7,
+          "senSupportPercent": 12,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -974,6 +1353,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 33,
+          "wholeSchoolPupils": 237,
+          "year6OnRoll": 32,
+          "eligibleBoys": 10,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 52,
+          "ealCount": 13,
+          "ealPercent": 39,
+          "senSupportCount": 8,
+          "senSupportPercent": 24,
+          "ehcpCount": 1,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1019,6 +1416,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 30,
+          "wholeSchoolPupils": 236,
+          "year6OnRoll": 31,
+          "eligibleBoys": 18,
+          "eligibleGirls": 12,
+          "disadvantagedCount": 22,
+          "disadvantagedPercent": 73,
+          "ealCount": 12,
+          "ealPercent": 40,
+          "senSupportCount": 7,
+          "senSupportPercent": 23,
+          "ehcpCount": 4,
+          "ehcpPercent": 13,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1062,6 +1477,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 47,
+          "wholeSchoolPupils": 379,
+          "year6OnRoll": 49,
+          "eligibleBoys": 23,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 34,
+          "ealCount": 44,
+          "ealPercent": 94,
+          "senSupportCount": 10,
+          "senSupportPercent": 21,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1107,6 +1540,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 82,
+          "wholeSchoolPupils": 618,
+          "year6OnRoll": 87,
+          "eligibleBoys": 45,
+          "eligibleGirls": 37,
+          "disadvantagedCount": 36,
+          "disadvantagedPercent": 44,
+          "ealCount": 62,
+          "ealPercent": 76,
+          "senSupportCount": 13,
+          "senSupportPercent": 16,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1150,6 +1601,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 86,
+          "wholeSchoolPupils": 649,
+          "year6OnRoll": 86,
+          "eligibleBoys": 42,
+          "eligibleGirls": 44,
+          "disadvantagedCount": 39,
+          "disadvantagedPercent": 45,
+          "ealCount": 58,
+          "ealPercent": 67,
+          "senSupportCount": 9,
+          "senSupportPercent": 10,
+          "ehcpCount": 5,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1195,6 +1664,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 53,
+          "wholeSchoolPupils": 440,
+          "year6OnRoll": 58,
+          "eligibleBoys": 30,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 47,
+          "ealCount": 48,
+          "ealPercent": 91,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 4,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1238,6 +1725,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 320,
+          "year6OnRoll": 53,
+          "eligibleBoys": 28,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 22,
+          "disadvantagedPercent": 40,
+          "ealCount": 27,
+          "ealPercent": 49,
+          "senSupportCount": 10,
+          "senSupportPercent": 18,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1283,6 +1788,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 34,
+          "wholeSchoolPupils": 253,
+          "year6OnRoll": 34,
+          "eligibleBoys": 18,
+          "eligibleGirls": 16,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 47,
+          "ealCount": 23,
+          "ealPercent": 68,
+          "senSupportCount": 8,
+          "senSupportPercent": 24,
+          "ehcpCount": 6,
+          "ehcpPercent": 18,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1326,6 +1849,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 52,
+          "wholeSchoolPupils": 368,
+          "year6OnRoll": 55,
+          "eligibleBoys": 29,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 26,
+          "disadvantagedPercent": 50,
+          "ealCount": 49,
+          "ealPercent": 94,
+          "senSupportCount": 8,
+          "senSupportPercent": 15,
+          "ehcpCount": 3,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1371,6 +1912,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 41,
+          "wholeSchoolPupils": 417,
+          "year6OnRoll": 49,
+          "eligibleBoys": 19,
+          "eligibleGirls": 22,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 51,
+          "ealCount": 40,
+          "ealPercent": 98,
+          "senSupportCount": 12,
+          "senSupportPercent": 29,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1414,6 +1973,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 51,
+          "wholeSchoolPupils": 337,
+          "year6OnRoll": 50,
+          "eligibleBoys": 22,
+          "eligibleGirls": 29,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 33,
+          "ealCount": 40,
+          "ealPercent": 78,
+          "senSupportCount": 8,
+          "senSupportPercent": 16,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1459,6 +2036,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 57,
+          "wholeSchoolPupils": 417,
+          "year6OnRoll": 58,
+          "eligibleBoys": 37,
+          "eligibleGirls": 20,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 21,
+          "ealCount": 53,
+          "ealPercent": 93,
+          "senSupportCount": 8,
+          "senSupportPercent": 14,
+          "ehcpCount": 2,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1502,6 +2097,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 129,
+          "wholeSchoolPupils": 1012,
+          "year6OnRoll": 134,
+          "eligibleBoys": 64,
+          "eligibleGirls": 65,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 9,
+          "ealCount": 27,
+          "ealPercent": 21,
+          "senSupportCount": 16,
+          "senSupportPercent": 12,
+          "ehcpCount": 6,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1547,6 +2160,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 118,
+          "wholeSchoolPupils": 917,
+          "year6OnRoll": 121,
+          "eligibleBoys": 68,
+          "eligibleGirls": 50,
+          "disadvantagedCount": 64,
+          "disadvantagedPercent": 54,
+          "ealCount": 83,
+          "ealPercent": 70,
+          "senSupportCount": 13,
+          "senSupportPercent": 11,
+          "ehcpCount": 6,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1590,6 +2221,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 77,
+          "wholeSchoolPupils": 613,
+          "year6OnRoll": 81,
+          "eligibleBoys": 40,
+          "eligibleGirls": 37,
+          "disadvantagedCount": 33,
+          "disadvantagedPercent": 43,
+          "ealCount": 52,
+          "ealPercent": 68,
+          "senSupportCount": 15,
+          "senSupportPercent": 19,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1635,6 +2284,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 64,
+          "wholeSchoolPupils": 419,
+          "year6OnRoll": 64,
+          "eligibleBoys": 38,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 36,
+          "disadvantagedPercent": 56,
+          "ealCount": 47,
+          "ealPercent": 73,
+          "senSupportCount": 9,
+          "senSupportPercent": 14,
+          "ehcpCount": 9,
+          "ehcpPercent": 14,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1678,6 +2345,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 93,
+          "wholeSchoolPupils": 655,
+          "year6OnRoll": 94,
+          "eligibleBoys": 50,
+          "eligibleGirls": 43,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 23,
+          "ealCount": 56,
+          "ealPercent": 60,
+          "senSupportCount": 9,
+          "senSupportPercent": 10,
+          "ehcpCount": 4,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1723,6 +2408,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 462,
+          "year6OnRoll": 60,
+          "eligibleBoys": 31,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 30,
+          "disadvantagedPercent": 51,
+          "ealCount": 35,
+          "ealPercent": 59,
+          "senSupportCount": 11,
+          "senSupportPercent": 19,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1766,6 +2469,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 434,
+          "year6OnRoll": 60,
+          "eligibleBoys": 29,
+          "eligibleGirls": 31,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 33,
+          "ealCount": 51,
+          "ealPercent": 85,
+          "senSupportCount": 7,
+          "senSupportPercent": 12,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1811,6 +2532,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 90,
+          "wholeSchoolPupils": 674,
+          "year6OnRoll": 90,
+          "eligibleBoys": 38,
+          "eligibleGirls": 52,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 18,
+          "ealCount": 22,
+          "ealPercent": 24,
+          "senSupportCount": 14,
+          "senSupportPercent": 16,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1854,6 +2593,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 450,
+          "year6OnRoll": 60,
+          "eligibleBoys": 25,
+          "eligibleGirls": 33,
+          "disadvantagedCount": 22,
+          "disadvantagedPercent": 38,
+          "ealCount": 22,
+          "ealPercent": 38,
+          "senSupportCount": 4,
+          "senSupportPercent": 7,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1899,6 +2656,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 449,
+          "year6OnRoll": 59,
+          "eligibleBoys": 24,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 23,
+          "disadvantagedPercent": 40,
+          "ealCount": 45,
+          "ealPercent": 78,
+          "senSupportCount": 6,
+          "senSupportPercent": 10,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -1942,6 +2717,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 360,
+          "year6OnRoll": 58,
+          "eligibleBoys": 33,
+          "eligibleGirls": 22,
+          "disadvantagedCount": 26,
+          "disadvantagedPercent": 47,
+          "ealCount": 41,
+          "ealPercent": 75,
+          "senSupportCount": 12,
+          "senSupportPercent": 22,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -1987,6 +2780,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 26,
+          "wholeSchoolPupils": 213,
+          "year6OnRoll": 27,
+          "eligibleBoys": 15,
+          "eligibleGirls": 11,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 62,
+          "ealCount": 15,
+          "ealPercent": 58,
+          "senSupportCount": 3,
+          "senSupportPercent": 12,
+          "ehcpCount": 2,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2030,6 +2841,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 25,
+          "wholeSchoolPupils": 187,
+          "year6OnRoll": 26,
+          "eligibleBoys": 12,
+          "eligibleGirls": 13,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 44,
+          "ealCount": 24,
+          "ealPercent": 96,
+          "senSupportCount": 5,
+          "senSupportPercent": 20,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2075,6 +2904,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 83,
+          "wholeSchoolPupils": 673,
+          "year6OnRoll": 90,
+          "eligibleBoys": 41,
+          "eligibleGirls": 42,
+          "disadvantagedCount": 45,
+          "disadvantagedPercent": 54,
+          "ealCount": 82,
+          "ealPercent": 99,
+          "senSupportCount": 4,
+          "senSupportPercent": 5,
+          "ehcpCount": 4,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2118,6 +2965,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 45,
+          "wholeSchoolPupils": 422,
+          "year6OnRoll": 44,
+          "eligibleBoys": 23,
+          "eligibleGirls": 22,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 47,
+          "ealCount": 30,
+          "ealPercent": 67,
+          "senSupportCount": 9,
+          "senSupportPercent": 20,
+          "ehcpCount": 3,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2163,6 +3028,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 81,
+          "wholeSchoolPupils": 646,
+          "year6OnRoll": 85,
+          "eligibleBoys": 46,
+          "eligibleGirls": 35,
+          "disadvantagedCount": 24,
+          "disadvantagedPercent": 30,
+          "ealCount": 50,
+          "ealPercent": 62,
+          "senSupportCount": 15,
+          "senSupportPercent": 19,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2206,6 +3089,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 43,
+          "wholeSchoolPupils": 392,
+          "year6OnRoll": 46,
+          "eligibleBoys": 22,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 37,
+          "ealCount": 37,
+          "ealPercent": 86,
+          "senSupportCount": 3,
+          "senSupportPercent": 7,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2251,6 +3152,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 54,
+          "wholeSchoolPupils": 382,
+          "year6OnRoll": 56,
+          "eligibleBoys": 31,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 35,
+          "disadvantagedPercent": 65,
+          "ealCount": 35,
+          "ealPercent": 65,
+          "senSupportCount": 10,
+          "senSupportPercent": 19,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2294,6 +3213,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 51,
+          "wholeSchoolPupils": 439,
+          "year6OnRoll": 54,
+          "eligibleBoys": 28,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 23,
+          "disadvantagedPercent": 45,
+          "ealCount": 44,
+          "ealPercent": 86,
+          "senSupportCount": 6,
+          "senSupportPercent": 12,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2339,6 +3276,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 75,
+          "wholeSchoolPupils": 641,
+          "year6OnRoll": 84,
+          "eligibleBoys": 37,
+          "eligibleGirls": 38,
+          "disadvantagedCount": 32,
+          "disadvantagedPercent": 43,
+          "ealCount": 35,
+          "ealPercent": 47,
+          "senSupportCount": 10,
+          "senSupportPercent": 13,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2382,6 +3337,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 410,
+          "year6OnRoll": 59,
+          "eligibleBoys": 30,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 42,
+          "ealCount": 31,
+          "ealPercent": 52,
+          "senSupportCount": 6,
+          "senSupportPercent": 10,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2427,6 +3400,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 56,
+          "wholeSchoolPupils": 372,
+          "year6OnRoll": 55,
+          "eligibleBoys": 26,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 8,
+          "disadvantagedPercent": 14,
+          "ealCount": 44,
+          "ealPercent": 79,
+          "senSupportCount": 4,
+          "senSupportPercent": 7,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2470,6 +3461,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 29,
+          "wholeSchoolPupils": 219,
+          "year6OnRoll": 29,
+          "eligibleBoys": 14,
+          "eligibleGirls": 15,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 69,
+          "ealCount": 14,
+          "ealPercent": 48,
+          "senSupportCount": 7,
+          "senSupportPercent": 24,
+          "ehcpCount": 1,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2515,6 +3524,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 54,
+          "wholeSchoolPupils": 369,
+          "year6OnRoll": 53,
+          "eligibleBoys": 29,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 39,
+          "ealCount": 29,
+          "ealPercent": 54,
+          "senSupportCount": 6,
+          "senSupportPercent": 11,
+          "ehcpCount": 2,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2558,6 +3585,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 82,
+          "wholeSchoolPupils": 540,
+          "year6OnRoll": 82,
+          "eligibleBoys": 38,
+          "eligibleGirls": 44,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 20,
+          "ealCount": 36,
+          "ealPercent": 44,
+          "senSupportCount": 12,
+          "senSupportPercent": 15,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2603,6 +3648,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 77,
+          "wholeSchoolPupils": 422,
+          "year6OnRoll": 76,
+          "eligibleBoys": 36,
+          "eligibleGirls": 41,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 17,
+          "ealCount": 43,
+          "ealPercent": 56,
+          "senSupportCount": 11,
+          "senSupportPercent": 14,
+          "ehcpCount": 7,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2646,6 +3709,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 416,
+          "year6OnRoll": 58,
+          "eligibleBoys": 34,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 29,
+          "ealCount": 37,
+          "ealPercent": 64,
+          "senSupportCount": 12,
+          "senSupportPercent": 21,
+          "ehcpCount": 4,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2691,6 +3772,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 30,
+          "wholeSchoolPupils": 242,
+          "year6OnRoll": 31,
+          "eligibleBoys": 11,
+          "eligibleGirls": 19,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 53,
+          "ealCount": 22,
+          "ealPercent": 73,
+          "senSupportCount": 2,
+          "senSupportPercent": 7,
+          "ehcpCount": 2,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2734,6 +3833,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 50,
+          "wholeSchoolPupils": 413,
+          "year6OnRoll": 51,
+          "eligibleBoys": 27,
+          "eligibleGirls": 23,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 42,
+          "ealCount": 49,
+          "ealPercent": 98,
+          "senSupportCount": 4,
+          "senSupportPercent": 8,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2779,6 +3896,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 116,
+          "wholeSchoolPupils": 892,
+          "year6OnRoll": 116,
+          "eligibleBoys": 60,
+          "eligibleGirls": 56,
+          "disadvantagedCount": 36,
+          "disadvantagedPercent": 31,
+          "ealCount": 52,
+          "ealPercent": 45,
+          "senSupportCount": 26,
+          "senSupportPercent": 22,
+          "ehcpCount": 8,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2822,6 +3957,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 54,
+          "wholeSchoolPupils": 415,
+          "year6OnRoll": 57,
+          "eligibleBoys": 33,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 37,
+          "ealCount": 45,
+          "ealPercent": 83,
+          "senSupportCount": 12,
+          "senSupportPercent": 22,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -2867,6 +4020,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 86,
+          "wholeSchoolPupils": 1639,
+          "year6OnRoll": 86,
+          "eligibleBoys": 53,
+          "eligibleGirls": 33,
+          "disadvantagedCount": 48,
+          "disadvantagedPercent": 56,
+          "ealCount": 43,
+          "ealPercent": 50,
+          "senSupportCount": 4,
+          "senSupportPercent": 5,
+          "ehcpCount": 5,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2911,6 +4082,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 550,
+          "year6OnRoll": 62,
+          "eligibleBoys": 40,
+          "eligibleGirls": 18,
+          "disadvantagedCount": 28,
+          "disadvantagedPercent": 48,
+          "ealCount": 32,
+          "ealPercent": 55,
+          "senSupportCount": 9,
+          "senSupportPercent": 16,
+          "ehcpCount": 6,
+          "ehcpPercent": 10,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -2954,6 +4143,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 408,
+          "year6OnRoll": 56,
+          "eligibleBoys": 30,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 10,
+          "disadvantagedPercent": 18,
+          "ealCount": 39,
+          "ealPercent": 71,
+          "senSupportCount": 8,
+          "senSupportPercent": 15,
+          "ehcpCount": 5,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3001,6 +4208,37 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": null,
+          "wholeSchoolPupils": 356,
+          "year6OnRoll": 0,
+          "eligibleBoys": null,
+          "eligibleGirls": null,
+          "disadvantagedCount": null,
+          "disadvantagedPercent": null,
+          "ealCount": null,
+          "ealPercent": null,
+          "senSupportCount": null,
+          "senSupportPercent": null,
+          "ehcpCount": null,
+          "ehcpPercent": null,
+          "codes": {
+            "eligibleYear6": "z",
+            "eligibleBoys": "z",
+            "eligibleGirls": "z",
+            "disadvantagedCount": "z",
+            "disadvantagedPercent": "z",
+            "ealCount": "z",
+            "ealPercent": "z",
+            "senSupportCount": "z",
+            "senSupportPercent": "z",
+            "ehcpCount": "z",
+            "ehcpPercent": "z"
+          },
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3044,6 +4282,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 44,
+          "wholeSchoolPupils": 344,
+          "year6OnRoll": 48,
+          "eligibleBoys": 25,
+          "eligibleGirls": 19,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 41,
+          "ealCount": 26,
+          "ealPercent": 59,
+          "senSupportCount": 5,
+          "senSupportPercent": 11,
+          "ehcpCount": 3,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3089,6 +4345,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 420,
+          "year6OnRoll": 60,
+          "eligibleBoys": 23,
+          "eligibleGirls": 37,
+          "disadvantagedCount": 0,
+          "disadvantagedPercent": 0,
+          "ealCount": 60,
+          "ealPercent": 100,
+          "senSupportCount": 1,
+          "senSupportPercent": 2,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3132,6 +4406,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 420,
+          "year6OnRoll": 60,
+          "eligibleBoys": 33,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 42,
+          "ealCount": 37,
+          "ealPercent": 63,
+          "senSupportCount": 9,
+          "senSupportPercent": 15,
+          "ehcpCount": 5,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3177,6 +4469,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 462,
+          "year6OnRoll": 58,
+          "eligibleBoys": 21,
+          "eligibleGirls": 37,
+          "disadvantagedCount": 5,
+          "disadvantagedPercent": 9,
+          "ealCount": 49,
+          "ealPercent": 84,
+          "senSupportCount": 4,
+          "senSupportPercent": 7,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3220,6 +4530,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 1419,
+          "year6OnRoll": 89,
+          "eligibleBoys": 43,
+          "eligibleGirls": 46,
+          "disadvantagedCount": 27,
+          "disadvantagedPercent": 30,
+          "ealCount": 64,
+          "ealPercent": 72,
+          "senSupportCount": 11,
+          "senSupportPercent": 12,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3265,6 +4593,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 402,
+          "year6OnRoll": 60,
+          "eligibleBoys": 33,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 32,
+          "ealCount": 44,
+          "ealPercent": 73,
+          "senSupportCount": 8,
+          "senSupportPercent": 13,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3308,6 +4654,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 87,
+          "wholeSchoolPupils": 651,
+          "year6OnRoll": 88,
+          "eligibleBoys": 41,
+          "eligibleGirls": 46,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 24,
+          "ealCount": 53,
+          "ealPercent": 61,
+          "senSupportCount": 10,
+          "senSupportPercent": 11,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3353,6 +4717,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 88,
+          "wholeSchoolPupils": 625,
+          "year6OnRoll": 87,
+          "eligibleBoys": 45,
+          "eligibleGirls": 43,
+          "disadvantagedCount": 7,
+          "disadvantagedPercent": 8,
+          "ealCount": 36,
+          "ealPercent": 41,
+          "senSupportCount": 9,
+          "senSupportPercent": 10,
+          "ehcpCount": 6,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3396,6 +4778,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 46,
+          "wholeSchoolPupils": 410,
+          "year6OnRoll": 52,
+          "eligibleBoys": 22,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 35,
+          "ealCount": 36,
+          "ealPercent": 78,
+          "senSupportCount": 4,
+          "senSupportPercent": 9,
+          "ehcpCount": 3,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3441,6 +4841,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 80,
+          "wholeSchoolPupils": 658,
+          "year6OnRoll": 87,
+          "eligibleBoys": 46,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 23,
+          "disadvantagedPercent": 29,
+          "ealCount": 69,
+          "ealPercent": 86,
+          "senSupportCount": 11,
+          "senSupportPercent": 14,
+          "ehcpCount": 9,
+          "ehcpPercent": 11,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3484,6 +4902,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 66,
+          "wholeSchoolPupils": 321,
+          "year6OnRoll": 73,
+          "eligibleBoys": 42,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 30,
+          "disadvantagedPercent": 45,
+          "ealCount": 53,
+          "ealPercent": 80,
+          "senSupportCount": 8,
+          "senSupportPercent": 12,
+          "ehcpCount": 8,
+          "ehcpPercent": 12,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3529,6 +4965,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 112,
+          "wholeSchoolPupils": 877,
+          "year6OnRoll": 113,
+          "eligibleBoys": 51,
+          "eligibleGirls": 61,
+          "disadvantagedCount": 14,
+          "disadvantagedPercent": 13,
+          "ealCount": 56,
+          "ealPercent": 50,
+          "senSupportCount": 16,
+          "senSupportPercent": 14,
+          "ehcpCount": 8,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3572,6 +5026,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 105,
+          "wholeSchoolPupils": 617,
+          "year6OnRoll": 109,
+          "eligibleBoys": 56,
+          "eligibleGirls": 49,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 18,
+          "ealCount": 58,
+          "ealPercent": 55,
+          "senSupportCount": 8,
+          "senSupportPercent": 8,
+          "ehcpCount": 4,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3617,6 +5089,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 53,
+          "wholeSchoolPupils": 443,
+          "year6OnRoll": 59,
+          "eligibleBoys": 27,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 34,
+          "ealCount": 37,
+          "ealPercent": 70,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 2,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3660,6 +5150,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 87,
+          "wholeSchoolPupils": 656,
+          "year6OnRoll": 89,
+          "eligibleBoys": 47,
+          "eligibleGirls": 40,
+          "disadvantagedCount": 32,
+          "disadvantagedPercent": 37,
+          "ealCount": 62,
+          "ealPercent": 71,
+          "senSupportCount": 10,
+          "senSupportPercent": 11,
+          "ehcpCount": 8,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3705,6 +5213,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 116,
+          "wholeSchoolPupils": 712,
+          "year6OnRoll": 115,
+          "eligibleBoys": 61,
+          "eligibleGirls": 55,
+          "disadvantagedCount": 8,
+          "disadvantagedPercent": 7,
+          "ealCount": 48,
+          "ealPercent": 41,
+          "senSupportCount": 10,
+          "senSupportPercent": 9,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3748,6 +5274,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 116,
+          "wholeSchoolPupils": 858,
+          "year6OnRoll": 117,
+          "eligibleBoys": 61,
+          "eligibleGirls": 55,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 18,
+          "ealCount": 85,
+          "ealPercent": 73,
+          "senSupportCount": 23,
+          "senSupportPercent": 20,
+          "ehcpCount": 6,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3793,6 +5337,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 111,
+          "wholeSchoolPupils": 855,
+          "year6OnRoll": 118,
+          "eligibleBoys": 51,
+          "eligibleGirls": 60,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 15,
+          "ealCount": 102,
+          "ealPercent": 92,
+          "senSupportCount": 17,
+          "senSupportPercent": 15,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3836,6 +5398,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 105,
+          "wholeSchoolPupils": 805,
+          "year6OnRoll": 107,
+          "eligibleBoys": 51,
+          "eligibleGirls": 54,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 24,
+          "ealCount": 69,
+          "ealPercent": 66,
+          "senSupportCount": 17,
+          "senSupportPercent": 16,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3881,6 +5461,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 465,
+          "year6OnRoll": 59,
+          "eligibleBoys": 31,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 16,
+          "disadvantagedPercent": 27,
+          "ealCount": 46,
+          "ealPercent": 78,
+          "senSupportCount": 4,
+          "senSupportPercent": 7,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -3924,6 +5522,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 101,
+          "wholeSchoolPupils": 694,
+          "year6OnRoll": 105,
+          "eligibleBoys": 53,
+          "eligibleGirls": 48,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 19,
+          "ealCount": 65,
+          "ealPercent": 64,
+          "senSupportCount": 9,
+          "senSupportPercent": 9,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -3969,6 +5585,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 46,
+          "wholeSchoolPupils": 361,
+          "year6OnRoll": 50,
+          "eligibleBoys": 25,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 46,
+          "ealCount": 41,
+          "ealPercent": 89,
+          "senSupportCount": 5,
+          "senSupportPercent": 11,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4012,6 +5646,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 83,
+          "wholeSchoolPupils": 642,
+          "year6OnRoll": 84,
+          "eligibleBoys": 51,
+          "eligibleGirls": 32,
+          "disadvantagedCount": 7,
+          "disadvantagedPercent": 8,
+          "ealCount": 63,
+          "ealPercent": 76,
+          "senSupportCount": 8,
+          "senSupportPercent": 10,
+          "ehcpCount": 8,
+          "ehcpPercent": 10,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4057,6 +5709,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 72,
+          "wholeSchoolPupils": 641,
+          "year6OnRoll": 85,
+          "eligibleBoys": 32,
+          "eligibleGirls": 40,
+          "disadvantagedCount": 14,
+          "disadvantagedPercent": 19,
+          "ealCount": 55,
+          "ealPercent": 76,
+          "senSupportCount": 9,
+          "senSupportPercent": 13,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4100,6 +5770,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 88,
+          "wholeSchoolPupils": 668,
+          "year6OnRoll": 89,
+          "eligibleBoys": 43,
+          "eligibleGirls": 45,
+          "disadvantagedCount": 26,
+          "disadvantagedPercent": 30,
+          "ealCount": 48,
+          "ealPercent": 55,
+          "senSupportCount": 15,
+          "senSupportPercent": 17,
+          "ehcpCount": 4,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4145,6 +5833,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 102,
+          "wholeSchoolPupils": 797,
+          "year6OnRoll": 109,
+          "eligibleBoys": 55,
+          "eligibleGirls": 47,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 17,
+          "ealCount": 85,
+          "ealPercent": 83,
+          "senSupportCount": 25,
+          "senSupportPercent": 25,
+          "ehcpCount": 6,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4188,6 +5894,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 448,
+          "year6OnRoll": 60,
+          "eligibleBoys": 28,
+          "eligibleGirls": 31,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 19,
+          "ealCount": 27,
+          "ealPercent": 46,
+          "senSupportCount": 6,
+          "senSupportPercent": 10,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4233,6 +5957,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 54,
+          "wholeSchoolPupils": 408,
+          "year6OnRoll": 55,
+          "eligibleBoys": 27,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 8,
+          "disadvantagedPercent": 15,
+          "ealCount": 23,
+          "ealPercent": 43,
+          "senSupportCount": 10,
+          "senSupportPercent": 19,
+          "ehcpCount": 3,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4276,6 +6018,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 428,
+          "year6OnRoll": 60,
+          "eligibleBoys": 24,
+          "eligibleGirls": 36,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 22,
+          "ealCount": 31,
+          "ealPercent": 52,
+          "senSupportCount": 8,
+          "senSupportPercent": 13,
+          "ehcpCount": 4,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4321,6 +6081,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 90,
+          "wholeSchoolPupils": 628,
+          "year6OnRoll": 91,
+          "eligibleBoys": 46,
+          "eligibleGirls": 44,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 13,
+          "ealCount": 49,
+          "ealPercent": 54,
+          "senSupportCount": 13,
+          "senSupportPercent": 14,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4364,6 +6142,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 447,
+          "year6OnRoll": 59,
+          "eligibleBoys": 31,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 19,
+          "ealCount": 32,
+          "ealPercent": 54,
+          "senSupportCount": 7,
+          "senSupportPercent": 12,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4409,6 +6205,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 57,
+          "wholeSchoolPupils": 404,
+          "year6OnRoll": 56,
+          "eligibleBoys": 23,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 6,
+          "disadvantagedPercent": 11,
+          "ealCount": 32,
+          "ealPercent": 56,
+          "senSupportCount": 7,
+          "senSupportPercent": 12,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4452,6 +6266,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 37,
+          "wholeSchoolPupils": 278,
+          "year6OnRoll": 39,
+          "eligibleBoys": 20,
+          "eligibleGirls": 17,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 30,
+          "ealCount": 22,
+          "ealPercent": 59,
+          "senSupportCount": 5,
+          "senSupportPercent": 14,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4497,6 +6329,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 681,
+          "year6OnRoll": 91,
+          "eligibleBoys": 45,
+          "eligibleGirls": 44,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 15,
+          "ealCount": 40,
+          "ealPercent": 45,
+          "senSupportCount": 12,
+          "senSupportPercent": 13,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4540,6 +6390,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 56,
+          "wholeSchoolPupils": 339,
+          "year6OnRoll": 56,
+          "eligibleBoys": 31,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 24,
+          "disadvantagedPercent": 43,
+          "ealCount": 23,
+          "ealPercent": 41,
+          "senSupportCount": 9,
+          "senSupportPercent": 16,
+          "ehcpCount": 4,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4585,6 +6453,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 70,
+          "wholeSchoolPupils": 533,
+          "year6OnRoll": 72,
+          "eligibleBoys": 38,
+          "eligibleGirls": 32,
+          "disadvantagedCount": 24,
+          "disadvantagedPercent": 34,
+          "ealCount": 37,
+          "ealPercent": 53,
+          "senSupportCount": 9,
+          "senSupportPercent": 13,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4628,6 +6514,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 45,
+          "wholeSchoolPupils": 357,
+          "year6OnRoll": 50,
+          "eligibleBoys": 20,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 47,
+          "ealCount": 41,
+          "ealPercent": 91,
+          "senSupportCount": 4,
+          "senSupportPercent": 9,
+          "ehcpCount": 3,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4673,6 +6577,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 26,
+          "wholeSchoolPupils": 203,
+          "year6OnRoll": 26,
+          "eligibleBoys": 16,
+          "eligibleGirls": 10,
+          "disadvantagedCount": 4,
+          "disadvantagedPercent": 15,
+          "ealCount": 21,
+          "ealPercent": 81,
+          "senSupportCount": 5,
+          "senSupportPercent": 19,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4716,6 +6638,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 86,
+          "wholeSchoolPupils": 680,
+          "year6OnRoll": 87,
+          "eligibleBoys": 39,
+          "eligibleGirls": 47,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 13,
+          "ealCount": 30,
+          "ealPercent": 35,
+          "senSupportCount": 5,
+          "senSupportPercent": 6,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4761,6 +6701,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 72,
+          "wholeSchoolPupils": 627,
+          "year6OnRoll": 76,
+          "eligibleBoys": 46,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 35,
+          "ealCount": 38,
+          "ealPercent": 53,
+          "senSupportCount": 22,
+          "senSupportPercent": 31,
+          "ehcpCount": 5,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4804,6 +6762,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 684,
+          "year6OnRoll": 89,
+          "eligibleBoys": 45,
+          "eligibleGirls": 44,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 22,
+          "ealCount": 38,
+          "ealPercent": 43,
+          "senSupportCount": 17,
+          "senSupportPercent": 19,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4849,6 +6825,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 34,
+          "wholeSchoolPupils": 267,
+          "year6OnRoll": 37,
+          "eligibleBoys": 13,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 56,
+          "ealCount": 18,
+          "ealPercent": 53,
+          "senSupportCount": 11,
+          "senSupportPercent": 32,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4893,6 +6887,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 619,
+          "year6OnRoll": 90,
+          "eligibleBoys": 43,
+          "eligibleGirls": 46,
+          "disadvantagedCount": 8,
+          "disadvantagedPercent": 9,
+          "ealCount": 16,
+          "ealPercent": 18,
+          "senSupportCount": 17,
+          "senSupportPercent": 19,
+          "ehcpCount": 6,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -4936,6 +6948,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 51,
+          "wholeSchoolPupils": 412,
+          "year6OnRoll": 56,
+          "eligibleBoys": 26,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 25,
+          "ealCount": 35,
+          "ealPercent": 69,
+          "senSupportCount": 5,
+          "senSupportPercent": 10,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -4983,6 +7013,37 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": null,
+          "wholeSchoolPupils": 253,
+          "year6OnRoll": 0,
+          "eligibleBoys": null,
+          "eligibleGirls": null,
+          "disadvantagedCount": null,
+          "disadvantagedPercent": null,
+          "ealCount": null,
+          "ealPercent": null,
+          "senSupportCount": null,
+          "senSupportPercent": null,
+          "ehcpCount": null,
+          "ehcpPercent": null,
+          "codes": {
+            "eligibleYear6": "z",
+            "eligibleBoys": "z",
+            "eligibleGirls": "z",
+            "disadvantagedCount": "z",
+            "disadvantagedPercent": "z",
+            "ealCount": "z",
+            "ealPercent": "z",
+            "senSupportCount": "z",
+            "senSupportPercent": "z",
+            "ehcpCount": "z",
+            "ehcpPercent": "z"
+          },
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5026,6 +7087,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 364,
+          "year6OnRoll": 59,
+          "eligibleBoys": 30,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 9,
+          "disadvantagedPercent": 16,
+          "ealCount": 24,
+          "ealPercent": 41,
+          "senSupportCount": 15,
+          "senSupportPercent": 26,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5071,6 +7150,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 86,
+          "wholeSchoolPupils": 674,
+          "year6OnRoll": 89,
+          "eligibleBoys": 43,
+          "eligibleGirls": 43,
+          "disadvantagedCount": 9,
+          "disadvantagedPercent": 10,
+          "ealCount": 63,
+          "ealPercent": 73,
+          "senSupportCount": 10,
+          "senSupportPercent": 12,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5114,6 +7211,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 85,
+          "wholeSchoolPupils": 658,
+          "year6OnRoll": 89,
+          "eligibleBoys": 45,
+          "eligibleGirls": 40,
+          "disadvantagedCount": 25,
+          "disadvantagedPercent": 29,
+          "ealCount": 60,
+          "ealPercent": 71,
+          "senSupportCount": 9,
+          "senSupportPercent": 11,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5159,6 +7274,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 49,
+          "wholeSchoolPupils": 396,
+          "year6OnRoll": 49,
+          "eligibleBoys": 25,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 37,
+          "ealCount": 25,
+          "ealPercent": 51,
+          "senSupportCount": 10,
+          "senSupportPercent": 20,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5202,6 +7335,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 89,
+          "wholeSchoolPupils": 653,
+          "year6OnRoll": 90,
+          "eligibleBoys": 48,
+          "eligibleGirls": 41,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 20,
+          "ealCount": 22,
+          "ealPercent": 25,
+          "senSupportCount": 27,
+          "senSupportPercent": 30,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5247,6 +7398,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 33,
+          "wholeSchoolPupils": 206,
+          "year6OnRoll": 34,
+          "eligibleBoys": 11,
+          "eligibleGirls": 22,
+          "disadvantagedCount": 13,
+          "disadvantagedPercent": 39,
+          "ealCount": 14,
+          "ealPercent": 42,
+          "senSupportCount": 12,
+          "senSupportPercent": 36,
+          "ehcpCount": 3,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5290,6 +7459,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 80,
+          "wholeSchoolPupils": 569,
+          "year6OnRoll": 82,
+          "eligibleBoys": 50,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 35,
+          "disadvantagedPercent": 44,
+          "ealCount": 62,
+          "ealPercent": 78,
+          "senSupportCount": 13,
+          "senSupportPercent": 16,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5335,6 +7522,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 51,
+          "wholeSchoolPupils": 402,
+          "year6OnRoll": 52,
+          "eligibleBoys": 27,
+          "eligibleGirls": 24,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 35,
+          "ealCount": 42,
+          "ealPercent": 82,
+          "senSupportCount": 3,
+          "senSupportPercent": 6,
+          "ehcpCount": 3,
+          "ehcpPercent": 6,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5378,6 +7583,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 51,
+          "wholeSchoolPupils": 394,
+          "year6OnRoll": 51,
+          "eligibleBoys": 24,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 15,
+          "disadvantagedPercent": 29,
+          "ealCount": 13,
+          "ealPercent": 25,
+          "senSupportCount": 8,
+          "senSupportPercent": 16,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5423,6 +7646,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 56,
+          "wholeSchoolPupils": 596,
+          "year6OnRoll": 64,
+          "eligibleBoys": 27,
+          "eligibleGirls": 29,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 34,
+          "ealCount": 38,
+          "ealPercent": 68,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 2,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5466,6 +7707,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 75,
+          "wholeSchoolPupils": 649,
+          "year6OnRoll": 80,
+          "eligibleBoys": 36,
+          "eligibleGirls": 39,
+          "disadvantagedCount": 24,
+          "disadvantagedPercent": 32,
+          "ealCount": 49,
+          "ealPercent": 65,
+          "senSupportCount": 11,
+          "senSupportPercent": 15,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5511,6 +7770,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 59,
+          "wholeSchoolPupils": 426,
+          "year6OnRoll": 57,
+          "eligibleBoys": 25,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 12,
+          "disadvantagedPercent": 20,
+          "ealCount": 26,
+          "ealPercent": 44,
+          "senSupportCount": 13,
+          "senSupportPercent": 22,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5554,6 +7831,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 45,
+          "wholeSchoolPupils": 254,
+          "year6OnRoll": 45,
+          "eligibleBoys": 24,
+          "eligibleGirls": 21,
+          "disadvantagedCount": 21,
+          "disadvantagedPercent": 47,
+          "ealCount": 23,
+          "ealPercent": 51,
+          "senSupportCount": 7,
+          "senSupportPercent": 16,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5599,6 +7894,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 85,
+          "wholeSchoolPupils": 616,
+          "year6OnRoll": 88,
+          "eligibleBoys": 37,
+          "eligibleGirls": 48,
+          "disadvantagedCount": 29,
+          "disadvantagedPercent": 34,
+          "ealCount": 55,
+          "ealPercent": 65,
+          "senSupportCount": 7,
+          "senSupportPercent": 8,
+          "ehcpCount": 6,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5642,6 +7955,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 441,
+          "year6OnRoll": 60,
+          "eligibleBoys": 34,
+          "eligibleGirls": 26,
+          "disadvantagedCount": 5,
+          "disadvantagedPercent": 8,
+          "ealCount": 14,
+          "ealPercent": 23,
+          "senSupportCount": 11,
+          "senSupportPercent": 18,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5687,6 +8018,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 55,
+          "wholeSchoolPupils": 374,
+          "year6OnRoll": 56,
+          "eligibleBoys": 25,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 10,
+          "disadvantagedPercent": 18,
+          "ealCount": 18,
+          "ealPercent": 33,
+          "senSupportCount": 8,
+          "senSupportPercent": 15,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5730,6 +8079,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 102,
+          "wholeSchoolPupils": 831,
+          "year6OnRoll": 106,
+          "eligibleBoys": 54,
+          "eligibleGirls": 48,
+          "disadvantagedCount": 34,
+          "disadvantagedPercent": 33,
+          "ealCount": 78,
+          "ealPercent": 76,
+          "senSupportCount": 10,
+          "senSupportPercent": 10,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5775,6 +8142,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 46,
+          "wholeSchoolPupils": 287,
+          "year6OnRoll": 49,
+          "eligibleBoys": 18,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 37,
+          "ealCount": 15,
+          "ealPercent": 33,
+          "senSupportCount": 10,
+          "senSupportPercent": 22,
+          "ehcpCount": 4,
+          "ehcpPercent": 9,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5818,6 +8203,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 87,
+          "wholeSchoolPupils": 695,
+          "year6OnRoll": 89,
+          "eligibleBoys": 46,
+          "eligibleGirls": 41,
+          "disadvantagedCount": 22,
+          "disadvantagedPercent": 25,
+          "ealCount": 60,
+          "ealPercent": 69,
+          "senSupportCount": 14,
+          "senSupportPercent": 16,
+          "ehcpCount": 1,
+          "ehcpPercent": 1,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5863,6 +8266,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 116,
+          "wholeSchoolPupils": 846,
+          "year6OnRoll": 117,
+          "eligibleBoys": 58,
+          "eligibleGirls": 58,
+          "disadvantagedCount": 42,
+          "disadvantagedPercent": 36,
+          "ealCount": 82,
+          "ealPercent": 71,
+          "senSupportCount": 6,
+          "senSupportPercent": 5,
+          "ehcpCount": 4,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5906,6 +8327,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 67,
+          "wholeSchoolPupils": 562,
+          "year6OnRoll": 70,
+          "eligibleBoys": 33,
+          "eligibleGirls": 34,
+          "disadvantagedCount": 27,
+          "disadvantagedPercent": 40,
+          "ealCount": 29,
+          "ealPercent": 43,
+          "senSupportCount": 19,
+          "senSupportPercent": 28,
+          "ehcpCount": 7,
+          "ehcpPercent": 10,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -5951,6 +8390,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 28,
+          "wholeSchoolPupils": 236,
+          "year6OnRoll": 28,
+          "eligibleBoys": 11,
+          "eligibleGirls": 17,
+          "disadvantagedCount": 6,
+          "disadvantagedPercent": 21,
+          "ealCount": 5,
+          "ealPercent": 18,
+          "senSupportCount": 5,
+          "senSupportPercent": 18,
+          "ehcpCount": 3,
+          "ehcpPercent": 11,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -5994,6 +8451,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 399,
+          "year6OnRoll": 60,
+          "eligibleBoys": 30,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 31,
+          "ealCount": 19,
+          "ealPercent": 33,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6039,6 +8514,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 57,
+          "wholeSchoolPupils": 439,
+          "year6OnRoll": 58,
+          "eligibleBoys": 26,
+          "eligibleGirls": 31,
+          "disadvantagedCount": 18,
+          "disadvantagedPercent": 32,
+          "ealCount": 29,
+          "ealPercent": 51,
+          "senSupportCount": 14,
+          "senSupportPercent": 25,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6082,6 +8575,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 30,
+          "wholeSchoolPupils": 231,
+          "year6OnRoll": 30,
+          "eligibleBoys": 17,
+          "eligibleGirls": 13,
+          "disadvantagedCount": 3,
+          "disadvantagedPercent": 10,
+          "ealCount": 7,
+          "ealPercent": 23,
+          "senSupportCount": 2,
+          "senSupportPercent": 7,
+          "ehcpCount": 1,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6127,6 +8638,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 85,
+          "wholeSchoolPupils": 683,
+          "year6OnRoll": 89,
+          "eligibleBoys": 42,
+          "eligibleGirls": 43,
+          "disadvantagedCount": 28,
+          "disadvantagedPercent": 33,
+          "ealCount": 57,
+          "ealPercent": 67,
+          "senSupportCount": 15,
+          "senSupportPercent": 18,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6170,6 +8699,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 414,
+          "year6OnRoll": 60,
+          "eligibleBoys": 23,
+          "eligibleGirls": 35,
+          "disadvantagedCount": 5,
+          "disadvantagedPercent": 9,
+          "ealCount": 20,
+          "ealPercent": 34,
+          "senSupportCount": 8,
+          "senSupportPercent": 14,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6215,6 +8762,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 26,
+          "wholeSchoolPupils": 235,
+          "year6OnRoll": 29,
+          "eligibleBoys": 11,
+          "eligibleGirls": 15,
+          "disadvantagedCount": 9,
+          "disadvantagedPercent": 35,
+          "ealCount": 11,
+          "ealPercent": 42,
+          "senSupportCount": 5,
+          "senSupportPercent": 19,
+          "ehcpCount": 2,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6258,6 +8823,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 29,
+          "wholeSchoolPupils": 235,
+          "year6OnRoll": 29,
+          "eligibleBoys": 17,
+          "eligibleGirls": 12,
+          "disadvantagedCount": 6,
+          "disadvantagedPercent": 21,
+          "ealCount": 13,
+          "ealPercent": 45,
+          "senSupportCount": 4,
+          "senSupportPercent": 14,
+          "ehcpCount": 2,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6303,6 +8886,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 81,
+          "wholeSchoolPupils": 642,
+          "year6OnRoll": 83,
+          "eligibleBoys": 38,
+          "eligibleGirls": 43,
+          "disadvantagedCount": 4,
+          "disadvantagedPercent": 5,
+          "ealCount": 18,
+          "ealPercent": 22,
+          "senSupportCount": 24,
+          "senSupportPercent": 30,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6346,6 +8947,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 395,
+          "year6OnRoll": 60,
+          "eligibleBoys": 29,
+          "eligibleGirls": 29,
+          "disadvantagedCount": 15,
+          "disadvantagedPercent": 26,
+          "ealCount": 16,
+          "ealPercent": 28,
+          "senSupportCount": 19,
+          "senSupportPercent": 33,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6391,6 +9010,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 1553,
+          "year6OnRoll": 60,
+          "eligibleBoys": 32,
+          "eligibleGirls": 28,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 18,
+          "ealCount": 49,
+          "ealPercent": 82,
+          "senSupportCount": 5,
+          "senSupportPercent": 8,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6434,6 +9071,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 441,
+          "year6OnRoll": 58,
+          "eligibleBoys": 33,
+          "eligibleGirls": 25,
+          "disadvantagedCount": 15,
+          "disadvantagedPercent": 26,
+          "ealCount": 34,
+          "ealPercent": 59,
+          "senSupportCount": 5,
+          "senSupportPercent": 9,
+          "ehcpCount": 3,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6479,6 +9134,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 27,
+          "wholeSchoolPupils": 197,
+          "year6OnRoll": 28,
+          "eligibleBoys": 13,
+          "eligibleGirls": 14,
+          "disadvantagedCount": 10,
+          "disadvantagedPercent": 37,
+          "ealCount": 17,
+          "ealPercent": 63,
+          "senSupportCount": 2,
+          "senSupportPercent": 7,
+          "ehcpCount": 2,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6522,6 +9195,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 87,
+          "wholeSchoolPupils": 655,
+          "year6OnRoll": 91,
+          "eligibleBoys": 49,
+          "eligibleGirls": 38,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 23,
+          "ealCount": 58,
+          "ealPercent": 67,
+          "senSupportCount": 18,
+          "senSupportPercent": 21,
+          "ehcpCount": 6,
+          "ehcpPercent": 7,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6567,6 +9258,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 76,
+          "wholeSchoolPupils": 642,
+          "year6OnRoll": 80,
+          "eligibleBoys": 40,
+          "eligibleGirls": 36,
+          "disadvantagedCount": 20,
+          "disadvantagedPercent": 26,
+          "ealCount": 58,
+          "ealPercent": 76,
+          "senSupportCount": 5,
+          "senSupportPercent": 7,
+          "ehcpCount": 6,
+          "ehcpPercent": 8,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6610,6 +9319,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 53,
+          "wholeSchoolPupils": 366,
+          "year6OnRoll": 52,
+          "eligibleBoys": 26,
+          "eligibleGirls": 27,
+          "disadvantagedCount": 23,
+          "disadvantagedPercent": 43,
+          "ealCount": 43,
+          "ealPercent": 81,
+          "senSupportCount": 16,
+          "senSupportPercent": 30,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6655,6 +9382,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 78,
+          "wholeSchoolPupils": 470,
+          "year6OnRoll": 80,
+          "eligibleBoys": 45,
+          "eligibleGirls": 33,
+          "disadvantagedCount": 19,
+          "disadvantagedPercent": 24,
+          "ealCount": 68,
+          "ealPercent": 87,
+          "senSupportCount": 10,
+          "senSupportPercent": 13,
+          "ehcpCount": 4,
+          "ehcpPercent": 5,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6698,6 +9443,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 96,
+          "wholeSchoolPupils": 693,
+          "year6OnRoll": 105,
+          "eligibleBoys": 48,
+          "eligibleGirls": 48,
+          "disadvantagedCount": 22,
+          "disadvantagedPercent": 23,
+          "ealCount": 90,
+          "ealPercent": 94,
+          "senSupportCount": 14,
+          "senSupportPercent": 15,
+          "ehcpCount": 2,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6743,6 +9506,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 82,
+          "wholeSchoolPupils": 510,
+          "year6OnRoll": 82,
+          "eligibleBoys": 43,
+          "eligibleGirls": 39,
+          "disadvantagedCount": 32,
+          "disadvantagedPercent": 39,
+          "ealCount": 58,
+          "ealPercent": 71,
+          "senSupportCount": 13,
+          "senSupportPercent": 16,
+          "ehcpCount": 3,
+          "ehcpPercent": 4,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6786,6 +9567,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 58,
+          "wholeSchoolPupils": 466,
+          "year6OnRoll": 57,
+          "eligibleBoys": 26,
+          "eligibleGirls": 32,
+          "disadvantagedCount": 17,
+          "disadvantagedPercent": 29,
+          "ealCount": 51,
+          "ealPercent": 88,
+          "senSupportCount": 15,
+          "senSupportPercent": 26,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6831,6 +9630,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 41,
+          "wholeSchoolPupils": 363,
+          "year6OnRoll": 42,
+          "eligibleBoys": 25,
+          "eligibleGirls": 16,
+          "disadvantagedCount": 14,
+          "disadvantagedPercent": 34,
+          "ealCount": 32,
+          "ealPercent": 78,
+          "senSupportCount": 7,
+          "senSupportPercent": 17,
+          "ehcpCount": 1,
+          "ehcpPercent": 2,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6874,6 +9691,24 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 56,
+          "wholeSchoolPupils": 392,
+          "year6OnRoll": 58,
+          "eligibleBoys": 26,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 23,
+          "disadvantagedPercent": 41,
+          "ealCount": 43,
+          "ealPercent": 77,
+          "senSupportCount": 13,
+          "senSupportPercent": 23,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
@@ -6919,6 +9754,24 @@
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
           "status": "official"
+        },
+        "2025/26": {
+          "eligibleYear6": 111,
+          "wholeSchoolPupils": 1491,
+          "year6OnRoll": 112,
+          "eligibleBoys": 56,
+          "eligibleGirls": 55,
+          "disadvantagedCount": 11,
+          "disadvantagedPercent": 10,
+          "ealCount": 52,
+          "ealPercent": 47,
+          "senSupportCount": 7,
+          "senSupportPercent": 6,
+          "ehcpCount": 3,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
         }
       }
     },
@@ -6962,6 +9815,12 @@
       "csvUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d/csv",
       "release": "Final",
       "sourceYear": "2023/24"
+    },
+    "2025/26": {
+      "title": "DfE KS2 school information",
+      "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+      "sourceYear": "2025/26",
+      "release": "Revised"
     }
   }
 }
