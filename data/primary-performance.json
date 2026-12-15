@@ -3,7 +3,7 @@
     "updated": "2026-12-15",
     "note": "Historical KS2 snapshots keyed by URN and academic year; missing values are unknown, not zero. Pinner Wood figures require independent source verification before being treated as official.",
     "latestYear": "2025/26",
-    "latestCoverage": 155,
+    "latestCoverage": 157,
     "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af"
   },
   "schools": {
@@ -12819,6 +12819,78 @@
           "gpsExpected": 75,
           "gpsHigher": 42,
           "gpsScaledScore": 106
+        }
+      }
+    },
+    "102224": {
+      "name": "Glebe Primary School",
+      "years": {
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "gpsExpected": 87,
+          "gpsHigher": 39,
+          "gpsScaledScore": 108,
+          "mathsExpected": 82,
+          "mathsHigher": 29,
+          "mathsScaledScore": 106,
+          "mathsProgress": 2.8,
+          "mathsProgressLower": 1.3,
+          "mathsProgressUpper": 4.3,
+          "scienceExpected": 92,
+          "combinedExpected": 68,
+          "combinedHigher": 9,
+          "readingExpected": 79,
+          "readingHigher": 25,
+          "readingScaledScore": 106,
+          "readingProgress": 1.5,
+          "readingProgressLower": -0.1,
+          "readingProgressUpper": 3,
+          "writingExpected": 83,
+          "writingHigher": 10,
+          "writingProgress": 2.8,
+          "writingProgressLower": 1.3,
+          "writingProgressUpper": 4.2
+        }
+      }
+    },
+    "138688": {
+      "name": "Krishna Avanti Primary School",
+      "years": {
+        "2025/26": {
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/90c0ae40-af01-4e9e-b967-a0731bf945af",
+          "sourceId": "DfE-KS2-2025-26-revised",
+          "verification": "official",
+          "codes": {
+            "scienceHigher": "z"
+          },
+          "mathsExpected": 97,
+          "mathsHigher": 60,
+          "mathsScaledScore": 111,
+          "mathsProgress": 3.5,
+          "mathsProgressLower": 1.9,
+          "mathsProgressUpper": 5.1,
+          "writingExpected": 93,
+          "writingHigher": 22,
+          "writingProgress": 1,
+          "writingProgressLower": -0.6,
+          "writingProgressUpper": 2.7,
+          "readingExpected": 88,
+          "readingHigher": 58,
+          "readingScaledScore": 109,
+          "readingProgress": 1.6,
+          "readingProgressLower": 0,
+          "readingProgressUpper": 3.3,
+          "combinedExpected": 85,
+          "combinedHigher": 17,
+          "scienceExpected": 93,
+          "gpsExpected": 92,
+          "gpsHigher": 68,
+          "gpsScaledScore": 112
         }
       }
     }

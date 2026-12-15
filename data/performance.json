@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:35:58.027365+00:00",
+  "generatedAt": "2026-12-15T17:41:25.581966+00:00",
   "methodology": {
     "gcse": "DfE Explore Education Statistics 2025/26 provisional Key stage 4 institution-level school performance; historical official results retained.",
     "gcseSubjects": "DfE 2025/26 provisional institution-level subject entries and grades. For independent schools, these files can omit IGCSE/non-performance-table qualifications, so they must not be assumed to represent the whole curriculum.",
@@ -58831,17 +58831,918 @@
       "type": "state",
       "area": "Rickmansworth",
       "journey": 30,
-      "urn": null,
-      "officialName": null,
-      "gcse": {},
-      "alevel": {},
-      "ks4Eal": {},
-      "gcseSubjects": [],
-      "alevelSubjects": [],
+      "urn": "137914",
+      "officialName": "Saint Joan of Arc Catholic School",
+      "gcse": {
+        "202526": {
+          "pupils": 205,
+          "attainment8": 50.6,
+          "progress8": null,
+          "progress8Lower": null,
+          "progress8Upper": null,
+          "englishMaths5Plus": 52.7,
+          "englishMaths4Plus": 72.2,
+          "ebaccEntry": null,
+          "ebaccAPS": null,
+          "anyGcsePassPercent": 98.5,
+          "englishMaths7Plus": 13.2,
+          "tripleScienceEntry": 28.3,
+          "pupilPercent": 100,
+          "averageGcseEntries": 8.4,
+          "englishA8": 10.3,
+          "mathsA8": 10,
+          "ebaccElementA8": 15,
+          "openElementA8": 15.3
+        },
+        "202425": {
+          "pupils": 205,
+          "attainment8": 50.6,
+          "progress8": null,
+          "progress8Lower": null,
+          "progress8Upper": null,
+          "englishMaths5Plus": 56.1,
+          "englishMaths4Plus": 75.1,
+          "ebaccEntry": null,
+          "ebaccAPS": null,
+          "anyGcsePassPercent": 98.5,
+          "englishMaths7Plus": null,
+          "tripleScienceEntry": 28.3,
+          "pupilPercent": 100,
+          "averageGcseEntries": 8.4,
+          "englishA8": 10.5,
+          "mathsA8": 9.9,
+          "ebaccElementA8": 14.9,
+          "openElementA8": 15.4
+        },
+        "202324": {
+          "pupils": 212,
+          "attainment8": 51.9,
+          "progress8": 0.34,
+          "progress8Lower": 0.15,
+          "progress8Upper": 0.53,
+          "englishMaths5Plus": 62.3,
+          "englishMaths4Plus": 81.6,
+          "ebaccEntry": null,
+          "ebaccAPS": null,
+          "anyGcsePassPercent": 98.1,
+          "englishMaths7Plus": null,
+          "tripleScienceEntry": 26.9,
+          "pupilPercent": 100,
+          "averageGcseEntries": 8.5,
+          "englishA8": 11.1,
+          "mathsA8": 9.9,
+          "ebaccElementA8": 15.2,
+          "openElementA8": 15.7
+        }
+      },
+      "alevel": {
+        "202425": {
+          "students": 95,
+          "aps": 32.43,
+          "averageGrade": "C+",
+          "valueAdded": 0.06,
+          "valueAddedLower": -0.07,
+          "valueAddedUpper": 0.19,
+          "best3APS": 32.4,
+          "best3Grade": "C+",
+          "aabPercent": 5.9,
+          "retainedPercent": 96.7
+        },
+        "202324": {
+          "students": 95,
+          "aps": 33.79,
+          "averageGrade": "C+",
+          "valueAdded": 0.1,
+          "valueAddedLower": -0.02,
+          "valueAddedUpper": 0.23,
+          "best3APS": null,
+          "best3Grade": null,
+          "aabPercent": null,
+          "retainedPercent": 97.8
+        },
+        "202223": {
+          "students": 86,
+          "aps": 36.82,
+          "averageGrade": "B-",
+          "valueAdded": null,
+          "valueAddedLower": null,
+          "valueAddedUpper": null,
+          "best3APS": null,
+          "best3Grade": null,
+          "aabPercent": null,
+          "retainedPercent": 96.4
+        },
+        "202122": {
+          "students": 109,
+          "aps": 38.45,
+          "averageGrade": "B",
+          "valueAdded": null,
+          "valueAddedLower": null,
+          "valueAddedUpper": null,
+          "best3APS": null,
+          "best3Grade": null,
+          "aabPercent": null,
+          "retainedPercent": 97.1
+        }
+      },
+      "ks4Eal": {
+        "202526": 18.0,
+        "202425": 15.6,
+        "202324": 7.5
+      },
+      "gcseSubjects": [
+        {
+          "subject": "Art and Design",
+          "qualification": "GCSE",
+          "discountCode": "JA2",
+          "subjectGroup": "Art and Design",
+          "pupils": 205,
+          "grades": {
+            "1": 2,
+            "2": 6,
+            "3": 4,
+            "4": 7,
+            "5": 7,
+            "6": 7,
+            "7": 8,
+            "8": 3,
+            "9": 8,
+            "Total exam entries": 52
+          }
+        },
+        {
+          "subject": "Biology",
+          "qualification": "GCSE",
+          "discountCode": "RH3",
+          "subjectGroup": "Biology",
+          "pupils": 205,
+          "grades": {
+            "4": 6,
+            "5": 13,
+            "6": 18,
+            "7": 9,
+            "8": 7,
+            "9": 5,
+            "Total exam entries": 59,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Business Studies",
+          "qualification": "GCSE",
+          "discountCode": "AA3",
+          "subjectGroup": "Business Studies",
+          "pupils": 205,
+          "grades": {
+            "1": 7,
+            "2": 10,
+            "3": 18,
+            "4": 10,
+            "5": 17,
+            "6": 5,
+            "7": 7,
+            "8": 1,
+            "9": 2,
+            "Total exam entries": 78,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Chemistry",
+          "qualification": "GCSE",
+          "discountCode": "RD1",
+          "subjectGroup": "Chemistry",
+          "pupils": 205,
+          "grades": {
+            "4": 4,
+            "5": 9,
+            "6": 13,
+            "7": 9,
+            "8": 14,
+            "9": 9,
+            "Total exam entries": 58
+          }
+        },
+        {
+          "subject": "Childcare Skills",
+          "qualification": "Vocational",
+          "discountCode": "PT21",
+          "subjectGroup": "Childcare Skills",
+          "pupils": 205,
+          "grades": {
+            "Level 1 distinction": 1,
+            "Level 1 merit": 2,
+            "Level 2 distinction": 3,
+            "Level 2 distinction star": 2,
+            "Level 2 merit": 10,
+            "Level 2 pass": 2,
+            "Total exam entries": 21,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Combined Science",
+          "qualification": "GCSE",
+          "discountCode": "RA1E",
+          "subjectGroup": "Combined Science",
+          "pupils": 205,
+          "grades": {
+            "21": 3,
+            "22": 10,
+            "32": 11,
+            "33": 18,
+            "43": 19,
+            "44": 19,
+            "54": 15,
+            "55": 22,
+            "65": 6,
+            "66": 6,
+            "76": 5,
+            "77": 3,
+            "87": 1,
+            "88": 2,
+            "98": 1,
+            "Total exam entries": 142,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Computer Science",
+          "qualification": "GCSE",
+          "discountCode": "CK1",
+          "subjectGroup": "Computer Science",
+          "pupils": 205,
+          "grades": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 1,
+            "5": 5,
+            "6": 4,
+            "7": 3,
+            "8": 1,
+            "9": 1,
+            "Total exam entries": 21
+          }
+        },
+        {
+          "subject": "Design and Technology",
+          "qualification": "GCSE",
+          "discountCode": "VF1",
+          "subjectGroup": "Design and Technology",
+          "pupils": 205,
+          "grades": {
+            "1": 6,
+            "2": 7,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 1,
+            "7": 1,
+            "Total exam entries": 28,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Drama",
+          "qualification": "GCSE",
+          "discountCode": "LC11",
+          "subjectGroup": "Speech and Drama",
+          "pupils": 205,
+          "grades": {
+            "2": 2,
+            "3": 9,
+            "4": 11,
+            "5": 6,
+            "6": 7,
+            "Total exam entries": 35
+          }
+        },
+        {
+          "subject": "English Language",
+          "qualification": "GCSE",
+          "discountCode": "FK2B",
+          "subjectGroup": "English Language",
+          "pupils": 205,
+          "grades": {
+            "1": 1,
+            "2": 11,
+            "3": 38,
+            "4": 44,
+            "5": 33,
+            "6": 37,
+            "7": 26,
+            "8": 6,
+            "9": 5,
+            "Total exam entries": 202,
+            "U": 1
+          }
+        },
+        {
+          "subject": "English Literature",
+          "qualification": "GCSE",
+          "discountCode": "FC4",
+          "subjectGroup": "English Literature",
+          "pupils": 205,
+          "grades": {
+            "1": 7,
+            "2": 15,
+            "3": 22,
+            "4": 29,
+            "5": 44,
+            "6": 47,
+            "7": 23,
+            "8": 10,
+            "9": 1,
+            "Total exam entries": 199,
+            "U": 1
+          }
+        },
+        {
+          "subject": "Food Preparation and Nutrition",
+          "qualification": "GCSE",
+          "discountCode": "NH6",
+          "subjectGroup": "Food Technology",
+          "pupils": 205,
+          "grades": {
+            "2": 1,
+            "3": 3,
+            "4": 2,
+            "5": 3,
+            "6": 5,
+            "7": 1,
+            "8": 1,
+            "Total exam entries": 16
+          }
+        },
+        {
+          "subject": "French",
+          "qualification": "GCSE",
+          "discountCode": "FKF",
+          "subjectGroup": "French",
+          "pupils": 205,
+          "grades": {
+            "1": 1,
+            "2": 2,
+            "3": 15,
+            "4": 13,
+            "5": 6,
+            "6": 6,
+            "7": 8,
+            "8": 2,
+            "9": 2,
+            "Total exam entries": 55
+          }
+        },
+        {
+          "subject": "Geography",
+          "qualification": "GCSE",
+          "discountCode": "RF4",
+          "subjectGroup": "Geography",
+          "pupils": 205,
+          "grades": {
+            "1": 5,
+            "2": 6,
+            "3": 12,
+            "4": 4,
+            "5": 15,
+            "6": 10,
+            "7": 14,
+            "8": 10,
+            "9": 4,
+            "Total exam entries": 80
+          }
+        },
+        {
+          "subject": "History",
+          "qualification": "GCSE",
+          "discountCode": "DB",
+          "subjectGroup": "History",
+          "pupils": 205,
+          "grades": {
+            "1": 6,
+            "2": 10,
+            "3": 19,
+            "4": 18,
+            "5": 21,
+            "6": 24,
+            "7": 11,
+            "8": 2,
+            "9": 2,
+            "Total exam entries": 117,
+            "U": 4
+          }
+        },
+        {
+          "subject": "Mathematics",
+          "qualification": "GCSE",
+          "discountCode": "RB1",
+          "subjectGroup": "Mathematics",
+          "pupils": 205,
+          "grades": {
+            "1": 2,
+            "2": 11,
+            "3": 23,
+            "4": 48,
+            "5": 42,
+            "6": 33,
+            "7": 20,
+            "8": 13,
+            "9": 10,
+            "Total exam entries": 202
+          }
+        },
+        {
+          "subject": "Multimedia",
+          "qualification": "Vocational",
+          "discountCode": "KA4",
+          "subjectGroup": "Multimedia",
+          "pupils": 205,
+          "grades": {
+            "Level 1 distinction": 14,
+            "Level 1 merit": 8,
+            "Level 1 pass": 5,
+            "Level 2 merit": 5,
+            "Level 2 pass": 4,
+            "Total exam entries": 36
+          }
+        },
+        {
+          "subject": "Music",
+          "qualification": "GCSE",
+          "discountCode": "LF1",
+          "subjectGroup": "Music Studies",
+          "pupils": 205,
+          "grades": {
+            "2": 2,
+            "3": 8,
+            "4": 5,
+            "5": 3,
+            "6": 10,
+            "7": 4,
+            "8": 1,
+            "9": 1,
+            "Total exam entries": 34
+          }
+        },
+        {
+          "subject": "Other Modern Languages",
+          "qualification": "GCSE",
+          "discountCode": "FKX",
+          "subjectGroup": "Italian",
+          "pupils": 205,
+          "grades": {
+            "3": 2,
+            "4": 3,
+            "5": 9,
+            "6": 3,
+            "7": 6,
+            "8": 7,
+            "9": 7,
+            "Total exam entries": 37
+          }
+        },
+        {
+          "subject": "Other Modern Languages",
+          "qualification": "GCSE",
+          "discountCode": "FKO",
+          "subjectGroup": "Polish",
+          "pupils": 205,
+          "grades": {
+            "4": 1,
+            "7": 1,
+            "8": 6,
+            "9": 8,
+            "Total exam entries": 16
+          }
+        },
+        {
+          "subject": "Other Modern Languages",
+          "qualification": "GCSE",
+          "discountCode": "FKC",
+          "subjectGroup": "Chinese",
+          "pupils": 205,
+          "grades": {
+            "Total exam entries": 5
+          }
+        },
+        {
+          "subject": "Other Modern Languages",
+          "qualification": "GCSE",
+          "discountCode": "FKP",
+          "subjectGroup": "Portuguese",
+          "pupils": 205,
+          "grades": {
+            "Total exam entries": 4
+          }
+        },
+        {
+          "subject": "Other Modern Languages",
+          "qualification": "GCSE",
+          "discountCode": "FKR",
+          "subjectGroup": "Russian",
+          "pupils": 205,
+          "grades": {
+            "Total exam entries": 3
+          }
+        },
+        {
+          "subject": "Physics",
+          "qualification": "GCSE",
+          "discountCode": "RC1",
+          "subjectGroup": "Physics",
+          "pupils": 205,
+          "grades": {
+            "3": 1,
+            "4": 3,
+            "5": 17,
+            "6": 12,
+            "7": 7,
+            "8": 13,
+            "9": 5,
+            "Total exam entries": 58
+          }
+        },
+        {
+          "subject": "Religious Studies",
+          "qualification": "GCSE",
+          "discountCode": "DD1",
+          "subjectGroup": "Religious Studies",
+          "pupils": 205,
+          "grades": {
+            "1": 14,
+            "2": 16,
+            "3": 28,
+            "4": 12,
+            "5": 28,
+            "6": 27,
+            "7": 28,
+            "8": 25,
+            "9": 15,
+            "Total exam entries": 198,
+            "U": 5
+          }
+        },
+        {
+          "subject": "Spanish",
+          "qualification": "GCSE",
+          "discountCode": "FKS",
+          "subjectGroup": "Spanish",
+          "pupils": 205,
+          "grades": {
+            "2": 1,
+            "3": 1,
+            "4": 3,
+            "5": 2,
+            "7": 4,
+            "8": 1,
+            "9": 3,
+            "Total exam entries": 15
+          }
+        },
+        {
+          "subject": "Sports Studies",
+          "qualification": "Vocational",
+          "discountCode": "MA11",
+          "subjectGroup": "Sports / Movement Science",
+          "pupils": 205,
+          "grades": {
+            "Level 1 distinction": 11,
+            "Level 1 merit": 3,
+            "Level 1 pass": 1,
+            "Level 2 distinction": 11,
+            "Level 2 distinction star": 9,
+            "Level 2 merit": 27,
+            "Level 2 pass": 21,
+            "Total exam entries": 83
+          }
+        }
+      ],
+      "alevelSubjects": [
+        {
+          "subject": "Art and Design",
+          "grades": {
+            "Total exam entries": 4
+          }
+        },
+        {
+          "subject": "Biology",
+          "grades": {
+            "A*": 0,
+            "A": 2,
+            "B": 3,
+            "C": 0,
+            "D": 2,
+            "E": 0,
+            "Fail": 1,
+            "Total exam entries": 8
+          }
+        },
+        {
+          "subject": "Business Studies",
+          "grades": {
+            "A*": 0,
+            "A": 0,
+            "B": 0,
+            "C": 3,
+            "D": 4,
+            "E": 0,
+            "Total exam entries": 1
+          }
+        },
+        {
+          "subject": "Chemistry",
+          "grades": {
+            "A*": 0,
+            "A": 0,
+            "B": 3,
+            "C": 2,
+            "D": 0,
+            "E": 2,
+            "Total exam entries": 7
+          }
+        },
+        {
+          "subject": "Drama and Theatre Studies",
+          "grades": {
+            "Total exam entries": 5
+          }
+        },
+        {
+          "subject": "Economics",
+          "grades": {
+            "A*": 0,
+            "A": 0,
+            "B": 2,
+            "C": 5,
+            "D": 8,
+            "E": 3,
+            "Fail": 5,
+            "Total exam entries": 23
+          }
+        },
+        {
+          "subject": "English Literature",
+          "grades": {
+            "A*": 0,
+            "A": 2,
+            "B": 6,
+            "C": 3,
+            "D": 3,
+            "E": 0,
+            "Total exam entries": 14
+          }
+        },
+        {
+          "subject": "Film Studies",
+          "grades": {
+            "A*": 0,
+            "A": 2,
+            "B": 8,
+            "C": 1,
+            "D": 0,
+            "E": 0,
+            "Total exam entries": 11
+          }
+        },
+        {
+          "subject": "French",
+          "grades": {
+            "A*": 0,
+            "A": 0,
+            "B": 2,
+            "C": 3,
+            "D": 3,
+            "E": 0,
+            "Total exam entries": 8
+          }
+        },
+        {
+          "subject": "Geography",
+          "grades": {
+            "A*": 0,
+            "A": 1,
+            "B": 3,
+            "C": 7,
+            "D": 0,
+            "E": 0,
+            "Total exam entries": 11
+          }
+        },
+        {
+          "subject": "Government and Politics",
+          "grades": {
+            "A*": 1,
+            "A": 1,
+            "B": 3,
+            "C": 2,
+            "D": 0,
+            "E": 0,
+            "Fail": 1,
+            "Total exam entries": 8
+          }
+        },
+        {
+          "subject": "History",
+          "grades": {
+            "A*": 0,
+            "A": 3,
+            "B": 11,
+            "C": 8,
+            "D": 2,
+            "E": 0,
+            "Total exam entries": 24
+          }
+        },
+        {
+          "subject": "Italian",
+          "grades": {
+            "Total exam entries": 3
+          }
+        },
+        {
+          "subject": "Mathematics",
+          "grades": {
+            "A*": 0,
+            "A": 4,
+            "B": 5,
+            "C": 8,
+            "D": 3,
+            "E": 2,
+            "Total exam entries": 22
+          }
+        },
+        {
+          "subject": "Physics",
+          "grades": {
+            "A*": 1,
+            "A": 0,
+            "B": 3,
+            "C": 1,
+            "D": 7,
+            "E": 1,
+            "Fail": 1,
+            "Total exam entries": 14
+          }
+        },
+        {
+          "subject": "Portuguese",
+          "grades": {
+            "Total exam entries": 3
+          }
+        },
+        {
+          "subject": "Psychology",
+          "grades": {
+            "A*": 0,
+            "A": 6,
+            "B": 14,
+            "C": 5,
+            "D": 9,
+            "E": 4,
+            "Fail": 2,
+            "Total exam entries": 40
+          }
+        },
+        {
+          "subject": "Religious Studies",
+          "grades": {
+            "A*": 0,
+            "A": 0,
+            "B": 1,
+            "C": 2,
+            "D": 3,
+            "E": 0,
+            "Total exam entries": 6
+          }
+        },
+        {
+          "subject": "Sociology",
+          "grades": {
+            "A*": 1,
+            "A": 1,
+            "B": 10,
+            "C": 5,
+            "D": 2,
+            "E": 0,
+            "Total exam entries": 19
+          }
+        },
+        {
+          "subject": "Spanish",
+          "grades": {
+            "A*": 1,
+            "A": 3,
+            "B": 0,
+            "C": 4,
+            "D": 1,
+            "E": 0,
+            "Total exam entries": 9
+          }
+        }
+      ],
       "context": {
         "pupilCharacteristics": {},
-        "sen": {},
-        "absence": {}
+        "sen": {
+          "year": "2025/26",
+          "totalPupils": 1198,
+          "senSupportCount": 89,
+          "ehcpCount": 28,
+          "senSupportPercent": 7.4,
+          "ehcpPercent": 2.3,
+          "anySenCount": 117,
+          "anySenPercent": 9.8
+        },
+        "absence": {
+          "201516": {
+            "enrolments": 1064,
+            "overallAbsencePercent": 4.51247,
+            "authorisedAbsencePercent": 4.11983,
+            "unauthorisedAbsencePercent": 0.39264,
+            "persistentAbsencePercent": 7.89474,
+            "severeAbsencePercent": 0.09398
+          },
+          "201718": {
+            "enrolments": 1073,
+            "overallAbsencePercent": 4.43341,
+            "authorisedAbsencePercent": 3.84374,
+            "unauthorisedAbsencePercent": 0.58967,
+            "persistentAbsencePercent": 7.26934,
+            "severeAbsencePercent": 0.37279
+          },
+          "201819": {
+            "enrolments": 1091,
+            "overallAbsencePercent": 4.61461,
+            "authorisedAbsencePercent": 4.01794,
+            "unauthorisedAbsencePercent": 0.59667,
+            "persistentAbsencePercent": 8.89093,
+            "severeAbsencePercent": 0.27498
+          },
+          "201617": {
+            "enrolments": 1074,
+            "overallAbsencePercent": 4.46348,
+            "authorisedAbsencePercent": 3.94404,
+            "unauthorisedAbsencePercent": 0.51944,
+            "persistentAbsencePercent": 7.26257,
+            "severeAbsencePercent": 0.27933
+          },
+          "201415": {
+            "enrolments": 1064,
+            "overallAbsencePercent": 4.62847,
+            "authorisedAbsencePercent": 4.20786,
+            "unauthorisedAbsencePercent": 0.4206,
+            "persistentAbsencePercent": 8.17669,
+            "severeAbsencePercent": 0.18797
+          },
+          "201314": {
+            "enrolments": 1066,
+            "overallAbsencePercent": 4.6917,
+            "authorisedAbsencePercent": 4.11502,
+            "unauthorisedAbsencePercent": 0.57669,
+            "persistentAbsencePercent": 10.03752,
+            "severeAbsencePercent": 0.18762
+          },
+          "202021": {
+            "enrolments": 1075,
+            "overallAbsencePercent": 3.70834,
+            "authorisedAbsencePercent": 3.05739,
+            "unauthorisedAbsencePercent": 0.65095,
+            "persistentAbsencePercent": 6.88372,
+            "severeAbsencePercent": 0.93023
+          },
+          "202122": {
+            "enrolments": 1064,
+            "overallAbsencePercent": 7.79193,
+            "authorisedAbsencePercent": 6.52111,
+            "unauthorisedAbsencePercent": 1.27082,
+            "persistentAbsencePercent": 23.30827,
+            "severeAbsencePercent": 0.84586
+          },
+          "202223": {
+            "enrolments": 1070,
+            "overallAbsencePercent": 7.49398,
+            "authorisedAbsencePercent": 5.93272,
+            "unauthorisedAbsencePercent": 1.56126,
+            "persistentAbsencePercent": 20.74766,
+            "severeAbsencePercent": 1.40187
+          },
+          "202324": {
+            "enrolments": 1081,
+            "overallAbsencePercent": 7.92377,
+            "authorisedAbsencePercent": 5.90942,
+            "unauthorisedAbsencePercent": 2.01435,
+            "persistentAbsencePercent": 22.20167,
+            "severeAbsencePercent": 2.03515
+          },
+          "202425": {
+            "enrolments": 1069,
+            "overallAbsencePercent": 7.89156,
+            "authorisedAbsencePercent": 6.0642,
+            "unauthorisedAbsencePercent": 1.82736,
+            "persistentAbsencePercent": 21.98316,
+            "severeAbsencePercent": 2.15154
+          }
+        }
       },
       "coverage": {
         "gcse": "Official DfE institution data through provisional 2025/26; earlier years preserved.",
@@ -58850,12 +59751,12 @@
       },
       "gcseGradeProfile": {
         "year": "2025/26",
-        "grade9Count": 0,
-        "grade9Percent": null,
-        "grade97Count": 0,
-        "grade97Percent": null,
-        "totalGradeAwards": 0,
-        "hasSuppressedGrades": false,
+        "grade9Count": 89,
+        "grade9Percent": 4.8,
+        "grade97Count": 420,
+        "grade97Percent": 22.6,
+        "totalGradeAwards": 1856,
+        "hasSuppressedGrades": true,
         "method": "Derived from DfE 2025/26 subject-level GCSE grade counts. The denominator uses total published exam entries (Combined Science counts as two awards); suppressed top-grade cells are not estimated, so derived percentages can be a small underestimate where suppression occurs."
       },
       "gcseFiveYearWindow": [
@@ -58873,39 +59774,672 @@
         },
         {
           "year": "2023/24",
-          "data": null
+          "data": {
+            "pupils": 212,
+            "attainment8": 51.9,
+            "progress8": 0.34,
+            "progress8Lower": 0.15,
+            "progress8Upper": 0.53,
+            "englishMaths5Plus": 62.3,
+            "englishMaths4Plus": 81.6,
+            "ebaccEntry": null,
+            "ebaccAPS": null,
+            "anyGcsePassPercent": 98.1,
+            "englishMaths7Plus": null,
+            "tripleScienceEntry": 26.9,
+            "pupilPercent": 100,
+            "averageGcseEntries": 8.5,
+            "englishA8": 11.1,
+            "mathsA8": 9.9,
+            "ebaccElementA8": 15.2,
+            "openElementA8": 15.7
+          }
         },
         {
           "year": "2024/25",
-          "data": null
+          "data": {
+            "pupils": 205,
+            "attainment8": 50.6,
+            "progress8": null,
+            "progress8Lower": null,
+            "progress8Upper": null,
+            "englishMaths5Plus": 56.1,
+            "englishMaths4Plus": 75.1,
+            "ebaccEntry": null,
+            "ebaccAPS": null,
+            "anyGcsePassPercent": 98.5,
+            "englishMaths7Plus": null,
+            "tripleScienceEntry": 28.3,
+            "pupilPercent": 100,
+            "averageGcseEntries": 8.4,
+            "englishA8": 10.5,
+            "mathsA8": 9.9,
+            "ebaccElementA8": 14.9,
+            "openElementA8": 15.4
+          }
+        },
+        {
+          "year": "2025/26",
+          "data": {
+            "pupils": 205,
+            "attainment8": 50.6,
+            "progress8": null,
+            "progress8Lower": null,
+            "progress8Upper": null,
+            "englishMaths5Plus": 52.7,
+            "englishMaths4Plus": 72.2,
+            "ebaccEntry": null,
+            "ebaccAPS": null,
+            "anyGcsePassPercent": 98.5,
+            "englishMaths7Plus": 13.2,
+            "tripleScienceEntry": 28.3,
+            "pupilPercent": 100,
+            "averageGcseEntries": 8.4,
+            "englishA8": 10.3,
+            "mathsA8": 10,
+            "ebaccElementA8": 15,
+            "openElementA8": 15.3
+          }
+        }
+      ],
+      "alevelWindow": [
+        {
+          "year": "2021/22",
+          "data": {
+            "students": 109,
+            "aps": 38.45,
+            "averageGrade": "B",
+            "valueAdded": null,
+            "valueAddedLower": null,
+            "valueAddedUpper": null,
+            "best3APS": null,
+            "best3Grade": null,
+            "aabPercent": null,
+            "retainedPercent": 97.1
+          }
+        },
+        {
+          "year": "2022/23",
+          "data": {
+            "students": 86,
+            "aps": 36.82,
+            "averageGrade": "B-",
+            "valueAdded": null,
+            "valueAddedLower": null,
+            "valueAddedUpper": null,
+            "best3APS": null,
+            "best3Grade": null,
+            "aabPercent": null,
+            "retainedPercent": 96.4
+          }
+        },
+        {
+          "year": "2023/24",
+          "data": {
+            "students": 95,
+            "aps": 33.79,
+            "averageGrade": "C+",
+            "valueAdded": 0.1,
+            "valueAddedLower": -0.02,
+            "valueAddedUpper": 0.23,
+            "best3APS": null,
+            "best3Grade": null,
+            "aabPercent": null,
+            "retainedPercent": 97.8
+          }
+        },
+        {
+          "year": "2024/25",
+          "data": {
+            "students": 95,
+            "aps": 32.43,
+            "averageGrade": "C+",
+            "valueAdded": 0.06,
+            "valueAddedLower": -0.07,
+            "valueAddedUpper": 0.19,
+            "best3APS": 32.4,
+            "best3Grade": "C+",
+            "aabPercent": 5.9,
+            "retainedPercent": 96.7
+          }
         },
         {
           "year": "2025/26",
           "data": null
         }
       ],
-      "alevelWindow": [
-        {
-          "year": "2021/22",
-          "data": null
+      "ks4Breakdowns": {
+        "202526": {
+          "groups": {
+            "Sex": {
+              "Boys": {
+                "pupils": 104,
+                "pupilPercent": 50.7,
+                "attainment8": 48.9,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 15.4,
+                "englishMaths5Plus": 48.1,
+                "englishMaths4Plus": 70.2,
+                "anyGcsePassPercent": 99,
+                "tripleScienceEntry": 26.9,
+                "averageGcseEntries": 8.3,
+                "englishA8": 9.9,
+                "mathsA8": 10.1,
+                "ebaccElementA8": 14.7,
+                "openElementA8": 14.3,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              },
+              "Girls": {
+                "pupils": 101,
+                "pupilPercent": 49.3,
+                "attainment8": 52.3,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 10.9,
+                "englishMaths5Plus": 57.4,
+                "englishMaths4Plus": 74.3,
+                "anyGcsePassPercent": 98,
+                "tripleScienceEntry": 29.7,
+                "averageGcseEntries": 8.4,
+                "englishA8": 10.7,
+                "mathsA8": 10,
+                "ebaccElementA8": 15.2,
+                "openElementA8": 16.4,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              }
+            },
+            "Disadvantage status": {
+              "Disadvantaged": {
+                "pupils": 30,
+                "pupilPercent": 14.6,
+                "attainment8": 39.3,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 0,
+                "englishMaths5Plus": 30,
+                "englishMaths4Plus": 43.3,
+                "anyGcsePassPercent": 93.3,
+                "tripleScienceEntry": 13.3,
+                "averageGcseEntries": 7.3,
+                "englishA8": 8.4,
+                "mathsA8": 8.1,
+                "ebaccElementA8": 11.3,
+                "openElementA8": 11.6,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              },
+              "Not known to be disadvantaged": {
+                "pupils": 175,
+                "pupilPercent": 85.4,
+                "attainment8": 52.5,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 15.4,
+                "englishMaths5Plus": 56.6,
+                "englishMaths4Plus": 77.1,
+                "anyGcsePassPercent": 99.4,
+                "tripleScienceEntry": 30.9,
+                "averageGcseEntries": 8.5,
+                "englishA8": 10.6,
+                "mathsA8": 10.4,
+                "ebaccElementA8": 15.6,
+                "openElementA8": 16,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              }
+            },
+            "First language": {
+              "Known or believed to be other than English": {
+                "pupils": 37,
+                "pupilPercent": 18,
+                "attainment8": 59,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 21.6,
+                "englishMaths5Plus": 59.5,
+                "englishMaths4Plus": 75.7,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 45.9,
+                "averageGcseEntries": 9.5,
+                "englishA8": 11.3,
+                "mathsA8": 11.6,
+                "ebaccElementA8": 19.2,
+                "openElementA8": 16.9,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              }
+            },
+            "Mobility": {
+              "Non mobile": {
+                "pupils": 193,
+                "pupilPercent": 94.1,
+                "attainment8": 51.3,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": 14,
+                "englishMaths5Plus": 54.4,
+                "englishMaths4Plus": 74.6,
+                "anyGcsePassPercent": 98.4,
+                "tripleScienceEntry": 29.5,
+                "averageGcseEntries": 8.4,
+                "englishA8": 10.4,
+                "mathsA8": 10.2,
+                "ebaccElementA8": 15.2,
+                "openElementA8": 15.6,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z"
+                }
+              }
+            }
+          },
+          "intake": {
+            "admissions": "Non-selective schools in other areas",
+            "gender": "Mixed",
+            "ks2ScaledScore": null,
+            "senPercent": 8.3
+          },
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/bf138f04-daa2-4759-b950-937a17a4c675"
         },
-        {
-          "year": "2022/23",
-          "data": null
+        "202425": {
+          "groups": {
+            "Sex": {
+              "Boys": {
+                "pupils": 120,
+                "pupilPercent": 58.5,
+                "attainment8": 48.6,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 59.2,
+                "englishMaths4Plus": 75,
+                "anyGcsePassPercent": 97.5,
+                "tripleScienceEntry": 25.8,
+                "averageGcseEntries": 8.2,
+                "englishA8": 9.9,
+                "mathsA8": 10.1,
+                "ebaccElementA8": 14.5,
+                "openElementA8": 14.1,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Girls": {
+                "pupils": 85,
+                "pupilPercent": 41.5,
+                "attainment8": 53.6,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 51.8,
+                "englishMaths4Plus": 75.3,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 31.8,
+                "averageGcseEntries": 8.7,
+                "englishA8": 11.3,
+                "mathsA8": 9.6,
+                "ebaccElementA8": 15.5,
+                "openElementA8": 17.1,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "Disadvantage status": {
+              "Disadvantaged": {
+                "pupils": 16,
+                "pupilPercent": 7.8,
+                "attainment8": 43.2,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 43.8,
+                "englishMaths4Plus": 62.5,
+                "anyGcsePassPercent": 93.8,
+                "tripleScienceEntry": 25,
+                "averageGcseEntries": 7.6,
+                "englishA8": 9.2,
+                "mathsA8": 8.8,
+                "ebaccElementA8": 12.2,
+                "openElementA8": 13,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Not known to be disadvantaged": {
+                "pupils": 189,
+                "pupilPercent": 92.2,
+                "attainment8": 51.3,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 57.1,
+                "englishMaths4Plus": 76.2,
+                "anyGcsePassPercent": 98.9,
+                "tripleScienceEntry": 28.6,
+                "averageGcseEntries": 8.4,
+                "englishA8": 10.6,
+                "mathsA8": 10,
+                "ebaccElementA8": 15.1,
+                "openElementA8": 15.6,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "First language": {
+              "Known or believed to be other than English": {
+                "pupils": 32,
+                "pupilPercent": 15.6,
+                "attainment8": 48,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 50,
+                "englishMaths4Plus": 65.6,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 28.1,
+                "averageGcseEntries": 8.9,
+                "englishA8": 9.2,
+                "mathsA8": 9.3,
+                "ebaccElementA8": 15.9,
+                "openElementA8": 13.6,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "Mobility": {
+              "Non mobile": {
+                "pupils": 200,
+                "pupilPercent": 97.6,
+                "attainment8": 51.2,
+                "progress8": null,
+                "progress8Lower": null,
+                "progress8Upper": null,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 57,
+                "englishMaths4Plus": 76,
+                "anyGcsePassPercent": 99,
+                "tripleScienceEntry": 28,
+                "averageGcseEntries": 8.4,
+                "englishA8": 10.6,
+                "mathsA8": 9.9,
+                "ebaccElementA8": 15,
+                "openElementA8": 15.5,
+                "codes": {
+                  "progress8": "z",
+                  "progress8Lower": "z",
+                  "progress8Upper": "z",
+                  "englishMaths7Plus": "z"
+                }
+              }
+            }
+          },
+          "intake": {
+            "admissions": "Non-selective schools in other areas",
+            "gender": "Mixed",
+            "ks2ScaledScore": null,
+            "senPercent": 16.6
+          },
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/bf138f04-daa2-4759-b950-937a17a4c675"
         },
-        {
-          "year": "2023/24",
-          "data": null
-        },
-        {
-          "year": "2024/25",
-          "data": null
-        },
-        {
-          "year": "2025/26",
-          "data": null
+        "202324": {
+          "groups": {
+            "Sex": {
+              "Boys": {
+                "pupils": 121,
+                "pupilPercent": 57.1,
+                "attainment8": 49.7,
+                "progress8": 0.19,
+                "progress8Lower": -0.07,
+                "progress8Upper": 0.44,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 62,
+                "englishMaths4Plus": 79.3,
+                "anyGcsePassPercent": 96.7,
+                "tripleScienceEntry": 30.6,
+                "averageGcseEntries": 8.4,
+                "englishA8": 10.5,
+                "mathsA8": 9.9,
+                "ebaccElementA8": 15,
+                "openElementA8": 14.4,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Girls": {
+                "pupils": 91,
+                "pupilPercent": 42.9,
+                "attainment8": 54.7,
+                "progress8": 0.54,
+                "progress8Lower": 0.25,
+                "progress8Upper": 0.83,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 62.6,
+                "englishMaths4Plus": 84.6,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 22,
+                "averageGcseEntries": 8.6,
+                "englishA8": 11.9,
+                "mathsA8": 9.8,
+                "ebaccElementA8": 15.6,
+                "openElementA8": 17.4,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "Disadvantage status": {
+              "Disadvantaged": {
+                "pupils": 16,
+                "pupilPercent": 7.5,
+                "attainment8": 37.6,
+                "progress8": -0.73,
+                "progress8Lower": -1.43,
+                "progress8Upper": -0.04,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 37.5,
+                "englishMaths4Plus": 62.5,
+                "anyGcsePassPercent": 81.3,
+                "tripleScienceEntry": 12.5,
+                "averageGcseEntries": 6.9,
+                "englishA8": 8.5,
+                "mathsA8": 7.1,
+                "ebaccElementA8": 10.9,
+                "openElementA8": 11.1,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Not known to be disadvantaged": {
+                "pupils": 196,
+                "pupilPercent": 92.5,
+                "attainment8": 53,
+                "progress8": 0.43,
+                "progress8Lower": 0.23,
+                "progress8Upper": 0.63,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 64.3,
+                "englishMaths4Plus": 83.2,
+                "anyGcsePassPercent": 99.5,
+                "tripleScienceEntry": 28.1,
+                "averageGcseEntries": 8.6,
+                "englishA8": 11.3,
+                "mathsA8": 10.1,
+                "ebaccElementA8": 15.6,
+                "openElementA8": 16,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "First language": {
+              "Known or believed to be other than English": {
+                "pupils": 16,
+                "pupilPercent": 7.5,
+                "attainment8": 54.2,
+                "progress8": 0.48,
+                "progress8Lower": -0.24,
+                "progress8Upper": 1.2,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 56.3,
+                "englishMaths4Plus": 81.3,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 18.8,
+                "averageGcseEntries": 9.1,
+                "englishA8": 11.3,
+                "mathsA8": 9.9,
+                "ebaccElementA8": 17.7,
+                "openElementA8": 15.3,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "Prior attainment": {
+              "High prior attainment": {
+                "pupils": 42,
+                "pupilPercent": 19.8,
+                "attainment8": 64.7,
+                "progress8": -0.02,
+                "progress8Lower": -0.45,
+                "progress8Upper": 0.41,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 90.5,
+                "englishMaths4Plus": 100,
+                "anyGcsePassPercent": 100,
+                "tripleScienceEntry": 50,
+                "averageGcseEntries": 9.1,
+                "englishA8": 13.5,
+                "mathsA8": 12.3,
+                "ebaccElementA8": 19,
+                "openElementA8": 19.9,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Low prior attainment": {
+                "pupils": 32,
+                "pupilPercent": 15.1,
+                "attainment8": 35,
+                "progress8": 0.53,
+                "progress8Lower": 0.04,
+                "progress8Upper": 1.02,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 15.6,
+                "englishMaths4Plus": 43.8,
+                "anyGcsePassPercent": 93.8,
+                "tripleScienceEntry": 6.3,
+                "averageGcseEntries": 7.4,
+                "englishA8": 7.8,
+                "mathsA8": 6.3,
+                "ebaccElementA8": 10.4,
+                "openElementA8": 10.5,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              },
+              "Mid prior attainment": {
+                "pupils": 135,
+                "pupilPercent": 63.7,
+                "attainment8": 51.6,
+                "progress8": 0.41,
+                "progress8Lower": 0.17,
+                "progress8Upper": 0.65,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 63.7,
+                "englishMaths4Plus": 84.4,
+                "anyGcsePassPercent": 98.5,
+                "tripleScienceEntry": 24.4,
+                "averageGcseEntries": 8.6,
+                "englishA8": 11.1,
+                "mathsA8": 10,
+                "ebaccElementA8": 15.1,
+                "openElementA8": 15.5,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              }
+            },
+            "Mobility": {
+              "Non mobile": {
+                "pupils": 210,
+                "pupilPercent": 99.1,
+                "attainment8": 51.9,
+                "progress8": 0.34,
+                "progress8Lower": 0.15,
+                "progress8Upper": 0.53,
+                "englishMaths7Plus": null,
+                "englishMaths5Plus": 61.9,
+                "englishMaths4Plus": 81.4,
+                "anyGcsePassPercent": 98.1,
+                "tripleScienceEntry": 27.1,
+                "averageGcseEntries": 8.5,
+                "englishA8": 11.1,
+                "mathsA8": 9.9,
+                "ebaccElementA8": 15.2,
+                "openElementA8": 15.7,
+                "codes": {
+                  "englishMaths7Plus": "z"
+                }
+              }
+            }
+          },
+          "intake": {
+            "admissions": "Non-selective schools in other areas",
+            "gender": "Mixed",
+            "ks2ScaledScore": 105.5,
+            "senPercent": 16
+          },
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/bf138f04-daa2-4759-b950-937a17a4c675"
         }
-      ]
+      }
     },
     {
       "name": "Canons High School",

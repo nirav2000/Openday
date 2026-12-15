@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "meta": {
-    "updated": "2026-10-20T07:00:19.291642+00:00",
+    "updated": "2026-12-15T17:41:19.196876+00:00",
     "coverage": {
       "2024/25": 157,
       "2023/24": 158,
-      "2025/26": 157
+      "2025/26": 159
     },
     "trackedSchools": 175,
     "note": "Pupil composition and Year 6 eligibility are from the DfE school-information collection for that exam year. Disadvantage, EAL and SEN are characteristics, not judgements or adjusted performance. Missing/suppressed values remain unavailable."
@@ -9796,6 +9796,54 @@
           "codes": {},
           "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/93812ad3-55e8-4462-a052-82e9c67d143d",
           "sourceYear": "2023/24",
+          "status": "official"
+        }
+      }
+    },
+    "138688": {
+      "name": "Krishna Avanti Primary School",
+      "urn": "138688",
+      "years": {
+        "2025/26": {
+          "eligibleYear6": 60,
+          "wholeSchoolPupils": 456,
+          "year6OnRoll": 59,
+          "eligibleBoys": 23,
+          "eligibleGirls": 37,
+          "disadvantagedCount": 1,
+          "disadvantagedPercent": 2,
+          "ealCount": 60,
+          "ealPercent": 100,
+          "senSupportCount": 1,
+          "senSupportPercent": 2,
+          "ehcpCount": 0,
+          "ehcpPercent": 0,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
+          "status": "official"
+        }
+      }
+    },
+    "102224": {
+      "name": "Glebe Primary School",
+      "urn": "102224",
+      "years": {
+        "2025/26": {
+          "eligibleYear6": 77,
+          "wholeSchoolPupils": 566,
+          "year6OnRoll": 83,
+          "eligibleBoys": 47,
+          "eligibleGirls": 30,
+          "disadvantagedCount": 7,
+          "disadvantagedPercent": 9,
+          "ealCount": 73,
+          "ealPercent": 95,
+          "senSupportCount": 7,
+          "senSupportPercent": 9,
+          "ehcpCount": 2,
+          "ehcpPercent": 3,
+          "sourceUrl": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/0a16186a-8efb-4de8-8172-2c837ee315a9",
+          "sourceYear": "2025/26",
           "status": "official"
         }
       }
