@@ -12,14 +12,17 @@ on:
       - 'data/schools.json'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: performance-data
   cancel-in-progress: false
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Build performance dataset from DfE official CSVs
         run: python3 scripts/build-performance-data.py
       - name: Refresh KS2, pupil-group outcomes and national comparators
@@ -36,3 +39,6 @@ jobs:
           git commit -m "Refresh official school performance data"
           git pull --rebase origin main
           git push origin main
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

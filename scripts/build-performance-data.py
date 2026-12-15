@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import csv, io, json, re, urllib.request
+import csv, io, json, re, urllib.request, urllib.error
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -264,8 +264,15 @@ for item in results.values():
     item['alevelSubjects'].sort(key=lambda x:x['subject'])
 
 
+# Context downloads are optional; retain previously verified and dated evidence.
+def optional_csv(key):
+    try:
+        yield from open_csv(DATASETS[key])
+    except (urllib.error.URLError, TimeoutError) as error:
+        print(f"WARNING: {key} unavailable ({error}); preserving previous context",flush=True)
+
 # Whole-school pupil characteristics, January 2026 census.
-for row in open_csv(DATASETS['characteristics']):
+for row in optional_csv('characteristics'):
     tracked=urn_to_name.get(str(row.get('urn') or '')) or URN_TO_TRACKED.get(str(row.get('urn') or ''))
     if not tracked: continue
     item=results[tracked]
@@ -285,7 +292,7 @@ for row in open_csv(DATASETS['characteristics']):
 
 # School-level SEN provision, January 2026 census. Use "All pupils" primary-need rows to avoid double counting needs.
 sen_acc={}
-for row in open_csv(DATASETS['sen']):
+for row in optional_csv('sen'):
     tracked=urn_to_name.get(str(row.get('school_urn') or '')) or URN_TO_TRACKED.get(str(row.get('school_urn') or ''))
     if not tracked or (row.get('sen_primary_need') or '')!='All pupils' or (row.get('specialist_provision_unit_type') or 'All pupils')!='All pupils': continue
     rec=sen_acc.setdefault(tracked,{'year':'2025/26','totalPupils':None,'senSupportCount':None,'ehcpCount':None})
@@ -307,7 +314,7 @@ for tracked,rec in sen_acc.items():
     results[tracked]['context']['sen']=rec
 
 # Accredited full-year school absence history. Independent schools are outside this school-level absence series.
-for row in open_csv(DATASETS['absence']):
+for row in optional_csv('absence'):
     tracked=urn_to_name.get(str(row.get('school_urn') or '')) or URN_TO_TRACKED.get(str(row.get('school_urn') or ''))
     if not tracked: continue
     year=str(row.get('time_period') or '')
@@ -331,6 +338,9 @@ for school_name,item in results.items():
                 for key,value in record.items():
                     if key!='grade9to7AllGCSE' and item[field][year].get(key) is None:
                         item[field][year][key]=value
+    for key in ('pupilCharacteristics','sen'):
+        if not item['context'].get(key):
+            item['context'][key]=old.get('context',{}).get(key,{})
     for year,record in (old.get('context',{}).get('absence') or {}).items():
         item['context']['absence'].setdefault(year,record)
 

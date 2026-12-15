@@ -5,3 +5,5 @@ Verified 15 December 2026: KS2 revised https://explore-education-statistics.serv
 The national index is restricted to recorded mainstream state admissions categories and exact school URN and year joins. Suppression stays unknown. The similarity score is an absolute metric difference, not a causal school rating or admissions probability. New comparator visit dates and journeys are unverified.
 
 Container DNS is unavailable. Official CSV import runs via the existing refresh workflow. Check data commit and Pages verify-live separately. A GitHub Actions token push may not trigger Pages; do not claim imported data or live release until verified.
+
+Infrastructure follow-up: Ubuntu 24.04 runner pins keep the existing browser tests supported. Optional census/SEN/absence retrieval failures preserve dated context. After a successful generated-data commit the refresh workflow dispatches gated Pages.

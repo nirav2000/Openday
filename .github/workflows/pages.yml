@@ -12,11 +12,11 @@ concurrency:
   cancel-in-progress: true
 jobs:
   validate:
-    uses: nirav2000/Apps/.github/workflows/static-app-validation.yml@5c63f05cce303b9f268f06cbb0b9cec69dab5b97
+    uses: nirav2000/Apps/.github/workflows/static-app-validation.yml@94c43170bd7ef9b820c1467dedec69c7d3b02c4e
     with:
       config: validation.config.json
   release-safeguards:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -68,7 +68,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -87,7 +87,7 @@ jobs:
         uses: actions/deploy-pages@v4
   verify-live:
     needs: deploy
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
